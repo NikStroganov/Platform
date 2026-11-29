@@ -1,0 +1,1172 @@
+[
+  {
+    "code": "AU",
+    "name": "Австралия",
+    "city_selection_enabled": false,
+    "sort_order": 1
+  },
+  {
+    "code": "AT",
+    "name": "Австрия",
+    "city_selection_enabled": false,
+    "sort_order": 2
+  },
+  {
+    "code": "AZ",
+    "name": "Азербайджан",
+    "city_selection_enabled": false,
+    "sort_order": 3
+  },
+  {
+    "code": "AL",
+    "name": "Албания",
+    "city_selection_enabled": false,
+    "sort_order": 4
+  },
+  {
+    "code": "DZ",
+    "name": "Алжир",
+    "city_selection_enabled": false,
+    "sort_order": 5
+  },
+  {
+    "code": "AO",
+    "name": "Ангола",
+    "city_selection_enabled": false,
+    "sort_order": 6
+  },
+  {
+    "code": "AD",
+    "name": "Андорра",
+    "city_selection_enabled": false,
+    "sort_order": 7
+  },
+  {
+    "code": "AG",
+    "name": "Антигуа и Барбуда",
+    "city_selection_enabled": false,
+    "sort_order": 8
+  },
+  {
+    "code": "AR",
+    "name": "Аргентина",
+    "city_selection_enabled": false,
+    "sort_order": 9
+  },
+  {
+    "code": "AM",
+    "name": "Армения",
+    "city_selection_enabled": false,
+    "sort_order": 10
+  },
+  {
+    "code": "AF",
+    "name": "Афганистан",
+    "city_selection_enabled": false,
+    "sort_order": 11
+  },
+  {
+    "code": "BS",
+    "name": "Багамы",
+    "city_selection_enabled": false,
+    "sort_order": 12
+  },
+  {
+    "code": "BD",
+    "name": "Бангладеш",
+    "city_selection_enabled": false,
+    "sort_order": 13
+  },
+  {
+    "code": "BB",
+    "name": "Барбадос",
+    "city_selection_enabled": false,
+    "sort_order": 14
+  },
+  {
+    "code": "BH",
+    "name": "Бахрейн",
+    "city_selection_enabled": false,
+    "sort_order": 15
+  },
+  {
+    "code": "BY",
+    "name": "Беларусь",
+    "city_selection_enabled": false,
+    "sort_order": 16
+  },
+  {
+    "code": "BZ",
+    "name": "Белиз",
+    "city_selection_enabled": false,
+    "sort_order": 17
+  },
+  {
+    "code": "BE",
+    "name": "Бельгия",
+    "city_selection_enabled": false,
+    "sort_order": 18
+  },
+  {
+    "code": "BJ",
+    "name": "Бенин",
+    "city_selection_enabled": false,
+    "sort_order": 19
+  },
+  {
+    "code": "BG",
+    "name": "Болгария",
+    "city_selection_enabled": false,
+    "sort_order": 20
+  },
+  {
+    "code": "BO",
+    "name": "Боливия",
+    "city_selection_enabled": false,
+    "sort_order": 21
+  },
+  {
+    "code": "BA",
+    "name": "Босния и Герцеговина",
+    "city_selection_enabled": false,
+    "sort_order": 22
+  },
+  {
+    "code": "BW",
+    "name": "Ботсвана",
+    "city_selection_enabled": false,
+    "sort_order": 23
+  },
+  {
+    "code": "BR",
+    "name": "Бразилия",
+    "city_selection_enabled": false,
+    "sort_order": 24
+  },
+  {
+    "code": "BN",
+    "name": "Бруней",
+    "city_selection_enabled": false,
+    "sort_order": 25
+  },
+  {
+    "code": "BF",
+    "name": "Буркина-Фасо",
+    "city_selection_enabled": false,
+    "sort_order": 26
+  },
+  {
+    "code": "BI",
+    "name": "Бурунди",
+    "city_selection_enabled": false,
+    "sort_order": 27
+  },
+  {
+    "code": "BT",
+    "name": "Бутан",
+    "city_selection_enabled": false,
+    "sort_order": 28
+  },
+  {
+    "code": "VU",
+    "name": "Вануату",
+    "city_selection_enabled": false,
+    "sort_order": 29
+  },
+  {
+    "code": "VA",
+    "name": "Ватикан",
+    "city_selection_enabled": false,
+    "sort_order": 30
+  },
+  {
+    "code": "GB",
+    "name": "Великобритания",
+    "city_selection_enabled": false,
+    "sort_order": 31
+  },
+  {
+    "code": "HU",
+    "name": "Венгрия",
+    "city_selection_enabled": false,
+    "sort_order": 32
+  },
+  {
+    "code": "VE",
+    "name": "Венесуэла",
+    "city_selection_enabled": false,
+    "sort_order": 33
+  },
+  {
+    "code": "VN",
+    "name": "Вьетнам",
+    "city_selection_enabled": false,
+    "sort_order": 34
+  },
+  {
+    "code": "GA",
+    "name": "Габон",
+    "city_selection_enabled": false,
+    "sort_order": 35
+  },
+  {
+    "code": "HT",
+    "name": "Гаити",
+    "city_selection_enabled": false,
+    "sort_order": 36
+  },
+  {
+    "code": "GY",
+    "name": "Гайана",
+    "city_selection_enabled": false,
+    "sort_order": 37
+  },
+  {
+    "code": "GM",
+    "name": "Гамбия",
+    "city_selection_enabled": false,
+    "sort_order": 38
+  },
+  {
+    "code": "GH",
+    "name": "Гана",
+    "city_selection_enabled": false,
+    "sort_order": 39
+  },
+  {
+    "code": "GT",
+    "name": "Гватемала",
+    "city_selection_enabled": false,
+    "sort_order": 40
+  },
+  {
+    "code": "GN",
+    "name": "Гвинея",
+    "city_selection_enabled": false,
+    "sort_order": 41
+  },
+  {
+    "code": "GW",
+    "name": "Гвинея-Бисау",
+    "city_selection_enabled": false,
+    "sort_order": 42
+  },
+  {
+    "code": "DE",
+    "name": "Германия",
+    "city_selection_enabled": false,
+    "sort_order": 43
+  },
+  {
+    "code": "HN",
+    "name": "Гондурас",
+    "city_selection_enabled": false,
+    "sort_order": 44
+  },
+  {
+    "code": "GD",
+    "name": "Гренада",
+    "city_selection_enabled": false,
+    "sort_order": 45
+  },
+  {
+    "code": "GR",
+    "name": "Греция",
+    "city_selection_enabled": false,
+    "sort_order": 46
+  },
+  {
+    "code": "GE",
+    "name": "Грузия",
+    "city_selection_enabled": false,
+    "sort_order": 47
+  },
+  {
+    "code": "DK",
+    "name": "Дания",
+    "city_selection_enabled": false,
+    "sort_order": 48
+  },
+  {
+    "code": "CD",
+    "name": "Демократическая Республика Конго",
+    "city_selection_enabled": false,
+    "sort_order": 49
+  },
+  {
+    "code": "DJ",
+    "name": "Джибути",
+    "city_selection_enabled": false,
+    "sort_order": 50
+  },
+  {
+    "code": "DM",
+    "name": "Доминика",
+    "city_selection_enabled": false,
+    "sort_order": 51
+  },
+  {
+    "code": "DO",
+    "name": "Доминиканская Республика",
+    "city_selection_enabled": false,
+    "sort_order": 52
+  },
+  {
+    "code": "EG",
+    "name": "Египет",
+    "city_selection_enabled": false,
+    "sort_order": 53
+  },
+  {
+    "code": "ZM",
+    "name": "Замбия",
+    "city_selection_enabled": false,
+    "sort_order": 54
+  },
+  {
+    "code": "ZW",
+    "name": "Зимбабве",
+    "city_selection_enabled": false,
+    "sort_order": 55
+  },
+  {
+    "code": "IL",
+    "name": "Израиль",
+    "city_selection_enabled": false,
+    "sort_order": 56
+  },
+  {
+    "code": "IN",
+    "name": "Индия",
+    "city_selection_enabled": false,
+    "sort_order": 57
+  },
+  {
+    "code": "ID",
+    "name": "Индонезия",
+    "city_selection_enabled": false,
+    "sort_order": 58
+  },
+  {
+    "code": "JO",
+    "name": "Иордания",
+    "city_selection_enabled": false,
+    "sort_order": 59
+  },
+  {
+    "code": "IQ",
+    "name": "Ирак",
+    "city_selection_enabled": false,
+    "sort_order": 60
+  },
+  {
+    "code": "IR",
+    "name": "Иран",
+    "city_selection_enabled": false,
+    "sort_order": 61
+  },
+  {
+    "code": "IE",
+    "name": "Ирландия",
+    "city_selection_enabled": false,
+    "sort_order": 62
+  },
+  {
+    "code": "IS",
+    "name": "Исландия",
+    "city_selection_enabled": false,
+    "sort_order": 63
+  },
+  {
+    "code": "ES",
+    "name": "Испания",
+    "city_selection_enabled": false,
+    "sort_order": 64
+  },
+  {
+    "code": "IT",
+    "name": "Италия",
+    "city_selection_enabled": false,
+    "sort_order": 65
+  },
+  {
+    "code": "YE",
+    "name": "Йемен",
+    "city_selection_enabled": false,
+    "sort_order": 66
+  },
+  {
+    "code": "CV",
+    "name": "Кабо-Верде",
+    "city_selection_enabled": false,
+    "sort_order": 67
+  },
+  {
+    "code": "KZ",
+    "name": "Казахстан",
+    "city_selection_enabled": false,
+    "sort_order": 68
+  },
+  {
+    "code": "KH",
+    "name": "Камбоджа",
+    "city_selection_enabled": false,
+    "sort_order": 69
+  },
+  {
+    "code": "CM",
+    "name": "Камерун",
+    "city_selection_enabled": false,
+    "sort_order": 70
+  },
+  {
+    "code": "CA",
+    "name": "Канада",
+    "city_selection_enabled": false,
+    "sort_order": 71
+  },
+  {
+    "code": "QA",
+    "name": "Катар",
+    "city_selection_enabled": false,
+    "sort_order": 72
+  },
+  {
+    "code": "KE",
+    "name": "Кения",
+    "city_selection_enabled": false,
+    "sort_order": 73
+  },
+  {
+    "code": "CY",
+    "name": "Кипр",
+    "city_selection_enabled": false,
+    "sort_order": 74
+  },
+  {
+    "code": "KG",
+    "name": "Киргизия",
+    "city_selection_enabled": false,
+    "sort_order": 75
+  },
+  {
+    "code": "KI",
+    "name": "Кирибати",
+    "city_selection_enabled": false,
+    "sort_order": 76
+  },
+  {
+    "code": "CN",
+    "name": "Китай",
+    "city_selection_enabled": false,
+    "sort_order": 77
+  },
+  {
+    "code": "CO",
+    "name": "Колумбия",
+    "city_selection_enabled": false,
+    "sort_order": 78
+  },
+  {
+    "code": "KM",
+    "name": "Коморы",
+    "city_selection_enabled": false,
+    "sort_order": 79
+  },
+  {
+    "code": "CG",
+    "name": "Конго",
+    "city_selection_enabled": false,
+    "sort_order": 80
+  },
+  {
+    "code": "CR",
+    "name": "Коста-Рика",
+    "city_selection_enabled": false,
+    "sort_order": 81
+  },
+  {
+    "code": "CI",
+    "name": "Кот-д'Ивуар",
+    "city_selection_enabled": false,
+    "sort_order": 82
+  },
+  {
+    "code": "CU",
+    "name": "Куба",
+    "city_selection_enabled": false,
+    "sort_order": 83
+  },
+  {
+    "code": "KW",
+    "name": "Кувейт",
+    "city_selection_enabled": false,
+    "sort_order": 84
+  },
+  {
+    "code": "LA",
+    "name": "Лаос",
+    "city_selection_enabled": false,
+    "sort_order": 85
+  },
+  {
+    "code": "LV",
+    "name": "Латвия",
+    "city_selection_enabled": false,
+    "sort_order": 86
+  },
+  {
+    "code": "LS",
+    "name": "Лесото",
+    "city_selection_enabled": false,
+    "sort_order": 87
+  },
+  {
+    "code": "LR",
+    "name": "Либерия",
+    "city_selection_enabled": false,
+    "sort_order": 88
+  },
+  {
+    "code": "LB",
+    "name": "Ливан",
+    "city_selection_enabled": false,
+    "sort_order": 89
+  },
+  {
+    "code": "LY",
+    "name": "Ливия",
+    "city_selection_enabled": false,
+    "sort_order": 90
+  },
+  {
+    "code": "LT",
+    "name": "Литва",
+    "city_selection_enabled": false,
+    "sort_order": 91
+  },
+  {
+    "code": "LI",
+    "name": "Лихтенштейн",
+    "city_selection_enabled": false,
+    "sort_order": 92
+  },
+  {
+    "code": "LU",
+    "name": "Люксембург",
+    "city_selection_enabled": false,
+    "sort_order": 93
+  },
+  {
+    "code": "MU",
+    "name": "Маврикий",
+    "city_selection_enabled": false,
+    "sort_order": 94
+  },
+  {
+    "code": "MR",
+    "name": "Мавритания",
+    "city_selection_enabled": false,
+    "sort_order": 95
+  },
+  {
+    "code": "MG",
+    "name": "Мадагаскар",
+    "city_selection_enabled": false,
+    "sort_order": 96
+  },
+  {
+    "code": "MW",
+    "name": "Малави",
+    "city_selection_enabled": false,
+    "sort_order": 97
+  },
+  {
+    "code": "MY",
+    "name": "Малайзия",
+    "city_selection_enabled": false,
+    "sort_order": 98
+  },
+  {
+    "code": "ML",
+    "name": "Мали",
+    "city_selection_enabled": false,
+    "sort_order": 99
+  },
+  {
+    "code": "MV",
+    "name": "Мальдивы",
+    "city_selection_enabled": false,
+    "sort_order": 100
+  },
+  {
+    "code": "MT",
+    "name": "Мальта",
+    "city_selection_enabled": false,
+    "sort_order": 101
+  },
+  {
+    "code": "MA",
+    "name": "Марокко",
+    "city_selection_enabled": false,
+    "sort_order": 102
+  },
+  {
+    "code": "MH",
+    "name": "Маршалловы Острова",
+    "city_selection_enabled": false,
+    "sort_order": 103
+  },
+  {
+    "code": "MX",
+    "name": "Мексика",
+    "city_selection_enabled": false,
+    "sort_order": 104
+  },
+  {
+    "code": "FM",
+    "name": "Микронезия",
+    "city_selection_enabled": false,
+    "sort_order": 105
+  },
+  {
+    "code": "MZ",
+    "name": "Мозамбик",
+    "city_selection_enabled": false,
+    "sort_order": 106
+  },
+  {
+    "code": "MD",
+    "name": "Молдова",
+    "city_selection_enabled": false,
+    "sort_order": 107
+  },
+  {
+    "code": "MC",
+    "name": "Монако",
+    "city_selection_enabled": false,
+    "sort_order": 108
+  },
+  {
+    "code": "MN",
+    "name": "Монголия",
+    "city_selection_enabled": false,
+    "sort_order": 109
+  },
+  {
+    "code": "MM",
+    "name": "Мьянма",
+    "city_selection_enabled": false,
+    "sort_order": 110
+  },
+  {
+    "code": "NA",
+    "name": "Намибия",
+    "city_selection_enabled": false,
+    "sort_order": 111
+  },
+  {
+    "code": "NR",
+    "name": "Науру",
+    "city_selection_enabled": false,
+    "sort_order": 112
+  },
+  {
+    "code": "NP",
+    "name": "Непал",
+    "city_selection_enabled": false,
+    "sort_order": 113
+  },
+  {
+    "code": "NE",
+    "name": "Нигер",
+    "city_selection_enabled": false,
+    "sort_order": 114
+  },
+  {
+    "code": "NG",
+    "name": "Нигерия",
+    "city_selection_enabled": false,
+    "sort_order": 115
+  },
+  {
+    "code": "NL",
+    "name": "Нидерланды",
+    "city_selection_enabled": false,
+    "sort_order": 116
+  },
+  {
+    "code": "NI",
+    "name": "Никарагуа",
+    "city_selection_enabled": false,
+    "sort_order": 117
+  },
+  {
+    "code": "NZ",
+    "name": "Новая Зеландия",
+    "city_selection_enabled": false,
+    "sort_order": 118
+  },
+  {
+    "code": "NO",
+    "name": "Норвегия",
+    "city_selection_enabled": false,
+    "sort_order": 119
+  },
+  {
+    "code": "AE",
+    "name": "Объединённые Арабские Эмираты",
+    "city_selection_enabled": false,
+    "sort_order": 120
+  },
+  {
+    "code": "OM",
+    "name": "Оман",
+    "city_selection_enabled": false,
+    "sort_order": 121
+  },
+  {
+    "code": "PK",
+    "name": "Пакистан",
+    "city_selection_enabled": false,
+    "sort_order": 122
+  },
+  {
+    "code": "PW",
+    "name": "Палау",
+    "city_selection_enabled": false,
+    "sort_order": 123
+  },
+  {
+    "code": "PS",
+    "name": "Палестина",
+    "city_selection_enabled": false,
+    "sort_order": 124
+  },
+  {
+    "code": "PA",
+    "name": "Панама",
+    "city_selection_enabled": false,
+    "sort_order": 125
+  },
+  {
+    "code": "PG",
+    "name": "Папуа — Новая Гвинея",
+    "city_selection_enabled": false,
+    "sort_order": 126
+  },
+  {
+    "code": "PY",
+    "name": "Парагвай",
+    "city_selection_enabled": false,
+    "sort_order": 127
+  },
+  {
+    "code": "PE",
+    "name": "Перу",
+    "city_selection_enabled": false,
+    "sort_order": 128
+  },
+  {
+    "code": "PL",
+    "name": "Польша",
+    "city_selection_enabled": false,
+    "sort_order": 129
+  },
+  {
+    "code": "PT",
+    "name": "Португалия",
+    "city_selection_enabled": false,
+    "sort_order": 130
+  },
+  {
+    "code": "RU",
+    "name": "Россия",
+    "city_selection_enabled": true,
+    "sort_order": 131
+  },
+  {
+    "code": "RW",
+    "name": "Руанда",
+    "city_selection_enabled": false,
+    "sort_order": 132
+  },
+  {
+    "code": "RO",
+    "name": "Румыния",
+    "city_selection_enabled": false,
+    "sort_order": 133
+  },
+  {
+    "code": "SV",
+    "name": "Сальвадор",
+    "city_selection_enabled": false,
+    "sort_order": 134
+  },
+  {
+    "code": "WS",
+    "name": "Самоа",
+    "city_selection_enabled": false,
+    "sort_order": 135
+  },
+  {
+    "code": "SM",
+    "name": "Сан-Марино",
+    "city_selection_enabled": false,
+    "sort_order": 136
+  },
+  {
+    "code": "ST",
+    "name": "Сан-Томе и Принсипи",
+    "city_selection_enabled": false,
+    "sort_order": 137
+  },
+  {
+    "code": "SA",
+    "name": "Саудовская Аравия",
+    "city_selection_enabled": false,
+    "sort_order": 138
+  },
+  {
+    "code": "KP",
+    "name": "Северная Корея",
+    "city_selection_enabled": false,
+    "sort_order": 139
+  },
+  {
+    "code": "MK",
+    "name": "Северная Македония",
+    "city_selection_enabled": false,
+    "sort_order": 140
+  },
+  {
+    "code": "SC",
+    "name": "Сейшельские Острова",
+    "city_selection_enabled": false,
+    "sort_order": 141
+  },
+  {
+    "code": "SN",
+    "name": "Сенегал",
+    "city_selection_enabled": false,
+    "sort_order": 142
+  },
+  {
+    "code": "VC",
+    "name": "Сент-Винсент и Гренадины",
+    "city_selection_enabled": false,
+    "sort_order": 143
+  },
+  {
+    "code": "KN",
+    "name": "Сент-Китс и Невис",
+    "city_selection_enabled": false,
+    "sort_order": 144
+  },
+  {
+    "code": "LC",
+    "name": "Сент-Люсия",
+    "city_selection_enabled": false,
+    "sort_order": 145
+  },
+  {
+    "code": "RS",
+    "name": "Сербия",
+    "city_selection_enabled": false,
+    "sort_order": 146
+  },
+  {
+    "code": "SG",
+    "name": "Сингапур",
+    "city_selection_enabled": false,
+    "sort_order": 147
+  },
+  {
+    "code": "SY",
+    "name": "Сирия",
+    "city_selection_enabled": false,
+    "sort_order": 148
+  },
+  {
+    "code": "SK",
+    "name": "Словакия",
+    "city_selection_enabled": false,
+    "sort_order": 149
+  },
+  {
+    "code": "SI",
+    "name": "Словения",
+    "city_selection_enabled": false,
+    "sort_order": 150
+  },
+  {
+    "code": "US",
+    "name": "Соединённые Штаты Америки",
+    "city_selection_enabled": false,
+    "sort_order": 151
+  },
+  {
+    "code": "SB",
+    "name": "Соломоновы Острова",
+    "city_selection_enabled": false,
+    "sort_order": 152
+  },
+  {
+    "code": "SO",
+    "name": "Сомали",
+    "city_selection_enabled": false,
+    "sort_order": 153
+  },
+  {
+    "code": "SD",
+    "name": "Судан",
+    "city_selection_enabled": false,
+    "sort_order": 154
+  },
+  {
+    "code": "SR",
+    "name": "Суринам",
+    "city_selection_enabled": false,
+    "sort_order": 155
+  },
+  {
+    "code": "SL",
+    "name": "Сьерра-Леоне",
+    "city_selection_enabled": false,
+    "sort_order": 156
+  },
+  {
+    "code": "TJ",
+    "name": "Таджикистан",
+    "city_selection_enabled": false,
+    "sort_order": 157
+  },
+  {
+    "code": "TH",
+    "name": "Таиланд",
+    "city_selection_enabled": false,
+    "sort_order": 158
+  },
+  {
+    "code": "TZ",
+    "name": "Танзания",
+    "city_selection_enabled": false,
+    "sort_order": 159
+  },
+  {
+    "code": "TL",
+    "name": "Тимор-Лешти",
+    "city_selection_enabled": false,
+    "sort_order": 160
+  },
+  {
+    "code": "TG",
+    "name": "Того",
+    "city_selection_enabled": false,
+    "sort_order": 161
+  },
+  {
+    "code": "TO",
+    "name": "Тонга",
+    "city_selection_enabled": false,
+    "sort_order": 162
+  },
+  {
+    "code": "TT",
+    "name": "Тринидад и Тобаго",
+    "city_selection_enabled": false,
+    "sort_order": 163
+  },
+  {
+    "code": "TV",
+    "name": "Тувалу",
+    "city_selection_enabled": false,
+    "sort_order": 164
+  },
+  {
+    "code": "TN",
+    "name": "Тунис",
+    "city_selection_enabled": false,
+    "sort_order": 165
+  },
+  {
+    "code": "TM",
+    "name": "Туркменистан",
+    "city_selection_enabled": false,
+    "sort_order": 166
+  },
+  {
+    "code": "TR",
+    "name": "Турция",
+    "city_selection_enabled": false,
+    "sort_order": 167
+  },
+  {
+    "code": "UG",
+    "name": "Уганда",
+    "city_selection_enabled": false,
+    "sort_order": 168
+  },
+  {
+    "code": "UZ",
+    "name": "Узбекистан",
+    "city_selection_enabled": false,
+    "sort_order": 169
+  },
+  {
+    "code": "UA",
+    "name": "Украина",
+    "city_selection_enabled": false,
+    "sort_order": 170
+  },
+  {
+    "code": "UY",
+    "name": "Уругвай",
+    "city_selection_enabled": false,
+    "sort_order": 171
+  },
+  {
+    "code": "FJ",
+    "name": "Фиджи",
+    "city_selection_enabled": false,
+    "sort_order": 172
+  },
+  {
+    "code": "PH",
+    "name": "Филиппины",
+    "city_selection_enabled": false,
+    "sort_order": 173
+  },
+  {
+    "code": "FI",
+    "name": "Финляндия",
+    "city_selection_enabled": false,
+    "sort_order": 174
+  },
+  {
+    "code": "FR",
+    "name": "Франция",
+    "city_selection_enabled": false,
+    "sort_order": 175
+  },
+  {
+    "code": "HR",
+    "name": "Хорватия",
+    "city_selection_enabled": false,
+    "sort_order": 176
+  },
+  {
+    "code": "CF",
+    "name": "Центральноафриканская Республика",
+    "city_selection_enabled": false,
+    "sort_order": 177
+  },
+  {
+    "code": "TD",
+    "name": "Чад",
+    "city_selection_enabled": false,
+    "sort_order": 178
+  },
+  {
+    "code": "ME",
+    "name": "Черногория",
+    "city_selection_enabled": false,
+    "sort_order": 179
+  },
+  {
+    "code": "CZ",
+    "name": "Чехия",
+    "city_selection_enabled": false,
+    "sort_order": 180
+  },
+  {
+    "code": "CL",
+    "name": "Чили",
+    "city_selection_enabled": false,
+    "sort_order": 181
+  },
+  {
+    "code": "CH",
+    "name": "Швейцария",
+    "city_selection_enabled": false,
+    "sort_order": 182
+  },
+  {
+    "code": "SE",
+    "name": "Швеция",
+    "city_selection_enabled": false,
+    "sort_order": 183
+  },
+  {
+    "code": "LK",
+    "name": "Шри-Ланка",
+    "city_selection_enabled": false,
+    "sort_order": 184
+  },
+  {
+    "code": "EC",
+    "name": "Эквадор",
+    "city_selection_enabled": false,
+    "sort_order": 185
+  },
+  {
+    "code": "GQ",
+    "name": "Экваториальная Гвинея",
+    "city_selection_enabled": false,
+    "sort_order": 186
+  },
+  {
+    "code": "ER",
+    "name": "Эритрея",
+    "city_selection_enabled": false,
+    "sort_order": 187
+  },
+  {
+    "code": "SZ",
+    "name": "Эсватини",
+    "city_selection_enabled": false,
+    "sort_order": 188
+  },
+  {
+    "code": "EE",
+    "name": "Эстония",
+    "city_selection_enabled": false,
+    "sort_order": 189
+  },
+  {
+    "code": "ET",
+    "name": "Эфиопия",
+    "city_selection_enabled": false,
+    "sort_order": 190
+  },
+  {
+    "code": "ZA",
+    "name": "Южная Африка",
+    "city_selection_enabled": false,
+    "sort_order": 191
+  },
+  {
+    "code": "KR",
+    "name": "Южная Корея",
+    "city_selection_enabled": false,
+    "sort_order": 192
+  },
+  {
+    "code": "SS",
+    "name": "Южный Судан",
+    "city_selection_enabled": false,
+    "sort_order": 193
+  },
+  {
+    "code": "JM",
+    "name": "Ямайка",
+    "city_selection_enabled": false,
+    "sort_order": 194
+  },
+  {
+    "code": "JP",
+    "name": "Япония",
+    "city_selection_enabled": false,
+    "sort_order": 195
+  }
+]

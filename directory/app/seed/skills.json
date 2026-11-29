@@ -1,0 +1,4133 @@
+[
+  {
+    "name": ".NET"
+  },
+  {
+    "name": ".NET Framework"
+  },
+  {
+    "name": ".NET MAUI"
+  },
+  {
+    "name": "1C:EDT"
+  },
+  {
+    "name": "1С-Битрикс"
+  },
+  {
+    "name": "1С:ERP"
+  },
+  {
+    "name": "1С:БСП"
+  },
+  {
+    "name": "1С:Бухгалтерия"
+  },
+  {
+    "name": "1С:Документооборот"
+  },
+  {
+    "name": "1С:ЗУП"
+  },
+  {
+    "name": "1С:Предприятие"
+  },
+  {
+    "name": "1С:СКД"
+  },
+  {
+    "name": "1С:Управление торговлей"
+  },
+  {
+    "name": "3D-моделирование"
+  },
+  {
+    "name": "A/B-тестирование"
+  },
+  {
+    "name": "ABAC"
+  },
+  {
+    "name": "ABAP"
+  },
+  {
+    "name": "Active Directory"
+  },
+  {
+    "name": "Actix Web"
+  },
+  {
+    "name": "Acunetix"
+  },
+  {
+    "name": "Adjust"
+  },
+  {
+    "name": "Adobe After Effects"
+  },
+  {
+    "name": "Adobe Audition"
+  },
+  {
+    "name": "Adobe Illustrator"
+  },
+  {
+    "name": "Adobe InDesign"
+  },
+  {
+    "name": "Adobe Photoshop"
+  },
+  {
+    "name": "Adobe Premiere Pro"
+  },
+  {
+    "name": "Adobe Substance 3D Designer"
+  },
+  {
+    "name": "Adobe Substance 3D Painter"
+  },
+  {
+    "name": "Adobe XD"
+  },
+  {
+    "name": "Affinity Designer"
+  },
+  {
+    "name": "Affinity Photo"
+  },
+  {
+    "name": "Ahrefs"
+  },
+  {
+    "name": "aiohttp"
+  },
+  {
+    "name": "Airbyte"
+  },
+  {
+    "name": "Airtable"
+  },
+  {
+    "name": "Albumentations"
+  },
+  {
+    "name": "Alembic"
+  },
+  {
+    "name": "Alertmanager"
+  },
+  {
+    "name": "Algolia"
+  },
+  {
+    "name": "Allure"
+  },
+  {
+    "name": "AlmaLinux"
+  },
+  {
+    "name": "Alpine Linux"
+  },
+  {
+    "name": "Alpine.js"
+  },
+  {
+    "name": "ALT Linux"
+  },
+  {
+    "name": "Altair"
+  },
+  {
+    "name": "Altium Designer"
+  },
+  {
+    "name": "Amazon Athena"
+  },
+  {
+    "name": "Amazon Aurora"
+  },
+  {
+    "name": "Amazon Bedrock"
+  },
+  {
+    "name": "Amazon CloudFront"
+  },
+  {
+    "name": "Amazon DynamoDB"
+  },
+  {
+    "name": "Amazon EC2"
+  },
+  {
+    "name": "Amazon ECS"
+  },
+  {
+    "name": "Amazon EKS"
+  },
+  {
+    "name": "Amazon EMR"
+  },
+  {
+    "name": "Amazon EventBridge"
+  },
+  {
+    "name": "Amazon Neptune"
+  },
+  {
+    "name": "Amazon RDS"
+  },
+  {
+    "name": "Amazon Redshift"
+  },
+  {
+    "name": "Amazon Route 53"
+  },
+  {
+    "name": "Amazon S3"
+  },
+  {
+    "name": "Amazon SageMaker"
+  },
+  {
+    "name": "Amazon SNS"
+  },
+  {
+    "name": "Amazon SQS"
+  },
+  {
+    "name": "Amazon VPC"
+  },
+  {
+    "name": "Amazon Web Services"
+  },
+  {
+    "name": "amoCRM"
+  },
+  {
+    "name": "Amplitude"
+  },
+  {
+    "name": "AMQP"
+  },
+  {
+    "name": "Anaplan"
+  },
+  {
+    "name": "Anchor"
+  },
+  {
+    "name": "Android Jetpack"
+  },
+  {
+    "name": "Android NDK"
+  },
+  {
+    "name": "Android SDK"
+  },
+  {
+    "name": "Android Studio"
+  },
+  {
+    "name": "Angular"
+  },
+  {
+    "name": "AngularJS"
+  },
+  {
+    "name": "Ansible"
+  },
+  {
+    "name": "Ansible AWX"
+  },
+  {
+    "name": "Ant"
+  },
+  {
+    "name": "Ant Design"
+  },
+  {
+    "name": "Apache ActiveMQ"
+  },
+  {
+    "name": "Apache Airflow"
+  },
+  {
+    "name": "Apache APISIX"
+  },
+  {
+    "name": "Apache Atlas"
+  },
+  {
+    "name": "Apache Avro"
+  },
+  {
+    "name": "Apache Beam"
+  },
+  {
+    "name": "Apache Camel"
+  },
+  {
+    "name": "Apache Cassandra"
+  },
+  {
+    "name": "Apache CouchDB"
+  },
+  {
+    "name": "Apache ECharts"
+  },
+  {
+    "name": "Apache Flink"
+  },
+  {
+    "name": "Apache Hadoop"
+  },
+  {
+    "name": "Apache HBase"
+  },
+  {
+    "name": "Apache Hive"
+  },
+  {
+    "name": "Apache HTTP Server"
+  },
+  {
+    "name": "Apache Hudi"
+  },
+  {
+    "name": "Apache Iceberg"
+  },
+  {
+    "name": "Apache JMeter"
+  },
+  {
+    "name": "Apache Kafka"
+  },
+  {
+    "name": "Apache Lucene"
+  },
+  {
+    "name": "Apache Maven"
+  },
+  {
+    "name": "Apache NiFi"
+  },
+  {
+    "name": "Apache ORC"
+  },
+  {
+    "name": "Apache Parquet"
+  },
+  {
+    "name": "Apache Pulsar"
+  },
+  {
+    "name": "Apache Solr"
+  },
+  {
+    "name": "Apache Spark"
+  },
+  {
+    "name": "Apache Superset"
+  },
+  {
+    "name": "Apache Tomcat"
+  },
+  {
+    "name": "Apex"
+  },
+  {
+    "name": "API Design"
+  },
+  {
+    "name": "App Store Connect"
+  },
+  {
+    "name": "App Store Optimization"
+  },
+  {
+    "name": "AppArmor"
+  },
+  {
+    "name": "Appian"
+  },
+  {
+    "name": "Appium"
+  },
+  {
+    "name": "AppMetrica"
+  },
+  {
+    "name": "AppsFlyer"
+  },
+  {
+    "name": "Appsmith"
+  },
+  {
+    "name": "ArangoDB"
+  },
+  {
+    "name": "ArchiMate"
+  },
+  {
+    "name": "ARCore"
+  },
+  {
+    "name": "Arduino"
+  },
+  {
+    "name": "Argo CD"
+  },
+  {
+    "name": "Argo Workflows"
+  },
+  {
+    "name": "ARKit"
+  },
+  {
+    "name": "ARM Cortex-M"
+  },
+  {
+    "name": "Artillery"
+  },
+  {
+    "name": "Arweave"
+  },
+  {
+    "name": "ASP.NET Core"
+  },
+  {
+    "name": "ASP.NET MVC"
+  },
+  {
+    "name": "Assembly"
+  },
+  {
+    "name": "AssertJ"
+  },
+  {
+    "name": "Astra Linux"
+  },
+  {
+    "name": "Astro"
+  },
+  {
+    "name": "AsyncAPI"
+  },
+  {
+    "name": "Autodesk 3ds Max"
+  },
+  {
+    "name": "Autodesk Maya"
+  },
+  {
+    "name": "Automation Anywhere"
+  },
+  {
+    "name": "Autopsy"
+  },
+  {
+    "name": "Avalonia"
+  },
+  {
+    "name": "AVFoundation"
+  },
+  {
+    "name": "AWS CDK"
+  },
+  {
+    "name": "AWS CloudFormation"
+  },
+  {
+    "name": "AWS CloudWatch"
+  },
+  {
+    "name": "AWS Fargate"
+  },
+  {
+    "name": "AWS Glue"
+  },
+  {
+    "name": "AWS IAM"
+  },
+  {
+    "name": "AWS Lambda"
+  },
+  {
+    "name": "AWS Step Functions"
+  },
+  {
+    "name": "axe-core"
+  },
+  {
+    "name": "Axum"
+  },
+  {
+    "name": "Axure RP"
+  },
+  {
+    "name": "Azure App Service"
+  },
+  {
+    "name": "Azure Blob Storage"
+  },
+  {
+    "name": "Azure Boards"
+  },
+  {
+    "name": "Azure Cosmos DB"
+  },
+  {
+    "name": "Azure Data Factory"
+  },
+  {
+    "name": "Azure Event Hubs"
+  },
+  {
+    "name": "Azure Functions"
+  },
+  {
+    "name": "Azure Key Vault"
+  },
+  {
+    "name": "Azure Kubernetes Service"
+  },
+  {
+    "name": "Azure Machine Learning"
+  },
+  {
+    "name": "Azure Monitor"
+  },
+  {
+    "name": "Azure Pipelines"
+  },
+  {
+    "name": "Azure Service Bus"
+  },
+  {
+    "name": "Azure Synapse Analytics"
+  },
+  {
+    "name": "Azure Virtual Machines"
+  },
+  {
+    "name": "Babel"
+  },
+  {
+    "name": "Babylon.js"
+  },
+  {
+    "name": "Bacula"
+  },
+  {
+    "name": "Balsamiq"
+  },
+  {
+    "name": "Bash"
+  },
+  {
+    "name": "Batch Processing"
+  },
+  {
+    "name": "Bazel"
+  },
+  {
+    "name": "BDD"
+  },
+  {
+    "name": "Behave"
+  },
+  {
+    "name": "BentoML"
+  },
+  {
+    "name": "BGP"
+  },
+  {
+    "name": "Bitbucket"
+  },
+  {
+    "name": "Bitcoin"
+  },
+  {
+    "name": "Bizagi"
+  },
+  {
+    "name": "Blazor"
+  },
+  {
+    "name": "Blender"
+  },
+  {
+    "name": "BLoC"
+  },
+  {
+    "name": "BloodHound"
+  },
+  {
+    "name": "Blue Prism"
+  },
+  {
+    "name": "Blue-Green Deployment"
+  },
+  {
+    "name": "Bluetooth Low Energy"
+  },
+  {
+    "name": "Bokeh"
+  },
+  {
+    "name": "Boolean Search"
+  },
+  {
+    "name": "Bootstrap"
+  },
+  {
+    "name": "BPMN"
+  },
+  {
+    "name": "Braze"
+  },
+  {
+    "name": "Bruno"
+  },
+  {
+    "name": "Bubble"
+  },
+  {
+    "name": "Budibase"
+  },
+  {
+    "name": "Buildah"
+  },
+  {
+    "name": "Buildkite"
+  },
+  {
+    "name": "Buildroot"
+  },
+  {
+    "name": "Bun"
+  },
+  {
+    "name": "Burp Suite"
+  },
+  {
+    "name": "C"
+  },
+  {
+    "name": "C#"
+  },
+  {
+    "name": "C++"
+  },
+  {
+    "name": "C4 Model"
+  },
+  {
+    "name": "Caddy"
+  },
+  {
+    "name": "CakePHP"
+  },
+  {
+    "name": "Calico"
+  },
+  {
+    "name": "Camunda"
+  },
+  {
+    "name": "CAN Bus"
+  },
+  {
+    "name": "Canary Deployment"
+  },
+  {
+    "name": "Capacity Planning"
+  },
+  {
+    "name": "Card Sorting"
+  },
+  {
+    "name": "Cargo"
+  },
+  {
+    "name": "CatBoost"
+  },
+  {
+    "name": "Catch2"
+  },
+  {
+    "name": "Celery"
+  },
+  {
+    "name": "Celonis"
+  },
+  {
+    "name": "Ceph"
+  },
+  {
+    "name": "Chai"
+  },
+  {
+    "name": "Chainalysis"
+  },
+  {
+    "name": "Chainlink"
+  },
+  {
+    "name": "Chakra UI"
+  },
+  {
+    "name": "Change Data Capture"
+  },
+  {
+    "name": "Chaos Engineering"
+  },
+  {
+    "name": "Chart.js"
+  },
+  {
+    "name": "Checkmarx"
+  },
+  {
+    "name": "Checkov"
+  },
+  {
+    "name": "Chef"
+  },
+  {
+    "name": "Chroma"
+  },
+  {
+    "name": "CI/CD"
+  },
+  {
+    "name": "Cilium"
+  },
+  {
+    "name": "Cinema 4D"
+  },
+  {
+    "name": "CircleCI"
+  },
+  {
+    "name": "Circom"
+  },
+  {
+    "name": "Circuit Breaker"
+  },
+  {
+    "name": "Cisco IOS"
+  },
+  {
+    "name": "Cisco NX-OS"
+  },
+  {
+    "name": "Clean Architecture"
+  },
+  {
+    "name": "ClearML"
+  },
+  {
+    "name": "ClickHouse"
+  },
+  {
+    "name": "Clojure"
+  },
+  {
+    "name": "Cloudflare"
+  },
+  {
+    "name": "CMake"
+  },
+  {
+    "name": "COBOL"
+  },
+  {
+    "name": "CocoaPods"
+  },
+  {
+    "name": "Cocos Creator"
+  },
+  {
+    "name": "Cocos2d-x"
+  },
+  {
+    "name": "CodeIgniter"
+  },
+  {
+    "name": "CodeQL"
+  },
+  {
+    "name": "Combine"
+  },
+  {
+    "name": "Compose Multiplatform"
+  },
+  {
+    "name": "Composer"
+  },
+  {
+    "name": "Conda"
+  },
+  {
+    "name": "Confluence"
+  },
+  {
+    "name": "Consul"
+  },
+  {
+    "name": "containerd"
+  },
+  {
+    "name": "Contentful"
+  },
+  {
+    "name": "Core Animation"
+  },
+  {
+    "name": "Core Data"
+  },
+  {
+    "name": "Core ML"
+  },
+  {
+    "name": "Core Web Vitals"
+  },
+  {
+    "name": "CorelDRAW"
+  },
+  {
+    "name": "Cortex XSOAR"
+  },
+  {
+    "name": "Cosign"
+  },
+  {
+    "name": "Cosmos SDK"
+  },
+  {
+    "name": "Couchbase"
+  },
+  {
+    "name": "CQRS"
+  },
+  {
+    "name": "Crossplane"
+  },
+  {
+    "name": "CSS"
+  },
+  {
+    "name": "CSS Flexbox"
+  },
+  {
+    "name": "CSS Grid"
+  },
+  {
+    "name": "CSS Modules"
+  },
+  {
+    "name": "Cucumber"
+  },
+  {
+    "name": "CUDA"
+  },
+  {
+    "name": "cuDF"
+  },
+  {
+    "name": "cuDNN"
+  },
+  {
+    "name": "Customer.io"
+  },
+  {
+    "name": "Cypress"
+  },
+  {
+    "name": "D3.js"
+  },
+  {
+    "name": "Dagger"
+  },
+  {
+    "name": "Dagster"
+  },
+  {
+    "name": "Dapper"
+  },
+  {
+    "name": "Dart"
+  },
+  {
+    "name": "Dask"
+  },
+  {
+    "name": "Data Contracts"
+  },
+  {
+    "name": "Data Lake"
+  },
+  {
+    "name": "Data Lakehouse"
+  },
+  {
+    "name": "Data Lineage"
+  },
+  {
+    "name": "Data Quality"
+  },
+  {
+    "name": "Data Vault"
+  },
+  {
+    "name": "Data Warehousing"
+  },
+  {
+    "name": "Databricks"
+  },
+  {
+    "name": "Datadog"
+  },
+  {
+    "name": "DataHub"
+  },
+  {
+    "name": "DaVinci Resolve"
+  },
+  {
+    "name": "DAX"
+  },
+  {
+    "name": "dbt"
+  },
+  {
+    "name": "DCF-моделирование"
+  },
+  {
+    "name": "Debezium"
+  },
+  {
+    "name": "Debian"
+  },
+  {
+    "name": "Deep Learning"
+  },
+  {
+    "name": "DeepEval"
+  },
+  {
+    "name": "Defold"
+  },
+  {
+    "name": "Delta Lake"
+  },
+  {
+    "name": "Deno"
+  },
+  {
+    "name": "Detection Engineering"
+  },
+  {
+    "name": "Detectron2"
+  },
+  {
+    "name": "Detox"
+  },
+  {
+    "name": "Device Tree"
+  },
+  {
+    "name": "DHCP"
+  },
+  {
+    "name": "diagrams.net"
+  },
+  {
+    "name": "Diesel"
+  },
+  {
+    "name": "DigitalOcean"
+  },
+  {
+    "name": "Dimensional Modeling"
+  },
+  {
+    "name": "Directus"
+  },
+  {
+    "name": "DirectX"
+  },
+  {
+    "name": "Disaster Recovery"
+  },
+  {
+    "name": "Display & Video 360"
+  },
+  {
+    "name": "Django"
+  },
+  {
+    "name": "Django REST Framework"
+  },
+  {
+    "name": "DLP"
+  },
+  {
+    "name": "DMN"
+  },
+  {
+    "name": "DNS"
+  },
+  {
+    "name": "Docker"
+  },
+  {
+    "name": "Docker Compose"
+  },
+  {
+    "name": "Doctrine"
+  },
+  {
+    "name": "Domain-Driven Design"
+  },
+  {
+    "name": "dplyr"
+  },
+  {
+    "name": "Drizzle ORM"
+  },
+  {
+    "name": "Drupal"
+  },
+  {
+    "name": "DSPy"
+  },
+  {
+    "name": "DuckDB"
+  },
+  {
+    "name": "Dune"
+  },
+  {
+    "name": "DVC"
+  },
+  {
+    "name": "Echidna"
+  },
+  {
+    "name": "Echo"
+  },
+  {
+    "name": "Ecto"
+  },
+  {
+    "name": "EDR"
+  },
+  {
+    "name": "Elastic APM"
+  },
+  {
+    "name": "Elastic Security"
+  },
+  {
+    "name": "Elasticsearch"
+  },
+  {
+    "name": "Electron"
+  },
+  {
+    "name": "Elixir"
+  },
+  {
+    "name": "ELT"
+  },
+  {
+    "name": "Email-верстка"
+  },
+  {
+    "name": "Embedded Linux"
+  },
+  {
+    "name": "Emotion"
+  },
+  {
+    "name": "End-to-End тестирование"
+  },
+  {
+    "name": "Entity Framework"
+  },
+  {
+    "name": "Entity Framework Core"
+  },
+  {
+    "name": "Envoy"
+  },
+  {
+    "name": "ER-моделирование"
+  },
+  {
+    "name": "Erlang"
+  },
+  {
+    "name": "esbuild"
+  },
+  {
+    "name": "ESLint"
+  },
+  {
+    "name": "ESP-IDF"
+  },
+  {
+    "name": "ESP32"
+  },
+  {
+    "name": "Espresso"
+  },
+  {
+    "name": "etcd"
+  },
+  {
+    "name": "Ethereum"
+  },
+  {
+    "name": "Ethereum Virtual Machine"
+  },
+  {
+    "name": "ethers.js"
+  },
+  {
+    "name": "Etherscan"
+  },
+  {
+    "name": "ETL"
+  },
+  {
+    "name": "Event Sourcing"
+  },
+  {
+    "name": "Event-Driven Architecture"
+  },
+  {
+    "name": "Evidently"
+  },
+  {
+    "name": "Expo"
+  },
+  {
+    "name": "Exposed"
+  },
+  {
+    "name": "Express"
+  },
+  {
+    "name": "F#"
+  },
+  {
+    "name": "FAISS"
+  },
+  {
+    "name": "Falco"
+  },
+  {
+    "name": "FastAPI"
+  },
+  {
+    "name": "Fastify"
+  },
+  {
+    "name": "Fastlane"
+  },
+  {
+    "name": "fastText"
+  },
+  {
+    "name": "Feast"
+  },
+  {
+    "name": "Feature Engineering"
+  },
+  {
+    "name": "Feature Flags"
+  },
+  {
+    "name": "Fiber"
+  },
+  {
+    "name": "FigJam"
+  },
+  {
+    "name": "Figma"
+  },
+  {
+    "name": "Filebeat"
+  },
+  {
+    "name": "Final Cut Pro"
+  },
+  {
+    "name": "Fine-tuning LLM"
+  },
+  {
+    "name": "FineBI"
+  },
+  {
+    "name": "Firebase"
+  },
+  {
+    "name": "Firebase Firestore"
+  },
+  {
+    "name": "Firebird"
+  },
+  {
+    "name": "Fivetran"
+  },
+  {
+    "name": "Flask"
+  },
+  {
+    "name": "Flipside"
+  },
+  {
+    "name": "Fluent Bit"
+  },
+  {
+    "name": "Fluentd"
+  },
+  {
+    "name": "Flutter"
+  },
+  {
+    "name": "Flux"
+  },
+  {
+    "name": "Flyway"
+  },
+  {
+    "name": "FMOD"
+  },
+  {
+    "name": "Formik"
+  },
+  {
+    "name": "Fortify"
+  },
+  {
+    "name": "Fortran"
+  },
+  {
+    "name": "Foundry"
+  },
+  {
+    "name": "FPGA"
+  },
+  {
+    "name": "Framer"
+  },
+  {
+    "name": "FreeBSD"
+  },
+  {
+    "name": "FreeIPA"
+  },
+  {
+    "name": "FreeRTOS"
+  },
+  {
+    "name": "Freshdesk"
+  },
+  {
+    "name": "Frida"
+  },
+  {
+    "name": "FunC"
+  },
+  {
+    "name": "Function Calling"
+  },
+  {
+    "name": "Fuzzing"
+  },
+  {
+    "name": "GameMaker"
+  },
+  {
+    "name": "Gatling"
+  },
+  {
+    "name": "Gauge"
+  },
+  {
+    "name": "Gazebo"
+  },
+  {
+    "name": "GDB"
+  },
+  {
+    "name": "GDScript"
+  },
+  {
+    "name": "Gensim"
+  },
+  {
+    "name": "ggplot2"
+  },
+  {
+    "name": "Ghidra"
+  },
+  {
+    "name": "Ghost"
+  },
+  {
+    "name": "GIMP"
+  },
+  {
+    "name": "Gin"
+  },
+  {
+    "name": "Git"
+  },
+  {
+    "name": "GitHub"
+  },
+  {
+    "name": "GitHub Actions"
+  },
+  {
+    "name": "GitLab"
+  },
+  {
+    "name": "GitLab CI/CD"
+  },
+  {
+    "name": "Gitleaks"
+  },
+  {
+    "name": "GitOps"
+  },
+  {
+    "name": "Glassnode"
+  },
+  {
+    "name": "GLPI"
+  },
+  {
+    "name": "GLSL"
+  },
+  {
+    "name": "GNU Make"
+  },
+  {
+    "name": "Go"
+  },
+  {
+    "name": "Godot"
+  },
+  {
+    "name": "Google Ad Manager"
+  },
+  {
+    "name": "Google Ads"
+  },
+  {
+    "name": "Google Analytics"
+  },
+  {
+    "name": "Google BigQuery"
+  },
+  {
+    "name": "Google Cloud"
+  },
+  {
+    "name": "Google Cloud Dataflow"
+  },
+  {
+    "name": "Google Cloud Monitoring"
+  },
+  {
+    "name": "Google Cloud Pub/Sub"
+  },
+  {
+    "name": "Google Cloud Run"
+  },
+  {
+    "name": "Google Cloud Spanner"
+  },
+  {
+    "name": "Google Cloud SQL"
+  },
+  {
+    "name": "Google Cloud Storage"
+  },
+  {
+    "name": "Google Compute Engine"
+  },
+  {
+    "name": "Google Keyword Planner"
+  },
+  {
+    "name": "Google Kubernetes Engine"
+  },
+  {
+    "name": "Google Play Console"
+  },
+  {
+    "name": "Google Search Console"
+  },
+  {
+    "name": "Google Sheets"
+  },
+  {
+    "name": "Google Tag Manager"
+  },
+  {
+    "name": "Google Trends"
+  },
+  {
+    "name": "Google Vertex AI"
+  },
+  {
+    "name": "GoogleTest"
+  },
+  {
+    "name": "GORM"
+  },
+  {
+    "name": "GraalVM"
+  },
+  {
+    "name": "Gradle"
+  },
+  {
+    "name": "Grafana"
+  },
+  {
+    "name": "Grafana Loki"
+  },
+  {
+    "name": "Grafana Mimir"
+  },
+  {
+    "name": "Grafana Tempo"
+  },
+  {
+    "name": "GraphQL"
+  },
+  {
+    "name": "Great Expectations"
+  },
+  {
+    "name": "Greenhouse"
+  },
+  {
+    "name": "Greenplum"
+  },
+  {
+    "name": "Groovy"
+  },
+  {
+    "name": "Group Policy"
+  },
+  {
+    "name": "GrowthBook"
+  },
+  {
+    "name": "gRPC"
+  },
+  {
+    "name": "Grype"
+  },
+  {
+    "name": "GSAP"
+  },
+  {
+    "name": "Gunicorn"
+  },
+  {
+    "name": "Hangfire"
+  },
+  {
+    "name": "HAProxy"
+  },
+  {
+    "name": "Harbor"
+  },
+  {
+    "name": "Hardening"
+  },
+  {
+    "name": "Hardhat"
+  },
+  {
+    "name": "Hashcat"
+  },
+  {
+    "name": "HashiCorp Vault"
+  },
+  {
+    "name": "Haskell"
+  },
+  {
+    "name": "Haystack"
+  },
+  {
+    "name": "HDFS"
+  },
+  {
+    "name": "Heap"
+  },
+  {
+    "name": "Helm"
+  },
+  {
+    "name": "Heroku"
+  },
+  {
+    "name": "Hexagonal Architecture"
+  },
+  {
+    "name": "Hibernate"
+  },
+  {
+    "name": "Hilt"
+  },
+  {
+    "name": "HLSL"
+  },
+  {
+    "name": "Hono"
+  },
+  {
+    "name": "Hotjar"
+  },
+  {
+    "name": "Houdini"
+  },
+  {
+    "name": "HR-аналитика"
+  },
+  {
+    "name": "HTML"
+  },
+  {
+    "name": "HTMX"
+  },
+  {
+    "name": "HTTP"
+  },
+  {
+    "name": "http4s"
+  },
+  {
+    "name": "HubSpot"
+  },
+  {
+    "name": "Hugging Face Accelerate"
+  },
+  {
+    "name": "Hugging Face Datasets"
+  },
+  {
+    "name": "Hugging Face Diffusers"
+  },
+  {
+    "name": "Hugging Face PEFT"
+  },
+  {
+    "name": "Hugging Face Transformers"
+  },
+  {
+    "name": "Huntflow"
+  },
+  {
+    "name": "Hydra"
+  },
+  {
+    "name": "Hyper-V"
+  },
+  {
+    "name": "Hyperledger Fabric"
+  },
+  {
+    "name": "Hyperopt"
+  },
+  {
+    "name": "Hypothesis"
+  },
+  {
+    "name": "I2C"
+  },
+  {
+    "name": "IAR Embedded Workbench"
+  },
+  {
+    "name": "IBM Cognos Analytics"
+  },
+  {
+    "name": "IBM Db2"
+  },
+  {
+    "name": "IBM MQ"
+  },
+  {
+    "name": "IBM QRadar"
+  },
+  {
+    "name": "Icinga"
+  },
+  {
+    "name": "IDA Pro"
+  },
+  {
+    "name": "IDEF0"
+  },
+  {
+    "name": "Impacket"
+  },
+  {
+    "name": "InfluxDB"
+  },
+  {
+    "name": "Infrastructure as Code"
+  },
+  {
+    "name": "Inkscape"
+  },
+  {
+    "name": "Insomnia"
+  },
+  {
+    "name": "Intercom"
+  },
+  {
+    "name": "IPFS"
+  },
+  {
+    "name": "IPsec"
+  },
+  {
+    "name": "iptables"
+  },
+  {
+    "name": "IPv6"
+  },
+  {
+    "name": "Istio"
+  },
+  {
+    "name": "Jaeger"
+  },
+  {
+    "name": "Jakarta EE"
+  },
+  {
+    "name": "Jakarta Persistence"
+  },
+  {
+    "name": "Jasmine"
+  },
+  {
+    "name": "Java"
+  },
+  {
+    "name": "JavaFX"
+  },
+  {
+    "name": "JavaScript"
+  },
+  {
+    "name": "JAX"
+  },
+  {
+    "name": "Jenkins"
+  },
+  {
+    "name": "Jest"
+  },
+  {
+    "name": "Jetpack Compose"
+  },
+  {
+    "name": "Jetty"
+  },
+  {
+    "name": "JFrog Artifactory"
+  },
+  {
+    "name": "Jira"
+  },
+  {
+    "name": "Jira Service Management"
+  },
+  {
+    "name": "John the Ripper"
+  },
+  {
+    "name": "Joomla"
+  },
+  {
+    "name": "jOOQ"
+  },
+  {
+    "name": "jQuery"
+  },
+  {
+    "name": "JSON"
+  },
+  {
+    "name": "JSON Schema"
+  },
+  {
+    "name": "JTAG"
+  },
+  {
+    "name": "Julia"
+  },
+  {
+    "name": "Juniper Junos"
+  },
+  {
+    "name": "JUnit"
+  },
+  {
+    "name": "Jupyter"
+  },
+  {
+    "name": "JWT"
+  },
+  {
+    "name": "K3s"
+  },
+  {
+    "name": "k6"
+  },
+  {
+    "name": "Kafka Connect"
+  },
+  {
+    "name": "Kafka Streams"
+  },
+  {
+    "name": "Kali Linux"
+  },
+  {
+    "name": "Kaniko"
+  },
+  {
+    "name": "Karate"
+  },
+  {
+    "name": "KEDA"
+  },
+  {
+    "name": "Keil MDK"
+  },
+  {
+    "name": "Keras"
+  },
+  {
+    "name": "Kerberos"
+  },
+  {
+    "name": "Key Collector"
+  },
+  {
+    "name": "Keycloak"
+  },
+  {
+    "name": "Keys.so"
+  },
+  {
+    "name": "Kibana"
+  },
+  {
+    "name": "KiCad"
+  },
+  {
+    "name": "Koa"
+  },
+  {
+    "name": "Kong Gateway"
+  },
+  {
+    "name": "Kotlin"
+  },
+  {
+    "name": "Kotlin Coroutines"
+  },
+  {
+    "name": "Kotlin Multiplatform"
+  },
+  {
+    "name": "Krita"
+  },
+  {
+    "name": "KServe"
+  },
+  {
+    "name": "ksqlDB"
+  },
+  {
+    "name": "Ktor"
+  },
+  {
+    "name": "Kubeflow"
+  },
+  {
+    "name": "Kubernetes"
+  },
+  {
+    "name": "Kustomize"
+  },
+  {
+    "name": "KVM"
+  },
+  {
+    "name": "LangChain"
+  },
+  {
+    "name": "Langfuse"
+  },
+  {
+    "name": "LangGraph"
+  },
+  {
+    "name": "LangSmith"
+  },
+  {
+    "name": "Laravel"
+  },
+  {
+    "name": "LaunchDarkly"
+  },
+  {
+    "name": "LDAP"
+  },
+  {
+    "name": "Less"
+  },
+  {
+    "name": "Lever"
+  },
+  {
+    "name": "libGDX"
+  },
+  {
+    "name": "LightGBM"
+  },
+  {
+    "name": "Lighthouse"
+  },
+  {
+    "name": "Linear"
+  },
+  {
+    "name": "LinkedIn Recruiter"
+  },
+  {
+    "name": "Linkerd"
+  },
+  {
+    "name": "LINQ"
+  },
+  {
+    "name": "Linux"
+  },
+  {
+    "name": "Linux Kernel Development"
+  },
+  {
+    "name": "Liquibase"
+  },
+  {
+    "name": "llama.cpp"
+  },
+  {
+    "name": "LlamaIndex"
+  },
+  {
+    "name": "LLDB"
+  },
+  {
+    "name": "LoadRunner"
+  },
+  {
+    "name": "Locust"
+  },
+  {
+    "name": "Logstash"
+  },
+  {
+    "name": "Looker"
+  },
+  {
+    "name": "Looker Studio"
+  },
+  {
+    "name": "LookML"
+  },
+  {
+    "name": "LoRA"
+  },
+  {
+    "name": "LoRaWAN"
+  },
+  {
+    "name": "Lottie"
+  },
+  {
+    "name": "Lua"
+  },
+  {
+    "name": "Luau"
+  },
+  {
+    "name": "Luigi"
+  },
+  {
+    "name": "LVM"
+  },
+  {
+    "name": "macOS"
+  },
+  {
+    "name": "Maestro"
+  },
+  {
+    "name": "Magento"
+  },
+  {
+    "name": "Mailchimp"
+  },
+  {
+    "name": "Make"
+  },
+  {
+    "name": "Manticore"
+  },
+  {
+    "name": "MariaDB"
+  },
+  {
+    "name": "Marmoset Toolbag"
+  },
+  {
+    "name": "Material UI"
+  },
+  {
+    "name": "MATLAB"
+  },
+  {
+    "name": "Matplotlib"
+  },
+  {
+    "name": "Meilisearch"
+  },
+  {
+    "name": "Meltano"
+  },
+  {
+    "name": "Memcached"
+  },
+  {
+    "name": "Mendix"
+  },
+  {
+    "name": "Mermaid"
+  },
+  {
+    "name": "Meta Ads Manager"
+  },
+  {
+    "name": "Metabase"
+  },
+  {
+    "name": "Metal"
+  },
+  {
+    "name": "Metasploit"
+  },
+  {
+    "name": "Micronaut"
+  },
+  {
+    "name": "Microsoft Azure"
+  },
+  {
+    "name": "Microsoft Clarity"
+  },
+  {
+    "name": "Microsoft Configuration Manager"
+  },
+  {
+    "name": "Microsoft Dataverse"
+  },
+  {
+    "name": "Microsoft Dynamics 365"
+  },
+  {
+    "name": "Microsoft Entra ID"
+  },
+  {
+    "name": "Microsoft Excel"
+  },
+  {
+    "name": "Microsoft Fabric"
+  },
+  {
+    "name": "Microsoft IIS"
+  },
+  {
+    "name": "Microsoft Intune"
+  },
+  {
+    "name": "Microsoft Power Apps"
+  },
+  {
+    "name": "Microsoft Power Automate"
+  },
+  {
+    "name": "Microsoft Power BI"
+  },
+  {
+    "name": "Microsoft Power Pages"
+  },
+  {
+    "name": "Microsoft Project"
+  },
+  {
+    "name": "Microsoft Sentinel"
+  },
+  {
+    "name": "Microsoft SQL Server"
+  },
+  {
+    "name": "Microsoft Visio"
+  },
+  {
+    "name": "MikroTik RouterOS"
+  },
+  {
+    "name": "Milvus"
+  },
+  {
+    "name": "Mindbox"
+  },
+  {
+    "name": "MinIO"
+  },
+  {
+    "name": "Miro"
+  },
+  {
+    "name": "Mirror Networking"
+  },
+  {
+    "name": "MISP"
+  },
+  {
+    "name": "MITRE ATT&CK"
+  },
+  {
+    "name": "Mixpanel"
+  },
+  {
+    "name": "MJML"
+  },
+  {
+    "name": "MLflow"
+  },
+  {
+    "name": "MobX"
+  },
+  {
+    "name": "Mocha"
+  },
+  {
+    "name": "Mockito"
+  },
+  {
+    "name": "MockServer"
+  },
+  {
+    "name": "Modbus"
+  },
+  {
+    "name": "Model Context Protocol"
+  },
+  {
+    "name": "MongoDB"
+  },
+  {
+    "name": "Moq"
+  },
+  {
+    "name": "Move"
+  },
+  {
+    "name": "mParticle"
+  },
+  {
+    "name": "MPLS"
+  },
+  {
+    "name": "MQTT"
+  },
+  {
+    "name": "MSBuild"
+  },
+  {
+    "name": "MSTest"
+  },
+  {
+    "name": "MuleSoft"
+  },
+  {
+    "name": "MyBatis"
+  },
+  {
+    "name": "MySQL"
+  },
+  {
+    "name": "n8n"
+  },
+  {
+    "name": "Nagios"
+  },
+  {
+    "name": "Nansen"
+  },
+  {
+    "name": "Natasha"
+  },
+  {
+    "name": "NATS"
+  },
+  {
+    "name": "Neo4j"
+  },
+  {
+    "name": "Nessus"
+  },
+  {
+    "name": "NestJS"
+  },
+  {
+    "name": "NetBox"
+  },
+  {
+    "name": "Netdata"
+  },
+  {
+    "name": "Netlify"
+  },
+  {
+    "name": "New Relic"
+  },
+  {
+    "name": "Newman"
+  },
+  {
+    "name": "Nexpose"
+  },
+  {
+    "name": "Next.js"
+  },
+  {
+    "name": "Nexus Repository"
+  },
+  {
+    "name": "NFS"
+  },
+  {
+    "name": "nftables"
+  },
+  {
+    "name": "NGINX"
+  },
+  {
+    "name": "NgRx"
+  },
+  {
+    "name": "Nikto"
+  },
+  {
+    "name": "Ninja"
+  },
+  {
+    "name": "Nix"
+  },
+  {
+    "name": "NLTK"
+  },
+  {
+    "name": "Nmap"
+  },
+  {
+    "name": "Node.js"
+  },
+  {
+    "name": "Noir"
+  },
+  {
+    "name": "Notion"
+  },
+  {
+    "name": "npm"
+  },
+  {
+    "name": "Nuclei"
+  },
+  {
+    "name": "NuGet"
+  },
+  {
+    "name": "Nuke"
+  },
+  {
+    "name": "NumPy"
+  },
+  {
+    "name": "NUnit"
+  },
+  {
+    "name": "Nuxt"
+  },
+  {
+    "name": "NVIDIA Triton Inference Server"
+  },
+  {
+    "name": "OAuth 2.0"
+  },
+  {
+    "name": "Objective-C"
+  },
+  {
+    "name": "OCaml"
+  },
+  {
+    "name": "OkHttp"
+  },
+  {
+    "name": "Ollama"
+  },
+  {
+    "name": "On-chain анализ"
+  },
+  {
+    "name": "OneScript"
+  },
+  {
+    "name": "ONNX"
+  },
+  {
+    "name": "ONNX Runtime"
+  },
+  {
+    "name": "OPC UA"
+  },
+  {
+    "name": "Open3D"
+  },
+  {
+    "name": "OpenAPI"
+  },
+  {
+    "name": "OpenCV"
+  },
+  {
+    "name": "OpenGL"
+  },
+  {
+    "name": "OpenID Connect"
+  },
+  {
+    "name": "OpenLineage"
+  },
+  {
+    "name": "OpenMetadata"
+  },
+  {
+    "name": "OpenOCD"
+  },
+  {
+    "name": "OpenSearch"
+  },
+  {
+    "name": "OpenSearch Dashboards"
+  },
+  {
+    "name": "OpenShift"
+  },
+  {
+    "name": "OpenStack"
+  },
+  {
+    "name": "OpenTelemetry"
+  },
+  {
+    "name": "OpenTofu"
+  },
+  {
+    "name": "OpenVAS"
+  },
+  {
+    "name": "OpenVINO"
+  },
+  {
+    "name": "OpenVPN"
+  },
+  {
+    "name": "OpenXR"
+  },
+  {
+    "name": "OpenZeppelin Contracts"
+  },
+  {
+    "name": "OPNsense"
+  },
+  {
+    "name": "Optimizely"
+  },
+  {
+    "name": "Optuna"
+  },
+  {
+    "name": "Oracle Analytics"
+  },
+  {
+    "name": "Oracle Database"
+  },
+  {
+    "name": "OSPF"
+  },
+  {
+    "name": "osquery"
+  },
+  {
+    "name": "OSSEC"
+  },
+  {
+    "name": "OTRS"
+  },
+  {
+    "name": "OutSystems"
+  },
+  {
+    "name": "OWASP Dependency-Check"
+  },
+  {
+    "name": "OWASP ZAP"
+  },
+  {
+    "name": "Packer"
+  },
+  {
+    "name": "Pact"
+  },
+  {
+    "name": "PaddleOCR"
+  },
+  {
+    "name": "PagerDuty"
+  },
+  {
+    "name": "pandas"
+  },
+  {
+    "name": "Parcel"
+  },
+  {
+    "name": "Parrot Security"
+  },
+  {
+    "name": "Patroni"
+  },
+  {
+    "name": "Pendo"
+  },
+  {
+    "name": "Penpot"
+  },
+  {
+    "name": "Perforce Helix Core"
+  },
+  {
+    "name": "Perl"
+  },
+  {
+    "name": "Pest"
+  },
+  {
+    "name": "pfSense"
+  },
+  {
+    "name": "pgBackRest"
+  },
+  {
+    "name": "PgBouncer"
+  },
+  {
+    "name": "pgvector"
+  },
+  {
+    "name": "Phaser"
+  },
+  {
+    "name": "Phoenix"
+  },
+  {
+    "name": "Photon Fusion"
+  },
+  {
+    "name": "PHP"
+  },
+  {
+    "name": "PHPUnit"
+  },
+  {
+    "name": "Pillow"
+  },
+  {
+    "name": "Pinecone"
+  },
+  {
+    "name": "Pinia"
+  },
+  {
+    "name": "pip"
+  },
+  {
+    "name": "Pipedrive"
+  },
+  {
+    "name": "PixiJS"
+  },
+  {
+    "name": "PKI"
+  },
+  {
+    "name": "PL/pgSQL"
+  },
+  {
+    "name": "PL/SQL"
+  },
+  {
+    "name": "PlantUML"
+  },
+  {
+    "name": "PlatformIO"
+  },
+  {
+    "name": "Play Framework"
+  },
+  {
+    "name": "Playwright"
+  },
+  {
+    "name": "Plotly"
+  },
+  {
+    "name": "pnpm"
+  },
+  {
+    "name": "Podman"
+  },
+  {
+    "name": "Poetry"
+  },
+  {
+    "name": "Polars"
+  },
+  {
+    "name": "PostGIS"
+  },
+  {
+    "name": "PostgreSQL"
+  },
+  {
+    "name": "PostHog"
+  },
+  {
+    "name": "Postman"
+  },
+  {
+    "name": "Potok"
+  },
+  {
+    "name": "Power Query"
+  },
+  {
+    "name": "PowerShell"
+  },
+  {
+    "name": "Prefect"
+  },
+  {
+    "name": "Presto"
+  },
+  {
+    "name": "Prettier"
+  },
+  {
+    "name": "Principle"
+  },
+  {
+    "name": "Prisma"
+  },
+  {
+    "name": "Process Mining"
+  },
+  {
+    "name": "Progressive Web Apps"
+  },
+  {
+    "name": "Project Reactor"
+  },
+  {
+    "name": "Prometheus"
+  },
+  {
+    "name": "Prompt Engineering"
+  },
+  {
+    "name": "Protocol Buffers"
+  },
+  {
+    "name": "ProtoPie"
+  },
+  {
+    "name": "Proxmox VE"
+  },
+  {
+    "name": "Pulumi"
+  },
+  {
+    "name": "Puppet"
+  },
+  {
+    "name": "Puppeteer"
+  },
+  {
+    "name": "Pydantic"
+  },
+  {
+    "name": "PyQt"
+  },
+  {
+    "name": "PySide"
+  },
+  {
+    "name": "PySpark"
+  },
+  {
+    "name": "pytest"
+  },
+  {
+    "name": "Python"
+  },
+  {
+    "name": "PyTorch"
+  },
+  {
+    "name": "PyTorch Lightning"
+  },
+  {
+    "name": "Qase"
+  },
+  {
+    "name": "Qdrant"
+  },
+  {
+    "name": "QEMU"
+  },
+  {
+    "name": "Qlik Sense"
+  },
+  {
+    "name": "QlikView"
+  },
+  {
+    "name": "QLoRA"
+  },
+  {
+    "name": "QoS"
+  },
+  {
+    "name": "Qt"
+  },
+  {
+    "name": "Qualys VMDR"
+  },
+  {
+    "name": "Quarkus"
+  },
+  {
+    "name": "QuestDB"
+  },
+  {
+    "name": "Qwik"
+  },
+  {
+    "name": "R"
+  },
+  {
+    "name": "RabbitMQ"
+  },
+  {
+    "name": "Radare2"
+  },
+  {
+    "name": "Radix UI"
+  },
+  {
+    "name": "Ragas"
+  },
+  {
+    "name": "RAID"
+  },
+  {
+    "name": "Rancher"
+  },
+  {
+    "name": "RAPIDS"
+  },
+  {
+    "name": "Raspberry Pi"
+  },
+  {
+    "name": "Ray"
+  },
+  {
+    "name": "Ray Tune"
+  },
+  {
+    "name": "RBAC"
+  },
+  {
+    "name": "React"
+  },
+  {
+    "name": "React Hook Form"
+  },
+  {
+    "name": "React Native"
+  },
+  {
+    "name": "React Navigation"
+  },
+  {
+    "name": "React Router"
+  },
+  {
+    "name": "Red Hat Enterprise Linux"
+  },
+  {
+    "name": "Redash"
+  },
+  {
+    "name": "Redis"
+  },
+  {
+    "name": "Redmine"
+  },
+  {
+    "name": "Redux"
+  },
+  {
+    "name": "Redux Toolkit"
+  },
+  {
+    "name": "Remix IDE"
+  },
+  {
+    "name": "ReportPortal"
+  },
+  {
+    "name": "REST"
+  },
+  {
+    "name": "REST Assured"
+  },
+  {
+    "name": "Retool"
+  },
+  {
+    "name": "Retrieval-Augmented Generation"
+  },
+  {
+    "name": "Retrofit"
+  },
+  {
+    "name": "RFM-анализ"
+  },
+  {
+    "name": "RISC-V"
+  },
+  {
+    "name": "Rive"
+  },
+  {
+    "name": "Riverpod"
+  },
+  {
+    "name": "Roblox Studio"
+  },
+  {
+    "name": "Robot Framework"
+  },
+  {
+    "name": "Robotic Process Automation"
+  },
+  {
+    "name": "Rocket"
+  },
+  {
+    "name": "Rocky Linux"
+  },
+  {
+    "name": "Rollup"
+  },
+  {
+    "name": "Room"
+  },
+  {
+    "name": "ROS"
+  },
+  {
+    "name": "ROS 2"
+  },
+  {
+    "name": "RSpec"
+  },
+  {
+    "name": "RStudio"
+  },
+  {
+    "name": "Ruby"
+  },
+  {
+    "name": "Ruby on Rails"
+  },
+  {
+    "name": "Rust"
+  },
+  {
+    "name": "RxJava"
+  },
+  {
+    "name": "RxJS"
+  },
+  {
+    "name": "Saga Pattern"
+  },
+  {
+    "name": "Salesforce"
+  },
+  {
+    "name": "Salesforce Lightning Web Components"
+  },
+  {
+    "name": "Salt"
+  },
+  {
+    "name": "SAML"
+  },
+  {
+    "name": "Sanity"
+  },
+  {
+    "name": "SAP Analytics Cloud"
+  },
+  {
+    "name": "SAP BPC"
+  },
+  {
+    "name": "SAP BusinessObjects"
+  },
+  {
+    "name": "SAP Fiori"
+  },
+  {
+    "name": "SAP HANA"
+  },
+  {
+    "name": "SAP S/4HANA"
+  },
+  {
+    "name": "SAPUI5"
+  },
+  {
+    "name": "Sass"
+  },
+  {
+    "name": "sbt"
+  },
+  {
+    "name": "Scala"
+  },
+  {
+    "name": "Schema.org"
+  },
+  {
+    "name": "scikit-image"
+  },
+  {
+    "name": "scikit-learn"
+  },
+  {
+    "name": "SciPy"
+  },
+  {
+    "name": "Screaming Frog SEO Spider"
+  },
+  {
+    "name": "ScyllaDB"
+  },
+  {
+    "name": "Seaborn"
+  },
+  {
+    "name": "Search Ads 360"
+  },
+  {
+    "name": "Security Onion"
+  },
+  {
+    "name": "Segment"
+  },
+  {
+    "name": "Seldon Core"
+  },
+  {
+    "name": "Selenide"
+  },
+  {
+    "name": "Selenium"
+  },
+  {
+    "name": "SELinux"
+  },
+  {
+    "name": "Semantic Kernel"
+  },
+  {
+    "name": "Semgrep"
+  },
+  {
+    "name": "Semrush"
+  },
+  {
+    "name": "SendGrid"
+  },
+  {
+    "name": "Sentence Transformers"
+  },
+  {
+    "name": "Sentry"
+  },
+  {
+    "name": "Sequelize"
+  },
+  {
+    "name": "Serpstat"
+  },
+  {
+    "name": "Server-Sent Events"
+  },
+  {
+    "name": "Server-Side Rendering"
+  },
+  {
+    "name": "Server-Side Tagging"
+  },
+  {
+    "name": "Service Workers"
+  },
+  {
+    "name": "ServiceNow"
+  },
+  {
+    "name": "shadcn/ui"
+  },
+  {
+    "name": "Shiny"
+  },
+  {
+    "name": "Shopify"
+  },
+  {
+    "name": "Sidekiq"
+  },
+  {
+    "name": "SIEM"
+  },
+  {
+    "name": "Sigma Rules"
+  },
+  {
+    "name": "SignalR"
+  },
+  {
+    "name": "Simulink"
+  },
+  {
+    "name": "Sinatra"
+  },
+  {
+    "name": "Sitebulb"
+  },
+  {
+    "name": "Sketch"
+  },
+  {
+    "name": "SLI/SLO"
+  },
+  {
+    "name": "Slither"
+  },
+  {
+    "name": "Smartsheet"
+  },
+  {
+    "name": "SMB"
+  },
+  {
+    "name": "SNMP"
+  },
+  {
+    "name": "Snort"
+  },
+  {
+    "name": "Snowflake"
+  },
+  {
+    "name": "Snowplow"
+  },
+  {
+    "name": "Snyk"
+  },
+  {
+    "name": "SOAP"
+  },
+  {
+    "name": "SoapUI"
+  },
+  {
+    "name": "SOAR"
+  },
+  {
+    "name": "Soda Core"
+  },
+  {
+    "name": "Software Bill of Materials"
+  },
+  {
+    "name": "Solana"
+  },
+  {
+    "name": "SOLID"
+  },
+  {
+    "name": "Solidity"
+  },
+  {
+    "name": "SolidJS"
+  },
+  {
+    "name": "SonarQube"
+  },
+  {
+    "name": "spaCy"
+  },
+  {
+    "name": "Sparx Enterprise Architect"
+  },
+  {
+    "name": "SPI"
+  },
+  {
+    "name": "Spinnaker"
+  },
+  {
+    "name": "Splunk"
+  },
+  {
+    "name": "Splunk Enterprise Security"
+  },
+  {
+    "name": "Spock"
+  },
+  {
+    "name": "Spring Batch"
+  },
+  {
+    "name": "Spring Boot"
+  },
+  {
+    "name": "Spring Cloud"
+  },
+  {
+    "name": "Spring Data JPA"
+  },
+  {
+    "name": "Spring Framework"
+  },
+  {
+    "name": "Spring MVC"
+  },
+  {
+    "name": "Spring Security"
+  },
+  {
+    "name": "Spring WebFlux"
+  },
+  {
+    "name": "SQL"
+  },
+  {
+    "name": "SQL Server Analysis Services"
+  },
+  {
+    "name": "SQL Server Integration Services"
+  },
+  {
+    "name": "SQL Server Reporting Services"
+  },
+  {
+    "name": "SQLAlchemy"
+  },
+  {
+    "name": "SQLite"
+  },
+  {
+    "name": "sqlmap"
+  },
+  {
+    "name": "SSH"
+  },
+  {
+    "name": "Stanza"
+  },
+  {
+    "name": "Starlette"
+  },
+  {
+    "name": "Static Site Generation"
+  },
+  {
+    "name": "statsmodels"
+  },
+  {
+    "name": "STM32"
+  },
+  {
+    "name": "STM32CubeIDE"
+  },
+  {
+    "name": "Storybook"
+  },
+  {
+    "name": "Strapi"
+  },
+  {
+    "name": "Stream Processing"
+  },
+  {
+    "name": "STRIDE"
+  },
+  {
+    "name": "styled-components"
+  },
+  {
+    "name": "Substrate"
+  },
+  {
+    "name": "Subversion"
+  },
+  {
+    "name": "Supabase"
+  },
+  {
+    "name": "Suricata"
+  },
+  {
+    "name": "Svelte"
+  },
+  {
+    "name": "SvelteKit"
+  },
+  {
+    "name": "SWD"
+  },
+  {
+    "name": "Swift"
+  },
+  {
+    "name": "Swift Concurrency"
+  },
+  {
+    "name": "Swift Package Manager"
+  },
+  {
+    "name": "SwiftData"
+  },
+  {
+    "name": "SwiftUI"
+  },
+  {
+    "name": "Swing"
+  },
+  {
+    "name": "Syft"
+  },
+  {
+    "name": "Symfony"
+  },
+  {
+    "name": "SysML"
+  },
+  {
+    "name": "systemd"
+  },
+  {
+    "name": "SystemVerilog"
+  },
+  {
+    "name": "T-SQL"
+  },
+  {
+    "name": "Tableau"
+  },
+  {
+    "name": "Tact"
+  },
+  {
+    "name": "Tailwind CSS"
+  },
+  {
+    "name": "TanStack Query"
+  },
+  {
+    "name": "Tauri"
+  },
+  {
+    "name": "TCP/IP"
+  },
+  {
+    "name": "tcpdump"
+  },
+  {
+    "name": "TDD"
+  },
+  {
+    "name": "TeamCity"
+  },
+  {
+    "name": "Tekton"
+  },
+  {
+    "name": "Telegram Ads"
+  },
+  {
+    "name": "Tenderly"
+  },
+  {
+    "name": "TensorFlow"
+  },
+  {
+    "name": "TensorRT"
+  },
+  {
+    "name": "Terraform"
+  },
+  {
+    "name": "Terragrunt"
+  },
+  {
+    "name": "Terrascan"
+  },
+  {
+    "name": "Tesseract OCR"
+  },
+  {
+    "name": "Testcontainers"
+  },
+  {
+    "name": "Testing Library"
+  },
+  {
+    "name": "TestLink"
+  },
+  {
+    "name": "TestNG"
+  },
+  {
+    "name": "TestRail"
+  },
+  {
+    "name": "Thanos"
+  },
+  {
+    "name": "The Graph"
+  },
+  {
+    "name": "TheHive"
+  },
+  {
+    "name": "Threat Hunting"
+  },
+  {
+    "name": "Three.js"
+  },
+  {
+    "name": "tidyverse"
+  },
+  {
+    "name": "TikTok Ads Manager"
+  },
+  {
+    "name": "Tilda"
+  },
+  {
+    "name": "TimescaleDB"
+  },
+  {
+    "name": "Tkinter"
+  },
+  {
+    "name": "TLS"
+  },
+  {
+    "name": "Tokio"
+  },
+  {
+    "name": "TON"
+  },
+  {
+    "name": "torchvision"
+  },
+  {
+    "name": "Tornado"
+  },
+  {
+    "name": "Traefik"
+  },
+  {
+    "name": "Transactional Outbox"
+  },
+  {
+    "name": "Travis CI"
+  },
+  {
+    "name": "Tree Testing"
+  },
+  {
+    "name": "Trino"
+  },
+  {
+    "name": "Trivy"
+  },
+  {
+    "name": "TrueNAS"
+  },
+  {
+    "name": "Truffle"
+  },
+  {
+    "name": "TruffleHog"
+  },
+  {
+    "name": "Tyk"
+  },
+  {
+    "name": "TypeORM"
+  },
+  {
+    "name": "TypeScript"
+  },
+  {
+    "name": "Typesense"
+  },
+  {
+    "name": "U-Boot"
+  },
+  {
+    "name": "UART"
+  },
+  {
+    "name": "Ubuntu"
+  },
+  {
+    "name": "UIKit"
+  },
+  {
+    "name": "UiPath"
+  },
+  {
+    "name": "Ultralytics YOLO"
+  },
+  {
+    "name": "UML"
+  },
+  {
+    "name": "unittest"
+  },
+  {
+    "name": "Unity"
+  },
+  {
+    "name": "Unity Addressables"
+  },
+  {
+    "name": "Unity DOTS"
+  },
+  {
+    "name": "Unity ECS"
+  },
+  {
+    "name": "Unity Netcode for GameObjects"
+  },
+  {
+    "name": "Unity Shader Graph"
+  },
+  {
+    "name": "Unreal Engine"
+  },
+  {
+    "name": "Unreal Engine Blueprints"
+  },
+  {
+    "name": "UTM-разметка"
+  },
+  {
+    "name": "uv"
+  },
+  {
+    "name": "UV-развертка"
+  },
+  {
+    "name": "Uvicorn"
+  },
+  {
+    "name": "Vagrant"
+  },
+  {
+    "name": "Valkey"
+  },
+  {
+    "name": "Value at Risk"
+  },
+  {
+    "name": "Vanessa Automation"
+  },
+  {
+    "name": "VBA"
+  },
+  {
+    "name": "Vector"
+  },
+  {
+    "name": "Veeam"
+  },
+  {
+    "name": "Velociraptor"
+  },
+  {
+    "name": "Vercel"
+  },
+  {
+    "name": "Verilog"
+  },
+  {
+    "name": "Vert.x"
+  },
+  {
+    "name": "Vertica"
+  },
+  {
+    "name": "VHDL"
+  },
+  {
+    "name": "VictoriaMetrics"
+  },
+  {
+    "name": "viem"
+  },
+  {
+    "name": "VirtualBox"
+  },
+  {
+    "name": "Visiology"
+  },
+  {
+    "name": "Visual Basic .NET"
+  },
+  {
+    "name": "Visual Paradigm"
+  },
+  {
+    "name": "Vite"
+  },
+  {
+    "name": "Vitest"
+  },
+  {
+    "name": "VK Cloud"
+  },
+  {
+    "name": "VK Реклама"
+  },
+  {
+    "name": "VLAN"
+  },
+  {
+    "name": "vLLM"
+  },
+  {
+    "name": "VMware ESXi"
+  },
+  {
+    "name": "VMware vSphere"
+  },
+  {
+    "name": "Volatility"
+  },
+  {
+    "name": "VPN"
+  },
+  {
+    "name": "Vue.js"
+  },
+  {
+    "name": "Vuex"
+  },
+  {
+    "name": "Vulkan"
+  },
+  {
+    "name": "VWO"
+  },
+  {
+    "name": "Vyper"
+  },
+  {
+    "name": "WAF"
+  },
+  {
+    "name": "wagmi"
+  },
+  {
+    "name": "Wazuh"
+  },
+  {
+    "name": "Weaviate"
+  },
+  {
+    "name": "Web Components"
+  },
+  {
+    "name": "web3.js"
+  },
+  {
+    "name": "Web3.py"
+  },
+  {
+    "name": "WebAssembly"
+  },
+  {
+    "name": "WebdriverIO"
+  },
+  {
+    "name": "Webflow"
+  },
+  {
+    "name": "WebGL"
+  },
+  {
+    "name": "WebGPU"
+  },
+  {
+    "name": "Webhooks"
+  },
+  {
+    "name": "Webpack"
+  },
+  {
+    "name": "WebRTC"
+  },
+  {
+    "name": "WebSocket"
+  },
+  {
+    "name": "Weights & Biases"
+  },
+  {
+    "name": "WhyLabs"
+  },
+  {
+    "name": "WinDbg"
+  },
+  {
+    "name": "Windows Forms"
+  },
+  {
+    "name": "Windows Server"
+  },
+  {
+    "name": "WinUI"
+  },
+  {
+    "name": "Wireframing"
+  },
+  {
+    "name": "WireGuard"
+  },
+  {
+    "name": "WireMock"
+  },
+  {
+    "name": "Wireshark"
+  },
+  {
+    "name": "WooCommerce"
+  },
+  {
+    "name": "WordPress"
+  },
+  {
+    "name": "WPF"
+  },
+  {
+    "name": "Wwise"
+  },
+  {
+    "name": "X-Ray Search"
+  },
+  {
+    "name": "x64dbg"
+  },
+  {
+    "name": "Xcode"
+  },
+  {
+    "name": "XCTest"
+  },
+  {
+    "name": "XCUITest"
+  },
+  {
+    "name": "XGBoost"
+  },
+  {
+    "name": "XML"
+  },
+  {
+    "name": "Xray Test Management"
+  },
+  {
+    "name": "xUnit.net"
+  },
+  {
+    "name": "YAML"
+  },
+  {
+    "name": "Yandex Cloud"
+  },
+  {
+    "name": "Yandex DataLens"
+  },
+  {
+    "name": "YARA"
+  },
+  {
+    "name": "Yarn"
+  },
+  {
+    "name": "Yii"
+  },
+  {
+    "name": "Yocto Project"
+  },
+  {
+    "name": "YouTrack"
+  },
+  {
+    "name": "Yup"
+  },
+  {
+    "name": "Zabbix"
+  },
+  {
+    "name": "Zammad"
+  },
+  {
+    "name": "Zapier"
+  },
+  {
+    "name": "ZBrush"
+  },
+  {
+    "name": "Zeek"
+  },
+  {
+    "name": "Zendesk"
+  },
+  {
+    "name": "Zephyr"
+  },
+  {
+    "name": "Zephyr RTOS"
+  },
+  {
+    "name": "Zero-Knowledge Proofs"
+  },
+  {
+    "name": "ZFS"
+  },
+  {
+    "name": "Zigbee"
+  },
+  {
+    "name": "Zipkin"
+  },
+  {
+    "name": "Zod"
+  },
+  {
+    "name": "Zoho CRM"
+  },
+  {
+    "name": "Zsh"
+  },
+  {
+    "name": "Zustand"
+  },
+  {
+    "name": "Адаптивная верстка"
+  },
+  {
+    "name": "Алгоритмы и структуры данных"
+  },
+  {
+    "name": "Анализ воронки"
+  },
+  {
+    "name": "Анализ вредоносного ПО"
+  },
+  {
+    "name": "Анализ временных рядов"
+  },
+  {
+    "name": "Анализ граничных значений"
+  },
+  {
+    "name": "Анализ защищенности веб-приложений"
+  },
+  {
+    "name": "Анализ защищенности мобильных приложений"
+  },
+  {
+    "name": "Анализ ликвидности DeFi"
+  },
+  {
+    "name": "Анализ метрик потока"
+  },
+  {
+    "name": "Анализ первопричин сбоев"
+  },
+  {
+    "name": "Анализ поисковых логов"
+  },
+  {
+    "name": "Анализ рекрутинговой воронки"
+  },
+  {
+    "name": "Анализ состава ПО"
+  },
+  {
+    "name": "Анализ ссылочного профиля"
+  },
+  {
+    "name": "Анализ транзакционных графов"
+  },
+  {
+    "name": "Анализ удержания"
+  },
+  {
+    "name": "Анализ чувствительности"
+  },
+  {
+    "name": "Аналитика численности персонала"
+  },
+  {
+    "name": "Антифрод-моделирование"
+  },
+  {
+    "name": "Асинхронное программирование"
+  },
+  {
+    "name": "Атрибуционное моделирование"
+  },
+  {
+    "name": "Аудит смарт-контрактов"
+  },
+  {
+    "name": "Байесовские методы"
+  },
+  {
+    "name": "Балансировка нагрузки"
+  },
+  {
+    "name": "Безопасность цепочки поставок ПО"
+  },
+  {
+    "name": "Битрикс24"
+  },
+  {
+    "name": "Бюджетирование и прогнозирование"
+  },
+  {
+    "name": "Бюджеты ошибок"
+  },
+  {
+    "name": "Веб-доступность"
+  },
+  {
+    "name": "Векторная графика"
+  },
+  {
+    "name": "Векторные представления"
+  },
+  {
+    "name": "Вероятностное прогнозирование поставки"
+  },
+  {
+    "name": "Видеомонтаж"
+  },
+  {
+    "name": "Встроенный язык 1С"
+  },
+  {
+    "name": "Высоконагруженные системы"
+  },
+  {
+    "name": "Гибридный поиск"
+  },
+  {
+    "name": "Градиентный бустинг"
+  },
+  {
+    "name": "Графовые нейронные сети"
+  },
+  {
+    "name": "Дизайн экспериментов"
+  },
+  {
+    "name": "Дизайн-системы"
+  },
+  {
+    "name": "Дизайн-токены"
+  },
+  {
+    "name": "Динамический анализ безопасности приложений"
+  },
+  {
+    "name": "Дистилляция моделей"
+  },
+  {
+    "name": "Защита от prompt injection"
+  },
+  {
+    "name": "Игровая сетевая синхронизация"
+  },
+  {
+    "name": "Идемпотентность API"
+  },
+  {
+    "name": "Инженерия требований"
+  },
+  {
+    "name": "Интеграционное тестирование"
+  },
+  {
+    "name": "Интеграция 1С"
+  },
+  {
+    "name": "Информационная архитектура"
+  },
+  {
+    "name": "Исследовательское тестирование"
+  },
+  {
+    "name": "Квантизация моделей"
+  },
+  {
+    "name": "Классификация данных"
+  },
+  {
+    "name": "Классы эквивалентности"
+  },
+  {
+    "name": "Кластеризация"
+  },
+  {
+    "name": "Кластеризация поисковых запросов"
+  },
+  {
+    "name": "Когортный анализ"
+  },
+  {
+    "name": "Композитинг"
+  },
+  {
+    "name": "Компьютерное зрение"
+  },
+  {
+    "name": "Контрактное тестирование"
+  },
+  {
+    "name": "Кредитный скоринг"
+  },
+  {
+    "name": "Криптоанализ"
+  },
+  {
+    "name": "Кросс-валидация"
+  },
+  {
+    "name": "Кэширование"
+  },
+  {
+    "name": "Линейная алгебра"
+  },
+  {
+    "name": "Математическая статистика"
+  },
+  {
+    "name": "Метод освоенного объема"
+  },
+  {
+    "name": "Микросервисная архитектура"
+  },
+  {
+    "name": "Многопоточное программирование"
+  },
+  {
+    "name": "Моделирование AMM"
+  },
+  {
+    "name": "Моделирование бизнес-процессов"
+  },
+  {
+    "name": "Моделирование вариантов использования"
+  },
+  {
+    "name": "Моделирование Монте-Карло"
+  },
+  {
+    "name": "Моделирование токеномики"
+  },
+  {
+    "name": "Моделирование угроз"
+  },
+  {
+    "name": "Моделирование финансовых рисков"
+  },
+  {
+    "name": "Модульное тестирование"
+  },
+  {
+    "name": "Модульный монолит"
+  },
+  {
+    "name": "Мониторинг ML-моделей"
+  },
+  {
+    "name": "Моушн-дизайн"
+  },
+  {
+    "name": "Мутационное тестирование"
+  },
+  {
+    "name": "Нагрузочное тестирование"
+  },
+  {
+    "name": "Настройка гиперпараметров"
+  },
+  {
+    "name": "Облачная оптимизация затрат"
+  },
+  {
+    "name": "Обнаружение аномалий"
+  },
+  {
+    "name": "Обнаружение дрейфа данных"
+  },
+  {
+    "name": "Обнаружение объектов"
+  },
+  {
+    "name": "Обработка аудиосигналов"
+  },
+  {
+    "name": "Обработка естественного языка"
+  },
+  {
+    "name": "Обучение с подкреплением"
+  },
+  {
+    "name": "Объектно-ориентированное программирование"
+  },
+  {
+    "name": "Оптимизация gas"
+  },
+  {
+    "name": "Оптимизация SQL-запросов"
+  },
+  {
+    "name": "Оптимизация игровой производительности"
+  },
+  {
+    "name": "Оптимизация производительности 1С"
+  },
+  {
+    "name": "Оптическое распознавание текста"
+  },
+  {
+    "name": "Отбор признаков"
+  },
+  {
+    "name": "Оценка качества LLM"
+  },
+  {
+    "name": "Паттерны проектирования"
+  },
+  {
+    "name": "Переранжирование результатов поиска"
+  },
+  {
+    "name": "Попарное тестирование"
+  },
+  {
+    "name": "Прикладная криптография"
+  },
+  {
+    "name": "Причинно-следственный анализ"
+  },
+  {
+    "name": "Проверка статистических гипотез"
+  },
+  {
+    "name": "Продуктовые метрики"
+  },
+  {
+    "name": "Проектирование баз данных"
+  },
+  {
+    "name": "Прототипирование интерфейсов"
+  },
+  {
+    "name": "Профилирование приложений"
+  },
+  {
+    "name": "Процедурная генерация"
+  },
+  {
+    "name": "Разработка AI-агентов"
+  },
+  {
+    "name": "Разработка драйверов устройств"
+  },
+  {
+    "name": "Разработка смарт-контрактов"
+  },
+  {
+    "name": "Распознавание речи"
+  },
+  {
+    "name": "Распределенная трассировка"
+  },
+  {
+    "name": "Распределенное обучение моделей"
+  },
+  {
+    "name": "Распределенные системы"
+  },
+  {
+    "name": "Распределенные транзакции"
+  },
+  {
+    "name": "Растровая графика"
+  },
+  {
+    "name": "Расчет CAC"
+  },
+  {
+    "name": "Расчет LTV"
+  },
+  {
+    "name": "Расширения конфигураций 1С"
+  },
+  {
+    "name": "Реагирование на инциденты ИБ"
+  },
+  {
+    "name": "Реактивное программирование"
+  },
+  {
+    "name": "Реверс-инжиниринг"
+  },
+  {
+    "name": "Регрессионное тестирование"
+  },
+  {
+    "name": "Регрессионный анализ"
+  },
+  {
+    "name": "Резервное копирование и восстановление БД"
+  },
+  {
+    "name": "Рекомендательные системы"
+  },
+  {
+    "name": "Репликация баз данных"
+  },
+  {
+    "name": "Риггинг"
+  },
+  {
+    "name": "Сегментация изображений"
+  },
+  {
+    "name": "Сегментация пользователей"
+  },
+  {
+    "name": "Семантический поиск"
+  },
+  {
+    "name": "Семантическое ядро"
+  },
+  {
+    "name": "Системное проектирование"
+  },
+  {
+    "name": "Скелетная анимация"
+  },
+  {
+    "name": "Случайный лес"
+  },
+  {
+    "name": "Снижение размерности"
+  },
+  {
+    "name": "Статический анализ безопасности кода"
+  },
+  {
+    "name": "Стресс-тестирование"
+  },
+  {
+    "name": "Сценарный анализ"
+  },
+  {
+    "name": "Текстурирование"
+  },
+  {
+    "name": "Теория вероятностей"
+  },
+  {
+    "name": "Тест-дизайн"
+  },
+  {
+    "name": "Тестирование API"
+  },
+  {
+    "name": "Тестирование доступности"
+  },
+  {
+    "name": "Тестирование мобильных приложений"
+  },
+  {
+    "name": "Тестирование на основе свойств"
+  },
+  {
+    "name": "Тестирование на проникновение"
+  },
+  {
+    "name": "Тестирование производительности"
+  },
+  {
+    "name": "Технический SEO-аудит"
+  },
+  {
+    "name": "Типографика"
+  },
+  {
+    "name": "Трассировка требований"
+  },
+  {
+    "name": "Управление доступом"
+  },
+  {
+    "name": "Управление ключами шифрования"
+  },
+  {
+    "name": "Управление памятью"
+  },
+  {
+    "name": "Управление уязвимостями"
+  },
+  {
+    "name": "Физическое моделирование в играх"
+  },
+  {
+    "name": "Финансовое моделирование"
+  },
+  {
+    "name": "Функциональная спецификация"
+  },
+  {
+    "name": "Функциональное программирование"
+  },
+  {
+    "name": "Цветокоррекция"
+  },
+  {
+    "name": "Централизованное логирование"
+  },
+  {
+    "name": "Цифровая криминалистика"
+  },
+  {
+    "name": "Цифровая обработка сигналов"
+  },
+  {
+    "name": "Шардирование баз данных"
+  },
+  {
+    "name": "Шейдерное программирование"
+  },
+  {
+    "name": "Юзабилити-тестирование"
+  },
+  {
+    "name": "Юнит-экономика"
+  },
+  {
+    "name": "Язык запросов 1С"
+  },
+  {
+    "name": "Яндекс Wordstat"
+  },
+  {
+    "name": "Яндекс Вебмастер"
+  },
+  {
+    "name": "Яндекс Директ"
+  },
+  {
+    "name": "Яндекс Метрика"
+  }
+]
