@@ -1,0 +1,152 @@
+[
+  {
+    "country_code": "RU",
+    "name": "Москва",
+    "sort_order": 1
+  },
+  {
+    "country_code": "RU",
+    "name": "Санкт-Петербург",
+    "sort_order": 2
+  },
+  {
+    "country_code": "RU",
+    "name": "Екатеринбург",
+    "sort_order": 3
+  },
+  {
+    "country_code": "RU",
+    "name": "Новосибирск",
+    "sort_order": 4
+  },
+  {
+    "country_code": "RU",
+    "name": "Нижний Новгород",
+    "sort_order": 5
+  },
+  {
+    "country_code": "RU",
+    "name": "Самара",
+    "sort_order": 6
+  },
+  {
+    "country_code": "RU",
+    "name": "Казань",
+    "sort_order": 7
+  },
+  {
+    "country_code": "RU",
+    "name": "Краснодар",
+    "sort_order": 8
+  },
+  {
+    "country_code": "RU",
+    "name": "Красноярск",
+    "sort_order": 9
+  },
+  {
+    "country_code": "RU",
+    "name": "Челябинск",
+    "sort_order": 10
+  },
+  {
+    "country_code": "RU",
+    "name": "Ростов-на-Дону",
+    "sort_order": 11
+  },
+  {
+    "country_code": "RU",
+    "name": "Пермь",
+    "sort_order": 12
+  },
+  {
+    "country_code": "RU",
+    "name": "Воронеж",
+    "sort_order": 13
+  },
+  {
+    "country_code": "RU",
+    "name": "Уфа",
+    "sort_order": 14
+  },
+  {
+    "country_code": "RU",
+    "name": "Тюмень",
+    "sort_order": 15
+  },
+  {
+    "country_code": "RU",
+    "name": "Волгоград",
+    "sort_order": 16
+  },
+  {
+    "country_code": "RU",
+    "name": "Владивосток",
+    "sort_order": 17
+  },
+  {
+    "country_code": "RU",
+    "name": "Барнаул",
+    "sort_order": 18
+  },
+  {
+    "country_code": "RU",
+    "name": "Ярославль",
+    "sort_order": 19
+  },
+  {
+    "country_code": "RU",
+    "name": "Саратов",
+    "sort_order": 20
+  },
+  {
+    "country_code": "RU",
+    "name": "Ижевск",
+    "sort_order": 21
+  },
+  {
+    "country_code": "RU",
+    "name": "Иркутск",
+    "sort_order": 22
+  },
+  {
+    "country_code": "RU",
+    "name": "Ставрополь",
+    "sort_order": 23
+  },
+  {
+    "country_code": "RU",
+    "name": "Омск",
+    "sort_order": 24
+  },
+  {
+    "country_code": "RU",
+    "name": "Калининград",
+    "sort_order": 25
+  },
+  {
+    "country_code": "RU",
+    "name": "Хабаровск",
+    "sort_order": 26
+  },
+  {
+    "country_code": "RU",
+    "name": "Томск",
+    "sort_order": 27
+  },
+  {
+    "country_code": "RU",
+    "name": "Белгород",
+    "sort_order": 28
+  },
+  {
+    "country_code": "RU",
+    "name": "Кемерово",
+    "sort_order": 29
+  },
+  {
+    "country_code": "RU",
+    "name": "Липецк",
+    "sort_order": 30
+  }
+]

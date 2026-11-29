@@ -1,0 +1,4094 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "COMPANY",
+      "entityId": "e461e90e-a069-4fe5-a5fa-33e248efc8fe",
+      "canonicalName": "1С",
+      "aliases": [
+        "1c",
+        "один эс",
+        "one c",
+        "1с"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4d7ea4ca-0768-46e5-83a0-18a2e38e3129",
+      "canonicalName": "2ГИС",
+      "aliases": [
+        "2gis",
+        "дубльгис",
+        "дубль гис",
+        "два гис",
+        "2гис"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e45b9e64-bab7-47ab-8938-e388f96a5770",
+      "canonicalName": "A1 Systems",
+      "aliases": [
+        "а1 системс",
+        "эй уан системс",
+        "a1 systems"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d16c22df-3984-435f-8f9f-e77d0b712698",
+      "canonicalName": "AGIMA",
+      "aliases": [
+        "агима",
+        "agima"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f392ca70-4ded-4d1a-82f9-6adff20cfe22",
+      "canonicalName": "AIC",
+      "aliases": [
+        "аик",
+        "эй ай си",
+        "aic"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5c320356-5d29-4002-93e1-9069223a70c7",
+      "canonicalName": "amoCRM",
+      "aliases": [
+        "амосрм",
+        "амо црм",
+        "амо срм",
+        "amo crm",
+        "amocrm"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d314e861-d4a9-4c6a-83ad-f2e22a33676c",
+      "canonicalName": "Angara Security",
+      "aliases": [
+        "ангара секьюрити",
+        "angara security"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4a16c52c-2658-4fa5-ad4f-36585973aa37",
+      "canonicalName": "Arcadia",
+      "aliases": [
+        "аркадия",
+        "arcadia"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6dd9782f-e1f6-4a48-a1fb-5c0d4184bd19",
+      "canonicalName": "Arenadata",
+      "aliases": [
+        "аренадата",
+        "арена дата",
+        "arena data",
+        "arenadata"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4999fbb9-0301-4550-a044-06ee6978c77c",
+      "canonicalName": "Astra Linux",
+      "aliases": [
+        "астра линукс",
+        "astra linux"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "04edcb25-4107-45c9-b32c-94229bfa04e0",
+      "canonicalName": "Astrum Entertainment",
+      "aliases": [
+        "аструм энтертейнмент",
+        "astrum entertainment"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "aa0828b5-a5ed-4318-9f43-93c2e7db55dd",
+      "canonicalName": "AT Consulting",
+      "aliases": [
+        "ат консалтинг",
+        "эй ти консалтинг",
+        "at consulting"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "97770d33-e7be-43e5-82b4-cbf95e7a89e7",
+      "canonicalName": "Auriga",
+      "aliases": [
+        "аурига",
+        "auriga"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "124d9018-893d-45b4-b443-d0094db92673",
+      "canonicalName": "Aviasales",
+      "aliases": [
+        "авиасейлс",
+        "авиасэйлс",
+        "aviasales"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e5beb03d-c8fa-404d-b203-c2f5f2145f7f",
+      "canonicalName": "Axenix",
+      "aliases": [
+        "аксеникс",
+        "axenix"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a4c1f196-3c44-4ade-beb8-08777973ef37",
+      "canonicalName": "Axoft",
+      "aliases": [
+        "аксофт",
+        "axoft"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5cf5e415-26df-4f2d-ba16-88ff47eefe83",
+      "canonicalName": "Azur Games",
+      "aliases": [
+        "азур геймс",
+        "azur games"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dc394273-fc83-416b-9cde-b52f3882fcd4",
+      "canonicalName": "BelkaCar",
+      "aliases": [
+        "белкакар",
+        "белка кар",
+        "belka car",
+        "belkacar"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6dbf414e-cc56-4417-b956-518ad1245e77",
+      "canonicalName": "Bell Integrator",
+      "aliases": [
+        "белл интегратор",
+        "bell integrator"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6e061a70-30e9-4514-bcc6-80135b2c8f07",
+      "canonicalName": "BellSoft",
+      "aliases": [
+        "беллсофт",
+        "белл софт",
+        "bell soft",
+        "bellsoft"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "857fb4dd-041c-4737-9673-dc4ddc89cafe",
+      "canonicalName": "BestDoctor",
+      "aliases": [
+        "бестдоктор",
+        "бест доктор",
+        "best doctor",
+        "bestdoctor"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bc5f034d-8ec8-491e-9c0e-fddedbf7725f",
+      "canonicalName": "BetBoom",
+      "aliases": [
+        "бетбум",
+        "бет бум",
+        "bet boom",
+        "betboom"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f1f7dca5-d3b6-4755-bdc8-9bd506681cb3",
+      "canonicalName": "BotHelp",
+      "aliases": [
+        "ботхелп",
+        "бот хелп",
+        "bot help",
+        "bothelp"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "854897fc-fb82-4ed0-aa2e-eb75b700ff70",
+      "canonicalName": "BPMSoft",
+      "aliases": [
+        "бпмсофт",
+        "бпм софт",
+        "bpm soft",
+        "bpmsoft"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "17fe8d2d-2707-423b-835f-604c4193fda7",
+      "canonicalName": "BSS",
+      "aliases": [
+        "бсс",
+        "би эс эс",
+        "bss"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "effbdc8b-878d-471c-bc9f-b51ed7137309",
+      "canonicalName": "Buka",
+      "aliases": [
+        "бука",
+        "buka"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5065b0fe-5c0a-44a1-8bcb-7a7cb645f2ba",
+      "canonicalName": "Calltouch",
+      "aliases": [
+        "колтач",
+        "коллтач",
+        "колл тач",
+        "calltouch"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d79fb008-078a-4450-92b4-3ed5f6bea73f",
+      "canonicalName": "Carrot quest",
+      "aliases": [
+        "кэррот квест",
+        "каррот квест",
+        "carrotquest",
+        "carrot quest"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "eee08efb-4265-473a-bd27-1289ad3dcae9",
+      "canonicalName": "Chibbis",
+      "aliases": [
+        "чиббис",
+        "chibbis"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "42a7ff60-9cfe-400e-9d2e-5731e7c8c03b",
+      "canonicalName": "CleverBots",
+      "aliases": [
+        "клеверботс",
+        "клевер ботс",
+        "clever bots",
+        "cleverbots"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "441c0855-6111-4786-aaba-fa1ffef7b652",
+      "canonicalName": "ClickHouse",
+      "aliases": [
+        "кликхаус",
+        "клик хаус",
+        "click house",
+        "clickhouse"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c54e4f95-d999-46d7-b44a-6720272d589a",
+      "canonicalName": "Cloud.ru",
+      "aliases": [
+        "cloud ru",
+        "клауд ру",
+        "клауд.ру",
+        "cloud.ru"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f6e0260b-605c-4237-b51a-ef2b7eee1178",
+      "canonicalName": "Cognitive Pilot",
+      "aliases": [
+        "когнитив пайлот",
+        "когнитив пилот",
+        "cognitive pilot"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1318790f-5fc4-437b-82d8-74efb2c159b1",
+      "canonicalName": "Comindware",
+      "aliases": [
+        "коминдвэр",
+        "коминдваре",
+        "comindware"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b4396e5b-d8ef-48b5-ae1a-b8e40255b777",
+      "canonicalName": "DashaMail",
+      "aliases": [
+        "дашамейл",
+        "даша мейл",
+        "dasha mail",
+        "dashamail"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "997af778-9193-4c63-b3fc-4f57c9ec646d",
+      "canonicalName": "DataArt",
+      "aliases": [
+        "датаарт",
+        "дата арт",
+        "data art",
+        "dataart"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "318b1517-f008-4870-b9be-a774d7f4a0df",
+      "canonicalName": "DataLine",
+      "aliases": [
+        "даталайн",
+        "дата лайн",
+        "data line",
+        "dataline"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6f6083a3-ba70-4454-9ed5-08c0f44d31b7",
+      "canonicalName": "Datareon",
+      "aliases": [
+        "датареон",
+        "datareon"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3eff7688-9617-4f4e-b8d9-1a18d4c78f61",
+      "canonicalName": "Deckhouse",
+      "aliases": [
+        "дэкхаус",
+        "декхаус",
+        "deck house",
+        "deckhouse"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2427c1c0-bb0a-4c14-abd4-eb1f6ada64ba",
+      "canonicalName": "DEPO Computers",
+      "aliases": [
+        "депо компьютерс",
+        "депо компьютеры",
+        "depo computers"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "01a2468b-b695-41d6-921e-6ab04c22f08d",
+      "canonicalName": "Digital Design",
+      "aliases": [
+        "диджитал дизайн",
+        "диджитал дезайн",
+        "digital design"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "347033c2-0fae-43d2-b83b-ab8ad59f61bd",
+      "canonicalName": "Directum",
+      "aliases": [
+        "директум",
+        "directum"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4ed58a16-90b5-4889-bfa6-2ccb5283636e",
+      "canonicalName": "Docsvision",
+      "aliases": [
+        "доксвижн",
+        "докс вижн",
+        "docs vision",
+        "docsvision"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d3da5b78-b21e-4a10-a9e2-1f5ea44ed468",
+      "canonicalName": "EdgeCenter",
+      "aliases": [
+        "эджцентр",
+        "эдж центр",
+        "edge center",
+        "edgecenter"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7f761f90-c507-4ae6-abf7-e4ea62eb840a",
+      "canonicalName": "ELMA",
+      "aliases": [
+        "элма",
+        "elma"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "005b0113-d104-47e8-8b4c-ec5a48edc5b4",
+      "canonicalName": "EPAM",
+      "aliases": [
+        "епам",
+        "эпам",
+        "epam"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a5a831b2-cfdd-4188-83bb-dceabe42cf0f",
+      "canonicalName": "Evrone",
+      "aliases": [
+        "эврон",
+        "эвроне",
+        "evrone"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d42d1584-aea9-4884-8555-687c7897e78a",
+      "canonicalName": "F.A.C.C.T.",
+      "aliases": [
+        "facct",
+        "факт",
+        "f.a.c.c.t."
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bab14093-f100-452d-b567-3f98ee5167a0",
+      "canonicalName": "Falcongaze",
+      "aliases": [
+        "фалконгейз",
+        "фалкон гейз",
+        "falcongaze"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d2291612-1e6c-4f4f-8dac-5a2953017d4c",
+      "canonicalName": "First Line Software",
+      "aliases": [
+        "ферст лайн софтвер",
+        "first line software"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "11c52a4f-438a-489a-b9ab-68c872a5140a",
+      "canonicalName": "FirstVDS",
+      "aliases": [
+        "ферст вдс",
+        "first vds",
+        "firstvds"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "657bd12e-9406-4fcc-a871-276347e832de",
+      "canonicalName": "Flowwow",
+      "aliases": [
+        "флаувау",
+        "флоувау",
+        "flowwow"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9e74af42-66ec-4905-be4c-8a71cb6488c0",
+      "canonicalName": "Fonbet",
+      "aliases": [
+        "фонбет",
+        "fonbet"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "46392c47-93a5-47cf-a68d-5a0a9279a705",
+      "canonicalName": "Fusion Brain",
+      "aliases": [
+        "фьюжн брейн",
+        "fusion brain"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2917a812-712b-4673-855f-0721425b2210",
+      "canonicalName": "Gaijin Entertainment",
+      "aliases": [
+        "гайджин энтертейнмент",
+        "gaijin entertainment"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6bfdf939-5f63-4536-805d-a30e5c367db2",
+      "canonicalName": "GeekBrains",
+      "aliases": [
+        "гикбрейнс",
+        "гик брейнс",
+        "geek brains",
+        "geekbrains"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "699c77ab-d100-4f93-af87-947c8a605a5f",
+      "canonicalName": "GigaChat",
+      "aliases": [
+        "гигачат",
+        "гига чат",
+        "giga chat",
+        "gigachat"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "cc8a42a9-1954-4fc3-b153-49e8f2125152",
+      "canonicalName": "GlowByte",
+      "aliases": [
+        "глоубайт",
+        "глоу байт",
+        "glow byte",
+        "glowbyte"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "cfe94294-9b6d-46ee-b26f-46710d55c617",
+      "canonicalName": "HeadHunter",
+      "aliases": [
+        "хедхантер",
+        "хэдхантер",
+        "хед хантер",
+        "hh",
+        "hh.ru",
+        "hh ru",
+        "head hunter",
+        "headhunter"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "08b2a757-5949-4f83-8416-0ae346b65866",
+      "canonicalName": "Heads and Hands",
+      "aliases": [
+        "хедс энд хендс",
+        "хэдс энд хэндс",
+        "heads and hands"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7ceec828-2685-4060-9ef5-23f66ace77bc",
+      "canonicalName": "Hexlet",
+      "aliases": [
+        "хекслет",
+        "hexlet"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "27019682-a727-499a-b709-ba402e6a4551",
+      "canonicalName": "Hoster.ru",
+      "aliases": [
+        "hoster ru",
+        "хостер ру",
+        "хостер.ру",
+        "hoster.ru"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4615e5d4-7159-4de5-8cd5-9a483cd56441",
+      "canonicalName": "HTML Academy",
+      "aliases": [
+        "html академия",
+        "хтмл академия",
+        "html academy"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e3bcad6c-efca-4d9c-84da-dc0245cd8802",
+      "canonicalName": "IBS",
+      "aliases": [
+        "ибс",
+        "ай би эс",
+        "ibs"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4ade917d-41fd-44d5-a856-945f9120fbe6",
+      "canonicalName": "ICL",
+      "aliases": [
+        "айсиэл",
+        "ай си эл",
+        "исл",
+        "icl"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e13250c2-b208-425c-8922-b18fb65d8e27",
+      "canonicalName": "InSales",
+      "aliases": [
+        "инсейлс",
+        "ин сейлс",
+        "in sales",
+        "insales"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6250bed0-be87-4e18-a67e-38d85a11fd49",
+      "canonicalName": "ISPsystem",
+      "aliases": [
+        "испсистем",
+        "исп систем",
+        "isp system",
+        "ispsystem"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d368dd11-d537-4313-ba2e-d87c885d2d4f",
+      "canonicalName": "ivi",
+      "aliases": [
+        "иви",
+        "ivi"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "291b9823-0e81-421f-9880-4a8e03da4385",
+      "canonicalName": "JetBrains",
+      "aliases": [
+        "джетбрейнс",
+        "джет брейнс",
+        "jet brains",
+        "jetbrains"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "63927e75-4a42-4da6-8ac5-65b499c34e86",
+      "canonicalName": "Just AI",
+      "aliases": [
+        "джаст эй ай",
+        "джаст аи",
+        "just ai"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f600385d-2dcf-4d66-8ba0-5c315ed8d179",
+      "canonicalName": "Kaiten",
+      "aliases": [
+        "кайтен",
+        "kaiten"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9cede51d-4fc2-4d60-a665-a51d64616151",
+      "canonicalName": "KION",
+      "aliases": [
+        "кион",
+        "kion"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "827e8b01-ec67-499e-99b6-a3da8509205a",
+      "canonicalName": "Kodland",
+      "aliases": [
+        "кодланд",
+        "kodland"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3f03705a-ff64-474f-8f5a-07b1856d2e7b",
+      "canonicalName": "Kraftway",
+      "aliases": [
+        "крафтвей",
+        "kraftway"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bd2aede7-2431-4318-b747-ef4325921543",
+      "canonicalName": "Lamoda Tech",
+      "aliases": [
+        "ламода тех",
+        "ламода тек",
+        "lamoda tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f7a3b901-1068-4b07-a39e-c511a67b1aed",
+      "canonicalName": "Leon",
+      "aliases": [
+        "леон",
+        "leon"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "00226fb5-a3ed-4baa-bd11-d1fb81e45e5b",
+      "canonicalName": "Lesta Games",
+      "aliases": [
+        "леста геймс",
+        "lesta games"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dce23046-8fc0-4765-a8de-0181a00c00b7",
+      "canonicalName": "Level Kitchen",
+      "aliases": [
+        "левел китчен",
+        "level kitchen"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7b0dbb22-3f3b-408e-b79d-a96b71fcf942",
+      "canonicalName": "Level.Travel",
+      "aliases": [
+        "level travel",
+        "левел тревел",
+        "левел трэвел",
+        "level.travel"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b11387dc-7daf-4258-bbd3-555bac68533f",
+      "canonicalName": "Luxoft",
+      "aliases": [
+        "люксофт",
+        "luxoft"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3d40b649-2d18-4bed-9c11-84ffd15ab6f9",
+      "canonicalName": "Mad Devs",
+      "aliases": [
+        "мэд девс",
+        "мэд дэвс",
+        "mad devs"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8cd90aa3-e556-4a49-bb24-75a693c51e27",
+      "canonicalName": "Mango Office",
+      "aliases": [
+        "манго офис",
+        "mango office"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "80525ab0-4dea-4c2f-8fce-b24130b92dc0",
+      "canonicalName": "MAXIMUM Education",
+      "aliases": [
+        "максимум эдьюкейшн",
+        "максимум эдьюкейшен",
+        "maximum education"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "27796339-c7fa-47aa-92b5-232d8006fd64",
+      "canonicalName": "MCN Telecom",
+      "aliases": [
+        "мсн телеком",
+        "эм си эн телеком",
+        "mcn telecom"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2c2285d5-190e-4af6-9fbb-295f8f68b3f4",
+      "canonicalName": "Merlion",
+      "aliases": [
+        "мерлион",
+        "merlion"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "02c26c42-083b-4b55-bea6-9a038b24c58b",
+      "canonicalName": "Mindbox",
+      "aliases": [
+        "майндбокс",
+        "майнд бокс",
+        "mind box",
+        "mindbox"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a3595917-4dff-4d7e-a7f4-45cb3e050c6a",
+      "canonicalName": "Miro",
+      "aliases": [
+        "миро",
+        "miro"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "cac4dbfe-8cb1-408e-9d97-d46aacc2e7f4",
+      "canonicalName": "MTS AI",
+      "aliases": [
+        "мтс аи",
+        "мтс эй ай",
+        "mts ai"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d39842e4-8828-4e92-a37c-37998fd99fe0",
+      "canonicalName": "MWS",
+      "aliases": [
+        "мвс",
+        "эм дабл ю эс",
+        "mws"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6ffd8dcf-8d7e-408a-8031-3382c25bd20d",
+      "canonicalName": "MWS Cloud",
+      "aliases": [
+        "мвс клауд",
+        "мвс облако",
+        "mws cloud"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d602a978-5a3b-4c9d-afd4-0ff682bb7409",
+      "canonicalName": "MY.GAMES",
+      "aliases": [
+        "my games",
+        "май геймс",
+        "my.games"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "74189ce6-b160-47ae-8e92-bfa34bc40ad2",
+      "canonicalName": "Mytona",
+      "aliases": [
+        "майтона",
+        "mytona"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7e509dad-3e31-48b5-bc6e-ca1c72e1ac65",
+      "canonicalName": "Napoleon IT",
+      "aliases": [
+        "наполеон ит",
+        "наполеон айти",
+        "napoleon it"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a867fcbc-3c16-4259-b321-a42e467c1cdb",
+      "canonicalName": "Naumen",
+      "aliases": [
+        "наумен",
+        "naumen"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a14d8a25-1ce0-478a-af1c-f1e63250a1a7",
+      "canonicalName": "Nekki",
+      "aliases": [
+        "некки",
+        "nekki"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e1c5a84b-abdd-4c5f-8e17-624f94dcaaff",
+      "canonicalName": "Neoflex",
+      "aliases": [
+        "неофлекс",
+        "neoflex"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c5ad8a9d-d7f3-4634-868c-499b2a8df2db",
+      "canonicalName": "Nexign",
+      "aliases": [
+        "нексайн",
+        "nexign"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9c167740-fa90-4528-8b64-c8789765b3c8",
+      "canonicalName": "Nexters",
+      "aliases": [
+        "некстерс",
+        "nexters"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "0152cd60-ac58-4c70-97bc-6e6158aca527",
+      "canonicalName": "NGR Softlab",
+      "aliases": [
+        "нгр софтлаб",
+        "ngr softlab"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e9ee833b-a40e-47c3-8fd8-286bf3504a44",
+      "canonicalName": "Noveo",
+      "aliases": [
+        "новео",
+        "noveo"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bf1569ae-005c-4b77-bbef-55d8713a2099",
+      "canonicalName": "NtechLab",
+      "aliases": [
+        "нтехлаб",
+        "энтехлаб",
+        "ntech lab",
+        "ntechlab"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "73cbf99f-f81d-4833-9af8-03d755a1741f",
+      "canonicalName": "Nubes",
+      "aliases": [
+        "нубес",
+        "nubes"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4a791daa-a9c0-48b0-975d-fa813c6ab683",
+      "canonicalName": "OCS",
+      "aliases": [
+        "осиэс",
+        "о си эс",
+        "ocs"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d61f6127-8e97-4a46-9803-db0c592d42e4",
+      "canonicalName": "Okko",
+      "aliases": [
+        "окко",
+        "okko"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4c65ef10-4da5-4ec2-a143-3b8ab93f5aa1",
+      "canonicalName": "Olimpbet",
+      "aliases": [
+        "олимпбет",
+        "олимп бет",
+        "olimpbet"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7d358cc5-bab5-4689-ae8b-52bd1f9b2149",
+      "canonicalName": "OneTwoTrip",
+      "aliases": [
+        "уантутрип",
+        "уан ту трип",
+        "one two trip",
+        "onetwotrip"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f88c52ff-8fab-417f-8f19-2230b11913d3",
+      "canonicalName": "Open Solutions",
+      "aliases": [
+        "опен солюшенс",
+        "оупен солюшенс",
+        "open solutions"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "fe7e6481-04b7-479b-82a6-3d809926d4ee",
+      "canonicalName": "OpenYard",
+      "aliases": [
+        "опенъярд",
+        "опен ярд",
+        "open yard",
+        "openyard"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7397dbbf-f569-4c40-b201-b99c587959c7",
+      "canonicalName": "Owlcat Games",
+      "aliases": [
+        "аулкэт геймс",
+        "оулкэт геймс",
+        "owlcat games"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1e72bce9-76d8-4081-accb-f07e9d0bb196",
+      "canonicalName": "Ozon",
+      "aliases": [
+        "озон",
+        "ozon"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e3d3e954-ddde-4ca9-92ea-143163f54cf5",
+      "canonicalName": "Ozon Fintech",
+      "aliases": [
+        "озон финтех",
+        "ozon fintech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e4304d46-254b-47e2-85a7-90dc68e4831b",
+      "canonicalName": "Ozon Fresh",
+      "aliases": [
+        "озон фреш",
+        "озон фрэш",
+        "ozon fresh"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "59f2c9f8-e20f-4d20-b323-d75ef69a84c6",
+      "canonicalName": "Ozon Tech",
+      "aliases": [
+        "озон тех",
+        "озон тек",
+        "ozon tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6ebb4e86-7c9f-462c-b0b5-ff5217407fba",
+      "canonicalName": "Pari",
+      "aliases": [
+        "пари",
+        "pari"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "324e0c04-14fe-4336-bb85-da4fb99093d4",
+      "canonicalName": "Pixonic",
+      "aliases": [
+        "пиксоник",
+        "pixonic"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e50b43af-b400-407d-bf0d-c9681305ab09",
+      "canonicalName": "Playrix",
+      "aliases": [
+        "плейрикс",
+        "playrix"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f3d7b094-bbe5-45e7-b511-ab260459010d",
+      "canonicalName": "Positive Technologies",
+      "aliases": [
+        "позитив текнолоджиз",
+        "позитив технолоджиз",
+        "позитив технолоджис",
+        "positive technologies"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e69d4866-6ae4-464c-a804-b3ac3d418587",
+      "canonicalName": "Postgres Professional",
+      "aliases": [
+        "постгрес профессионал",
+        "postgres pro",
+        "постгрес про",
+        "postgres professional"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4d2adc81-7929-43e2-99bf-551bd7092fcb",
+      "canonicalName": "PravoTech",
+      "aliases": [
+        "правотех",
+        "право тех",
+        "pravo tech",
+        "pravotech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "05cea27e-4a88-4044-922e-9337cf8f2256",
+      "canonicalName": "ProductStar",
+      "aliases": [
+        "продактстар",
+        "продакт стар",
+        "product star",
+        "productstar"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "89dee04b-3bb8-44a5-9756-519e46822f97",
+      "canonicalName": "Pyrus",
+      "aliases": [
+        "пайрус",
+        "pyrus"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a4de30a3-8988-4f13-8efa-27bf1f6f053c",
+      "canonicalName": "QIWI",
+      "aliases": [
+        "киви",
+        "qiwi"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b81806aa-51e6-4e30-8835-cc53f299053d",
+      "canonicalName": "Qoollo",
+      "aliases": [
+        "кулло",
+        "qoollo"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "61f782c5-e481-4f63-8e15-fd0aefd425ef",
+      "canonicalName": "Qrator Labs",
+      "aliases": [
+        "куратор лабс",
+        "qrator labs"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8407ac66-eabd-495a-90fd-b782f128ecd0",
+      "canonicalName": "QSOFT",
+      "aliases": [
+        "кьюсофт",
+        "кью софт",
+        "q soft",
+        "qsoft"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d1e3ebc9-69e8-48fb-b233-7018dfc7b8a7",
+      "canonicalName": "R-Vision",
+      "aliases": [
+        "r vision",
+        "р-вижн",
+        "р вижн",
+        "эр вижн",
+        "rvision",
+        "r-vision"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "70ffa4fb-7201-410a-97ef-a2da94b12c32",
+      "canonicalName": "Rambler&Co",
+      "aliases": [
+        "рамблер энд ко",
+        "рамблер и ко",
+        "rambler and co",
+        "rambler&co"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "797dc4dc-2798-46ee-aa66-6c47627d3b3e",
+      "canonicalName": "Redmadrobot",
+      "aliases": [
+        "редмадробот",
+        "ред мэд робот",
+        "red mad robot",
+        "redmadrobot"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b63a3fd7-89e2-4d7c-84f6-68354f973942",
+      "canonicalName": "REG.RU",
+      "aliases": [
+        "reg ru",
+        "рег ру",
+        "рег.ру",
+        "reg.ru"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b65550b9-94fc-4b2b-9eb2-de7941bbc8b0",
+      "canonicalName": "Reksoft",
+      "aliases": [
+        "рексофт",
+        "reksoft"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3440748b-6cec-49b0-bc72-7430ff7bdeed",
+      "canonicalName": "RetailCRM",
+      "aliases": [
+        "ритейлсрм",
+        "ритейл црм",
+        "ритейл срм",
+        "retail crm",
+        "retailcrm"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b7a9f546-c6f9-4dc6-baf7-6275ca6b1ffe",
+      "canonicalName": "Roistat",
+      "aliases": [
+        "ройстат",
+        "роистат",
+        "roistat"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "582cb042-559d-4ad8-8057-e7a6d5f4c51a",
+      "canonicalName": "RRC",
+      "aliases": [
+        "ррс",
+        "ар ар си",
+        "rrc"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a473bf3c-cffe-4697-ae86-d45599b7bfee",
+      "canonicalName": "RuPost",
+      "aliases": [
+        "рупост",
+        "ру пост",
+        "ru post",
+        "rupost"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ca5f3ea7-718c-403a-9451-bbe161dae171",
+      "canonicalName": "Rutube",
+      "aliases": [
+        "рутуб",
+        "ру туб",
+        "ru tube",
+        "rutube"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "75a44b74-b2ff-4724-8638-54171392a386",
+      "canonicalName": "RUVDS",
+      "aliases": [
+        "рувдс",
+        "ру вдс",
+        "ru vds",
+        "ruvds"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ab5f26d9-5c4f-4032-b429-d8ed0bd4f4c5",
+      "canonicalName": "RWB",
+      "aliases": [
+        "рвб",
+        "ар дабл ю би",
+        "rwb"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "771c6605-b2a9-4433-872b-c74224355aff",
+      "canonicalName": "Saber Interactive",
+      "aliases": [
+        "сейбер интерактив",
+        "saber interactive"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b315ea6e-517e-46d9-885c-b855f691d053",
+      "canonicalName": "Saby",
+      "aliases": [
+        "саби",
+        "saby"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b0919d2d-0a8b-4f72-bc58-842f5fa6682b",
+      "canonicalName": "Sber AI",
+      "aliases": [
+        "сбер аи",
+        "сбер эй ай",
+        "sber ai"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5fa0d23c-2a55-4993-a0c8-86e045025461",
+      "canonicalName": "Sber AI Lab",
+      "aliases": [
+        "сбер аи лаб",
+        "сбер эй ай лаб",
+        "sber ai lab"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3544a584-8f3c-4c8f-996f-b9ee913ba2eb",
+      "canonicalName": "SberDevices",
+      "aliases": [
+        "сбердевайсы",
+        "сбер девайсы",
+        "sber devices",
+        "sberdevices"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "71dc5ee4-7578-48a1-80be-9da8f26d9ba4",
+      "canonicalName": "SberDevices AI",
+      "aliases": [
+        "сбердевайсы аи",
+        "сбер девайсы аи",
+        "sber devices ai",
+        "sberdevices ai"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "99057b7a-f2f3-4b00-9c3b-b11af42fb57d",
+      "canonicalName": "SearchInform",
+      "aliases": [
+        "серчинформ",
+        "серч информ",
+        "search inform",
+        "searchinform"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bcf51313-6859-451c-bc4c-b4a09bf630a1",
+      "canonicalName": "Secure-T",
+      "aliases": [
+        "secure t",
+        "секьюр ти",
+        "секьюр-т",
+        "секьюр т",
+        "secure-t"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bdc491bf-6b9a-4ef9-8200-cd598428e170",
+      "canonicalName": "Securno",
+      "aliases": [
+        "секурно",
+        "securno"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "788f00df-f743-416c-8264-8e38a67f83fc",
+      "canonicalName": "Selectel",
+      "aliases": [
+        "селектел",
+        "selectel"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "14326228-2f47-495f-bc9b-10c41ab012bd",
+      "canonicalName": "Servers.com",
+      "aliases": [
+        "servers com",
+        "серверс ком",
+        "серверс.ком",
+        "servers.com"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "69b5fbb4-0666-4c07-aa70-fe5a5da3829d",
+      "canonicalName": "Serverspace",
+      "aliases": [
+        "серверспейс",
+        "сервер спейс",
+        "server space",
+        "serverspace"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "af66bd6a-e700-4821-9981-ac315eea2eaa",
+      "canonicalName": "Sibedge",
+      "aliases": [
+        "сибэдж",
+        "сиб эдж",
+        "sibedge"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1c145345-14f3-4a46-a7f0-2f7a383c2994",
+      "canonicalName": "Sigma",
+      "aliases": [
+        "сигма",
+        "sigma"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "191f5973-234b-470f-af8f-c67bcfe9b2bf",
+      "canonicalName": "SimbirSoft",
+      "aliases": [
+        "симбирсофт",
+        "симбир софт",
+        "simbir soft",
+        "simbirsoft"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e7e66207-b0a3-4a0f-98ae-83460488829f",
+      "canonicalName": "SimpleOne",
+      "aliases": [
+        "симплван",
+        "симпл ван",
+        "simple one",
+        "simpleone"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "414108cc-801b-4884-b34d-bc9a0133d5e5",
+      "canonicalName": "Simtech Development",
+      "aliases": [
+        "симтек девелопмент",
+        "симтех девелопмент",
+        "simtech development"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f2cc6e24-6026-4854-9a7b-adb1f9eb442d",
+      "canonicalName": "Skillbox",
+      "aliases": [
+        "скиллбокс",
+        "скилл бокс",
+        "skill box",
+        "skillbox"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8467ea3b-098b-49bd-9632-b78bb85ab0b1",
+      "canonicalName": "Skillfactory",
+      "aliases": [
+        "скиллфэктори",
+        "скилл фэктори",
+        "skill factory",
+        "skillfactory"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1115416b-ea90-4ec7-9697-c94181dce4d6",
+      "canonicalName": "Skyeng",
+      "aliases": [
+        "скайэнг",
+        "скай енг",
+        "skyeng"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "823befa9-5eb6-4b17-8a99-fb9402799a9f",
+      "canonicalName": "Softline",
+      "aliases": [
+        "софтлайн",
+        "софт лайн",
+        "soft line",
+        "softline"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2577be74-f891-409f-a80f-69ce51b2dd2c",
+      "canonicalName": "Southbridge",
+      "aliases": [
+        "саутбридж",
+        "саусбридж",
+        "southbridge"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2f78f2ab-e28f-4fda-a118-fe9f99c53f99",
+      "canonicalName": "Staffcop",
+      "aliases": [
+        "стаффкоп",
+        "стафкоп",
+        "staff cop",
+        "staffcop"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "efb06e87-4c67-4108-996a-4a6c7a71b3b6",
+      "canonicalName": "Start",
+      "aliases": [
+        "старт",
+        "start"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "18f9d551-f006-4ed8-857d-35da48f2c2fa",
+      "canonicalName": "Stepik",
+      "aliases": [
+        "степик",
+        "stepik"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c486f2d6-7097-45df-9405-1328db0d39cf",
+      "canonicalName": "SuperJob",
+      "aliases": [
+        "суперджоб",
+        "супер джоб",
+        "super job",
+        "superjob"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "22f32da6-f210-487a-8512-5b34d4d967ec",
+      "canonicalName": "Surf",
+      "aliases": [
+        "серф",
+        "surf"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "69a24dea-fb6a-445f-a44f-e8db45fe3d4d",
+      "canonicalName": "Swordfish Security",
+      "aliases": [
+        "свордфиш секьюрити",
+        "swordfish security"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "0cc14e83-bd0a-4d3d-9647-68f1fe3e0882",
+      "canonicalName": "T-Data",
+      "aliases": [
+        "t data",
+        "т-дата",
+        "т дата",
+        "ти дата",
+        "tdata",
+        "t-data"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "849a7a44-4885-46e9-8e04-4fecd99e8bc7",
+      "canonicalName": "T2",
+      "aliases": [
+        "т2",
+        "ти ту",
+        "t2"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2f8ebc63-a173-4c2a-8331-5bf9c0b1ccdf",
+      "canonicalName": "Tele2",
+      "aliases": [
+        "теле2",
+        "теле 2",
+        "tele 2",
+        "tele2"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9e8eb16d-d7e5-430e-8f5b-73ec5dcf737f",
+      "canonicalName": "Timeweb",
+      "aliases": [
+        "таймвеб",
+        "тайм веб",
+        "time web",
+        "timeweb"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "744830aa-a033-438c-a7cd-e3426afcbbf6",
+      "canonicalName": "Timeweb Cloud",
+      "aliases": [
+        "таймвеб клауд",
+        "таймвеб облако",
+        "time web cloud",
+        "timeweb cloud"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "16e27a09-ed82-4b4f-bd4b-fcaf9b82a57c",
+      "canonicalName": "tinyBuild",
+      "aliases": [
+        "тайнибилд",
+        "тайни билд",
+        "tiny build",
+        "tinybuild"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7f683121-d6e4-47bf-85f1-82441ba53ddd",
+      "canonicalName": "Travelata",
+      "aliases": [
+        "травелата",
+        "travelata"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a0dc1963-15a2-43c6-aa6f-4dfb2679478a",
+      "canonicalName": "Treolan",
+      "aliases": [
+        "треолан",
+        "treolan"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dca1c04d-0af9-4f49-85e4-7eb280781cbd",
+      "canonicalName": "UIS",
+      "aliases": [
+        "юис",
+        "ю ай эс",
+        "uis"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "36b4c59b-615f-4c15-abac-0d74fb6368cb",
+      "canonicalName": "Unione",
+      "aliases": [
+        "юнион",
+        "унионе",
+        "unione"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "307983ec-d4ee-48d0-8b12-aea22277a76d",
+      "canonicalName": "UserGate",
+      "aliases": [
+        "юзергейт",
+        "юзер гейт",
+        "user gate",
+        "usergate"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2df13092-1a73-431a-a571-b13abb4dadb6",
+      "canonicalName": "VisionLabs",
+      "aliases": [
+        "вижнлабс",
+        "вижн лабс",
+        "vision labs",
+        "visionlabs"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6dc33fc6-9c5b-4de0-9bf6-b27dad5d8e3b",
+      "canonicalName": "VK",
+      "aliases": [
+        "вк",
+        "ви кей",
+        "vk"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8d9a3bcb-94b0-4fc5-a916-901e1c7bcdec",
+      "canonicalName": "VK Cloud",
+      "aliases": [
+        "вк клауд",
+        "вк облако",
+        "vk cloud"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "89488493-883e-441b-ab2e-103929f8c6fc",
+      "canonicalName": "VK Education",
+      "aliases": [
+        "вк эдюкейшн",
+        "вк образование",
+        "vk education"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "684ff1d6-7d99-4393-a6c0-427ad60271dc",
+      "canonicalName": "VK Play",
+      "aliases": [
+        "вк плей",
+        "vk play"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9b119ba7-b1a4-4656-ba49-c4093e408ac8",
+      "canonicalName": "VK Tech",
+      "aliases": [
+        "вк тех",
+        "вк тек",
+        "vk tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7de18da4-b16b-4f01-9534-ad61aa3f7bca",
+      "canonicalName": "VK Видео",
+      "aliases": [
+        "вк видео",
+        "vk video",
+        "vk видео"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dccfa213-6253-4cb1-a46b-733292aec720",
+      "canonicalName": "Vprok.ru",
+      "aliases": [
+        "vprok ru",
+        "впрок ру",
+        "впрок.ру",
+        "vprok.ru"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8e5a462d-ad6a-46ed-b825-b4e84396cd19",
+      "canonicalName": "Wallarm",
+      "aliases": [
+        "валарм",
+        "валларм",
+        "wallarm"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c7229899-8f32-4f82-a6ff-e2db42ba367b",
+      "canonicalName": "WB Tech",
+      "aliases": [
+        "вб тех",
+        "дабл ю би тех",
+        "wb tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2fa31402-da39-4987-a381-5b72f46840c6",
+      "canonicalName": "WEEEK",
+      "aliases": [
+        "вик",
+        "weeek"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "66c06e00-4e01-4c36-b540-d57db00e3276",
+      "canonicalName": "Whoosh",
+      "aliases": [
+        "вуш",
+        "whoosh"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5da87ae2-6b1c-4f18-bd2d-7879c007aeae",
+      "canonicalName": "Wildberries",
+      "aliases": [
+        "вайлдберриз",
+        "вайлдберрис",
+        "wildberries"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6f827da8-4690-4e5b-840c-75c1a0632ac9",
+      "canonicalName": "Wink",
+      "aliases": [
+        "винк",
+        "wink"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "71cd7af5-8fd0-4b6e-93c7-444abc025550",
+      "canonicalName": "Winline",
+      "aliases": [
+        "винлайн",
+        "вин лайн",
+        "win line",
+        "winline"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8112164a-6261-46b1-8fb3-de461a9b2ee1",
+      "canonicalName": "WorksPad",
+      "aliases": [
+        "воркспад",
+        "воркс пад",
+        "works pad",
+        "workspad"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8bb06179-eef4-46bb-9e6b-3f43ede7463e",
+      "canonicalName": "X5 Group",
+      "aliases": [
+        "х5 груп",
+        "икс пять групп",
+        "икс5 групп",
+        "x5 group"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ec12fb1e-f71d-44e0-a2c1-5c0ceac8cc64",
+      "canonicalName": "X5 Tech",
+      "aliases": [
+        "х5 тех",
+        "икс пять тех",
+        "икс5 тех",
+        "x5 tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "94695ef3-d0cb-4c36-9c72-476e7d4815ed",
+      "canonicalName": "Yadro",
+      "aliases": [
+        "ядро",
+        "yadro"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d0cafb26-41e2-40fb-9fe7-8aa5e47e11c9",
+      "canonicalName": "Yami Yami",
+      "aliases": [
+        "ями ями",
+        "yami yami"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9252e045-d088-4d01-a5f2-094d798ca645",
+      "canonicalName": "Yandex Cloud",
+      "aliases": [
+        "яндекс клауд",
+        "яндекс облако",
+        "yandex cloud"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2a42705a-a7af-42d4-9b70-9748abf71819",
+      "canonicalName": "YandexGPT",
+      "aliases": [
+        "яндекс gpt",
+        "яндекс джипити",
+        "yandex gpt",
+        "yandexgpt"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9255f393-1b1a-434c-9480-75b46d58138e",
+      "canonicalName": "Yota",
+      "aliases": [
+        "йота",
+        "ета",
+        "yota"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dea9c932-3466-4d3e-aadf-63b440a497f3",
+      "canonicalName": "YouDo",
+      "aliases": [
+        "юду",
+        "ю ду",
+        "you do",
+        "youdo"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4d93374b-45a2-4f2b-98b4-e26ff22820c1",
+      "canonicalName": "YouGile",
+      "aliases": [
+        "юджайл",
+        "ю джайл",
+        "yougile"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5fe9c3fd-cccc-4424-8de5-8c89a71c9476",
+      "canonicalName": "Аванпост",
+      "aliases": [
+        "avanpost",
+        "аванпост"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b0f94aed-41f9-4f34-8c5e-47a7ec626c43",
+      "canonicalName": "Авито",
+      "aliases": [
+        "avito",
+        "авито"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3a1ba01e-5cc6-4b07-9dfe-7c7a6b8cba9b",
+      "canonicalName": "Авито Авто",
+      "aliases": [
+        "avito auto",
+        "avito avto",
+        "авито авто"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "080761f4-933c-40ff-aea7-fb1117e7d0bb",
+      "canonicalName": "Авито Работа",
+      "aliases": [
+        "avito rabota",
+        "авито работа"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b7f8cb5a-9758-415a-bc3c-770abad7ad23",
+      "canonicalName": "Авито Тех",
+      "aliases": [
+        "avito tech",
+        "avito tekh",
+        "авито тех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a0196e4e-6eff-4e1b-8313-31a455c5f75f",
+      "canonicalName": "Автоматика",
+      "aliases": [
+        "avtomatika",
+        "автоматика"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9beacb76-2b5c-4992-b56b-07abc49800bd",
+      "canonicalName": "Ай-Теко",
+      "aliases": [
+        "ай теко",
+        "i-teco",
+        "i teco",
+        "iteco",
+        "ay-teko",
+        "ay teko",
+        "ай-теко"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "58c82b1f-2d15-42a7-8f39-fc57fb0fa6f0",
+      "canonicalName": "Ак Барс Digital",
+      "aliases": [
+        "ak bars digital",
+        "ак барс диджитал",
+        "ак барс digital"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "eb1c1b0c-7f8a-4295-b758-8f8bc9b627a8",
+      "canonicalName": "Аквариус",
+      "aliases": [
+        "aquarius",
+        "akvarius",
+        "аквариус"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "62e85d77-806b-4acb-bf52-ff93dcbc6941",
+      "canonicalName": "Актив",
+      "aliases": [
+        "aktiv",
+        "актив"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "0eef8972-c3ff-4a6e-8dda-d6d605b060de",
+      "canonicalName": "Алгоритмика",
+      "aliases": [
+        "algoritmika",
+        "алгоритмика"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2bd223d2-6955-48d6-9993-0626ec0bdda8",
+      "canonicalName": "Альфа-Банк",
+      "aliases": [
+        "альфа банк",
+        "alfa bank",
+        "alfabank",
+        "alfa-bank",
+        "альфа-банк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ac0f613b-a13e-4a71-b2d8-64b5f70f7c68",
+      "canonicalName": "Альфа-Банк Тех",
+      "aliases": [
+        "альфа банк тех",
+        "alfa bank tech",
+        "alfabank tech",
+        "alfa-bank tekh",
+        "alfa bank tekh",
+        "альфа-банк тех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "769ff9ef-81ad-4655-b5d7-5f169569bafa",
+      "canonicalName": "АльфаСтрахование",
+      "aliases": [
+        "alfa strakhovanie",
+        "alfastrakhovanie",
+        "альфа страхование",
+        "альфастрахование"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "62765b33-11a6-4572-9ad2-27abfd2f0866",
+      "canonicalName": "Аптека.ру",
+      "aliases": [
+        "аптека ру",
+        "apteka.ru",
+        "apteka ru",
+        "аптека.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "0944d161-2fbf-4dd2-a2ef-3c09f824e121",
+      "canonicalName": "Астра",
+      "aliases": [
+        "astra",
+        "астра"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "99ab5c8d-f7a5-46f1-9556-f5009158bce6",
+      "canonicalName": "АТОЛ",
+      "aliases": [
+        "atol",
+        "атол"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7093738a-3a0b-40f6-95a2-f567bdb859f4",
+      "canonicalName": "Аэрофлот",
+      "aliases": [
+        "aeroflot",
+        "аэрофлот"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f615e77e-b0c2-4d51-a10f-6027fd2bb67f",
+      "canonicalName": "Базальт СПО",
+      "aliases": [
+        "bazalt spo",
+        "basalt spo",
+        "базальт спо"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "29c8e97f-13d7-4e9b-b46d-fea3d8e54513",
+      "canonicalName": "Байкал Электроникс",
+      "aliases": [
+        "baikal electronics",
+        "baykal elektroniks",
+        "байкал электроникс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ad446c67-dcd1-4313-877f-611623b88687",
+      "canonicalName": "Банк Санкт-Петербург",
+      "aliases": [
+        "банк санкт петербург",
+        "bank saint petersburg",
+        "bank sankt-peterburg",
+        "bank sankt peterburg",
+        "банк санкт-петербург"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "932ccdaf-1f7c-444f-bdb5-1ecdfeee410a",
+      "canonicalName": "Банк Точка",
+      "aliases": [
+        "tochka bank",
+        "точка банк",
+        "bank tochka",
+        "банк точка"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d4d0330d-cc14-4262-b647-1483a0f9832a",
+      "canonicalName": "БАРС Груп",
+      "aliases": [
+        "bars group",
+        "барс групп",
+        "bars grup",
+        "барс груп"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c48f0efd-c127-401c-98f8-c527c848e773",
+      "canonicalName": "Башинформсвязь",
+      "aliases": [
+        "bashinformsvyaz",
+        "башинформсвязь"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "acbe0089-73ca-4414-9e9a-eef95533efcd",
+      "canonicalName": "Би-Зон",
+      "aliases": [
+        "би зон",
+        "bi.zone",
+        "bi zone",
+        "bizone",
+        "бизон",
+        "bi-zon",
+        "bi zon",
+        "би-зон"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e87bc88d-53a1-42fe-87c7-a42855c0eae0",
+      "canonicalName": "Билайн",
+      "aliases": [
+        "beeline",
+        "bee line",
+        "bilayn",
+        "билайн"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d96c62c6-9740-4ab9-b267-77f21cbdb4a2",
+      "canonicalName": "Битрикс24",
+      "aliases": [
+        "bitrix24",
+        "bitrix 24",
+        "битрикс 24",
+        "bitriks24",
+        "битрикс24"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "598d81e0-7433-4c58-a475-fc7362fe634d",
+      "canonicalName": "БФТ",
+      "aliases": [
+        "bft",
+        "бфт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8412ff98-f26e-4c7c-800d-e10900f00efc",
+      "canonicalName": "ВкусВилл",
+      "aliases": [
+        "vkusvill",
+        "вкус вилл",
+        "vkus vill",
+        "вкусвилл"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2a6a6d92-ff4a-4812-8c44-074618728514",
+      "canonicalName": "ВсеИнструменты.ру",
+      "aliases": [
+        "всеинструменты ру",
+        "vseinstrumenti.ru",
+        "vseinstrumenti ru",
+        "vseinstrumenty.ru",
+        "vseinstrumenty ru",
+        "все инструменты ру",
+        "всеинструменты.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "989f4884-156e-4fac-bb9b-b4d7d130d7f5",
+      "canonicalName": "ВТБ",
+      "aliases": [
+        "vtb",
+        "втб"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b9de1c5f-4e19-40f4-8f90-d7456d029f97",
+      "canonicalName": "ВТБ Технологии",
+      "aliases": [
+        "vtb technologies",
+        "vtb tekhnologii",
+        "втб технологии"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "49be0892-dbc4-4b8b-8b4e-8b806a4d7066",
+      "canonicalName": "Газинформсервис",
+      "aliases": [
+        "gazinformservice",
+        "gazinformservis",
+        "газинформсервис"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5f526c32-9de5-4e9a-b047-c135ef0ea6f6",
+      "canonicalName": "Газпромбанк",
+      "aliases": [
+        "gazprombank",
+        "газпром банк",
+        "газпромбанк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4a1d6d1b-736d-455d-b696-7809e22590be",
+      "canonicalName": "Гарант",
+      "aliases": [
+        "garant",
+        "гарант"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a654d467-d586-43e9-946d-5d66256aad42",
+      "canonicalName": "Гарда",
+      "aliases": [
+        "garda",
+        "гарда"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "10924827-6e98-4fdb-9d96-c034ee5249ca",
+      "canonicalName": "ГПБ ИТ",
+      "aliases": [
+        "gpb it",
+        "гпб ит"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "57520e93-2ac7-440b-b12a-0f8b0fbf71d5",
+      "canonicalName": "Гринатом",
+      "aliases": [
+        "greenatom",
+        "grinatom",
+        "гринатом"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "38aac3ff-3050-486b-9789-a42c0012f837",
+      "canonicalName": "Группа Астра",
+      "aliases": [
+        "astra group",
+        "группа astra",
+        "gruppa astra",
+        "группа астра"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "501e2103-86e0-4332-b0c3-8f7e295ff273",
+      "canonicalName": "Дататех",
+      "aliases": [
+        "datatech",
+        "дата тех",
+        "datatekh",
+        "дататех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "175f9bd5-ee3f-4f64-bb0e-fdf5121a92a3",
+      "canonicalName": "Делимобиль",
+      "aliases": [
+        "delimobil",
+        "deli mobil",
+        "делимобиль"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "299043f2-5f56-425b-9f3c-a192b535f283",
+      "canonicalName": "Дзен",
+      "aliases": [
+        "dzen",
+        "дзен"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "12145bcd-33bb-4e1f-aaf6-02df3762a22f",
+      "canonicalName": "Диасофт",
+      "aliases": [
+        "diasoft",
+        "диасофт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "201354e4-b3ec-4b71-836d-b4666c36c0cf",
+      "canonicalName": "Додо Инжиниринг",
+      "aliases": [
+        "dodo engineering",
+        "dodo inzhiniring",
+        "додо инжиниринг"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4926e120-a764-4b9a-948a-c28211a4b582",
+      "canonicalName": "Доктор рядом",
+      "aliases": [
+        "doktor ryadom",
+        "доктор рядом"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a0483338-22b2-4185-853b-4fdefe4af986",
+      "canonicalName": "Дом.ру",
+      "aliases": [
+        "дом ру",
+        "dom.ru",
+        "dom ru",
+        "дом.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7bd8de04-2c6d-4909-b9d7-26315de3efff",
+      "canonicalName": "Дом.РФ",
+      "aliases": [
+        "дом рф",
+        "dom.rf",
+        "dom rf",
+        "дом.рф"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ed5a5e4a-d94e-448e-87c5-677549b0b111",
+      "canonicalName": "Домклик",
+      "aliases": [
+        "domclick",
+        "dom click",
+        "дом клик",
+        "domklik",
+        "домклик"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bf644f4b-0397-450a-97f8-f2d4b1fde509",
+      "canonicalName": "Достаевский",
+      "aliases": [
+        "dostaevsky",
+        "dostaevskiy",
+        "достаевский"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d1afe44e-9c72-4955-8c4c-c133af7ab2c7",
+      "canonicalName": "Еда.ру",
+      "aliases": [
+        "еда ру",
+        "eda.ru",
+        "eda ru",
+        "еда.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e43943ec-5af3-4d74-98a2-d21918231d50",
+      "canonicalName": "ЕМИАС",
+      "aliases": [
+        "emias",
+        "емиас"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "cadebfdc-6643-4faa-9b2f-c539b7341b9c",
+      "canonicalName": "Золотое Яблоко",
+      "aliases": [
+        "zolotoe yabloko",
+        "золотое яблоко"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "36a022fc-fbd8-42de-aef5-12633cdbc78b",
+      "canonicalName": "Ингосстрах",
+      "aliases": [
+        "ingosstrakh",
+        "ingosstrah",
+        "ингосстрах"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "86362b33-b0c7-43e8-a8a5-c2a295271810",
+      "canonicalName": "Иннотех",
+      "aliases": [
+        "innotech",
+        "innotekh",
+        "иннотех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "641fd403-f7f5-45b3-9100-4bd15af9f25e",
+      "canonicalName": "Инфосистемы Джет",
+      "aliases": [
+        "jet infosystems",
+        "infosystems jet",
+        "infosistemy dzhet",
+        "инфосистемы джет"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f3cbaf88-efdd-422c-b4af-77dd317383e6",
+      "canonicalName": "ИнфоТеКС",
+      "aliases": [
+        "infotecs",
+        "инфо текс",
+        "infoteks",
+        "инфотекс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "db4a86f2-e5ab-4c68-b99a-0ba906077b28",
+      "canonicalName": "Киберпротект",
+      "aliases": [
+        "cyberprotect",
+        "cyber protect",
+        "кибер протект",
+        "kiberprotekt",
+        "киберпротект"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d0e3be79-2263-4759-bd32-5829de7ab75d",
+      "canonicalName": "Кинопоиск",
+      "aliases": [
+        "kinopoisk",
+        "kino poisk",
+        "кино поиск",
+        "кинопоиск"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9cea1378-aac4-4fd3-b06c-06e29e8f5e35",
+      "canonicalName": "Клеверенс",
+      "aliases": [
+        "cleverence",
+        "kleverens",
+        "клеверенс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2da640aa-479c-4c5c-988f-0e7972b29372",
+      "canonicalName": "Код Безопасности",
+      "aliases": [
+        "kod bezopasnosti",
+        "код безопасности"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "30dbb18c-e6e8-4cc1-8055-2519a29feea1",
+      "canonicalName": "КонсультантПлюс",
+      "aliases": [
+        "consultantplus",
+        "consultant plus",
+        "консультант плюс",
+        "konsultantplyus",
+        "консультантплюс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d0cdf516-8f07-400a-8589-4f45daee9e11",
+      "canonicalName": "Контур",
+      "aliases": [
+        "kontur",
+        "контур"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d9c0f2d0-cea7-4358-8dc9-8e8162520280",
+      "canonicalName": "Контур Толк",
+      "aliases": [
+        "kontur talk",
+        "kontur tolk",
+        "контур толк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "addf354e-6217-45de-bc59-beecbfcf48b9",
+      "canonicalName": "КОРУС Консалтинг",
+      "aliases": [
+        "korus consulting",
+        "corus consulting",
+        "korus konsalting",
+        "корус консалтинг"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "fc6f4d1c-5992-4dc0-9ee4-a4533bc23269",
+      "canonicalName": "КриптоПро",
+      "aliases": [
+        "cryptopro",
+        "crypto pro",
+        "крипто про",
+        "kriptopro",
+        "криптопро"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "fc0ef791-d109-4bb0-bd62-c9d69f47c53f",
+      "canonicalName": "Крок",
+      "aliases": [
+        "croc",
+        "krok",
+        "крок"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dca32f0b-3e81-49a9-8155-40480e398ea4",
+      "canonicalName": "КРЭТ",
+      "aliases": [
+        "kret",
+        "крэт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "69ce5cc8-dfbb-4ce9-8d5e-a9032cd72bbd",
+      "canonicalName": "Купер",
+      "aliases": [
+        "kuper",
+        "купер"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e98e0880-74bf-49a9-a317-d1d19f7842ba",
+      "canonicalName": "Купибилет",
+      "aliases": [
+        "kupibilet",
+        "kupi bilet",
+        "купи билет",
+        "купибилет"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5bdb68a5-772c-43fb-8d1a-6da551c9ca41",
+      "canonicalName": "Кухня на районе",
+      "aliases": [
+        "kukhnya na rayone",
+        "кухня на районе"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "003d71e1-3168-485d-96e2-eeb799179bfd",
+      "canonicalName": "Лаборатория Касперского",
+      "aliases": [
+        "kaspersky",
+        "kaspersky lab",
+        "касперский",
+        "laboratoriya kasperskogo",
+        "лаборатория касперского"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dfc81ac6-623d-4d91-8967-0a3909512216",
+      "canonicalName": "Лаборатория качества",
+      "aliases": [
+        "laboratoriya kachestva",
+        "лаборатория качества"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ec2372bb-eee3-4b36-815b-a7ce07e33765",
+      "canonicalName": "Лайв Тайпинг",
+      "aliases": [
+        "live typing",
+        "livetyping",
+        "layv tayping",
+        "лайв тайпинг"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "59507376-bbc5-4124-93f5-610867d96854",
+      "canonicalName": "Ланит",
+      "aliases": [
+        "lanit",
+        "ланит"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e8278503-8203-482f-a01a-72b83b04cd40",
+      "canonicalName": "Лига Ставок",
+      "aliases": [
+        "liga stavok",
+        "лига ставок"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1ca9f702-303d-489c-91fc-2b2ddce7bde7",
+      "canonicalName": "Лига Ставок Tech",
+      "aliases": [
+        "liga stavok tech",
+        "лига ставок тех",
+        "лига ставок tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "0015bc68-4fe3-474f-8231-a272061a41db",
+      "canonicalName": "Лига Цифровой Экономики",
+      "aliases": [
+        "liga tsifrovoy ekonomiki",
+        "лига цифровой экономики"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "0a81831a-f8e3-4311-8f51-8272d682c919",
+      "canonicalName": "М.Видео-Эльдорадо Tech",
+      "aliases": [
+        "м.видео эльдорадо tech",
+        "м видео-эльдорадо tech",
+        "м видео эльдорадо тех",
+        "m.video eldorado tech",
+        "m video eldorado tech",
+        "mvideo eldorado tech",
+        "m.video-eldorado tech",
+        "m video-eldorado tech",
+        "м.видео-эльдорадо tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "65676299-dd72-4d29-84a9-34036f23f480",
+      "canonicalName": "Магнит",
+      "aliases": [
+        "magnit",
+        "магнит"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a76c4f63-be2c-4ca0-8a77-a75c57425b7c",
+      "canonicalName": "Магнит Tech",
+      "aliases": [
+        "magnit tech",
+        "магнит тех",
+        "магнит tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c6848d05-56ab-4d8e-b7fe-400daf8af221",
+      "canonicalName": "Марафон",
+      "aliases": [
+        "marafon",
+        "marathon",
+        "марафон"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "15b7754b-297a-4219-8606-8728462c217d",
+      "canonicalName": "Марвел-Дистрибуция",
+      "aliases": [
+        "марвел дистрибуция",
+        "marvel distribution",
+        "marvel-distributsiya",
+        "marvel distributsiya",
+        "марвел-дистрибуция"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "899d9794-ff29-4a65-ac7d-5a5361d1a712",
+      "canonicalName": "Мегамаркет",
+      "aliases": [
+        "megamarket",
+        "мега маркет",
+        "mega market",
+        "мегамаркет"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "50dd455d-f26e-4b8c-91d0-7b3e16da2ed9",
+      "canonicalName": "Мегаплан",
+      "aliases": [
+        "megaplan",
+        "мега план",
+        "mega plan",
+        "мегаплан"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d7e0e050-8199-4df5-8c4a-1bc93c8b6b66",
+      "canonicalName": "МегаФон",
+      "aliases": [
+        "megafon",
+        "мега фон",
+        "mega fon",
+        "мегафон"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8e5bb30e-939e-4db1-bb30-e1246ea26f80",
+      "canonicalName": "Много Лосося",
+      "aliases": [
+        "mnogo lososya",
+        "много лосося"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3a198f2d-5da8-4447-9656-1223c419587f",
+      "canonicalName": "Модульбанк",
+      "aliases": [
+        "modulbank",
+        "modul bank",
+        "модуль банк",
+        "модульбанк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b403e190-3901-466f-88d0-6465c918e71e",
+      "canonicalName": "МойОфис",
+      "aliases": [
+        "myoffice",
+        "my office",
+        "мой офис",
+        "moyofis",
+        "мойофис"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "123adf23-f455-4e08-8216-b8dd314d684e",
+      "canonicalName": "МойОфис Облако",
+      "aliases": [
+        "myoffice cloud",
+        "my office cloud",
+        "мой офис облако",
+        "moyofis oblako",
+        "мойофис облако"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5b287195-2d30-43e0-9a18-60da63f57bbb",
+      "canonicalName": "МойСклад",
+      "aliases": [
+        "moysklad",
+        "moy sklad",
+        "мой склад",
+        "мойсклад"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "90a57c8e-7a3e-4921-85c1-a61c587c5891",
+      "canonicalName": "Монт",
+      "aliases": [
+        "mont",
+        "монт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e916af5a-6407-4a11-b089-cef4aaf1b612",
+      "canonicalName": "Московская Биржа",
+      "aliases": [
+        "moscow exchange",
+        "moex",
+        "мосбиржа",
+        "moskovskaya birzha",
+        "московская биржа"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "769f77eb-c6f9-48bd-af2a-e6edeb72c56b",
+      "canonicalName": "МосТрансПроект ИТ",
+      "aliases": [
+        "mostransproekt it",
+        "мос транс проект ит",
+        "мостранспроект ит"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "469dbcf4-7254-4eb1-a4c1-4861d73f29c2",
+      "canonicalName": "Моторика",
+      "aliases": [
+        "motorika",
+        "моторика"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f261423e-fb14-4e8a-9b9f-e64bfefa6625",
+      "canonicalName": "МТС",
+      "aliases": [
+        "mts",
+        "мтс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e75cdb98-2111-4dd3-8eeb-9a27fb962991",
+      "canonicalName": "МТС Digital",
+      "aliases": [
+        "mts digital",
+        "мтс диджитал",
+        "мтс digital"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6f0bfe3c-0cfa-4579-8500-971b2ac34f41",
+      "canonicalName": "МТС Exolve",
+      "aliases": [
+        "mts exolve",
+        "мтс экзолв",
+        "мтс exolve"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "567d2aad-e30f-4d4e-88f6-e908aa4fc226",
+      "canonicalName": "МТС Банк",
+      "aliases": [
+        "mts bank",
+        "мтс банк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "11c4adcf-0c71-4947-8657-6586e59c04df",
+      "canonicalName": "МТС Линк",
+      "aliases": [
+        "mts link",
+        "мтс линк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4f6c852d-0892-4cdd-9e0c-98d04dd022ad",
+      "canonicalName": "МТС Финтех",
+      "aliases": [
+        "mts fintech",
+        "mts fintekh",
+        "мтс финтех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "67b0905b-d3a0-4d33-bda7-d323025c97fc",
+      "canonicalName": "МТТ",
+      "aliases": [
+        "mtt",
+        "мтт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9639ed96-c922-4a54-b5c1-f4f9a9f5f0b4",
+      "canonicalName": "Нетология",
+      "aliases": [
+        "netology",
+        "netologiya",
+        "нетология"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b2a53d0b-e1c6-4db8-8288-2b487ca90dfa",
+      "canonicalName": "Норникель",
+      "aliases": [
+        "nornickel",
+        "norilsk nickel",
+        "норильский никель",
+        "nornikel",
+        "норникель"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dce34bb3-19f8-4870-bb4a-ee6f8098beb2",
+      "canonicalName": "Норникель Спутник",
+      "aliases": [
+        "nornickel sputnik",
+        "nornikel sputnik",
+        "норникель спутник"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1aac6d06-e841-4104-b5f4-58bcb64fcd51",
+      "canonicalName": "Норси-Транс",
+      "aliases": [
+        "норси транс",
+        "norsi-trans",
+        "norsi trans",
+        "norsitrans",
+        "норси-транс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9723c3e8-93a8-4721-8ddf-9db825129c1e",
+      "canonicalName": "НОТА",
+      "aliases": [
+        "nota",
+        "нота"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bf449523-7762-4168-968e-248327aa04aa",
+      "canonicalName": "ОБИТ",
+      "aliases": [
+        "obit",
+        "обит"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "31f195d3-b6bd-4db4-98a4-66995f36c147",
+      "canonicalName": "Одноклассники",
+      "aliases": [
+        "odnoklassniki",
+        "одноклассники"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6d1d325d-13ab-4309-833d-a5150f9d248d",
+      "canonicalName": "Островок",
+      "aliases": [
+        "ostrovok",
+        "островок"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f0c84d8d-606d-4c91-9777-1caa288a0ebc",
+      "canonicalName": "ОТР",
+      "aliases": [
+        "otr",
+        "отр"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8bd52813-f803-4c85-8632-7ffb582553af",
+      "canonicalName": "ПланФикс",
+      "aliases": [
+        "planfix",
+        "plan fix",
+        "план фикс",
+        "planfiks",
+        "планфикс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "aca838b1-501d-4f8a-a7e3-0ca920ae9d5f",
+      "canonicalName": "Платформа ОФД",
+      "aliases": [
+        "platforma ofd",
+        "платформа офд"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "9bc0bd8e-623f-4c80-b539-ded0585049ce",
+      "canonicalName": "Почта Tech",
+      "aliases": [
+        "pochta tech",
+        "почта тех",
+        "почта tech"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "33ae6fa1-6522-40a5-8c28-86846df74d69",
+      "canonicalName": "Почта России",
+      "aliases": [
+        "pochta rossii",
+        "russian post",
+        "почта россии"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c74a6873-2260-45bd-adba-2cd733a6b1bd",
+      "canonicalName": "Промобот",
+      "aliases": [
+        "promobot",
+        "promo bot",
+        "промо бот",
+        "промобот"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "212bbe88-7e91-4658-b1dd-d3b99ad32c6e",
+      "canonicalName": "Профи.ру",
+      "aliases": [
+        "профи ру",
+        "profi.ru",
+        "profi ru",
+        "профи.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b128d059-db25-4e00-890a-b1ae3d13a11f",
+      "canonicalName": "ПСБ",
+      "aliases": [
+        "psb",
+        "псб"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "760f3cc8-c277-4ec6-ba2d-c4aad178d15b",
+      "canonicalName": "ПСБ Лаб",
+      "aliases": [
+        "psb lab",
+        "псб лаб"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5a45178b-1b5b-4b93-a50b-0c5aecccbe4a",
+      "canonicalName": "Р-Стайл Софтлаб",
+      "aliases": [
+        "р стайл софтлаб",
+        "r-style softlab",
+        "r style softlab",
+        "r-stayl softlab",
+        "r stayl softlab",
+        "р-стайл софтлаб"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ac3891d5-fb95-4c88-830b-0f2522d2f545",
+      "canonicalName": "Р7-Офис",
+      "aliases": [
+        "р7 офис",
+        "r7-office",
+        "r7 office",
+        "p7 office",
+        "r7-ofis",
+        "r7 ofis",
+        "р7-офис"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5b34d212-4de5-49a6-a964-94febf3c411b",
+      "canonicalName": "Работа.ру",
+      "aliases": [
+        "работа ру",
+        "rabota.ru",
+        "rabota ru",
+        "работа.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4c41fe35-06ce-41c9-a12d-1c45dd8758f2",
+      "canonicalName": "Райффайзен Банк",
+      "aliases": [
+        "raiffeisen bank",
+        "райффайзенбанк",
+        "raiffeisenbank",
+        "rayffayzen bank",
+        "райффайзен банк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d8b40a69-b236-4fab-a474-8506510dfa23",
+      "canonicalName": "Райффайзен Технологии",
+      "aliases": [
+        "raiffeisen technologies",
+        "rayffayzen tekhnologii",
+        "райффайзен технологии"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1d9655a5-f2fc-4e6e-838d-a03db35c2aea",
+      "canonicalName": "Ред Софт",
+      "aliases": [
+        "red soft",
+        "redsoft",
+        "редсофт",
+        "ред софт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "152aabad-e494-4723-97b5-ac577d6bc5ef",
+      "canonicalName": "Ренессанс Банк",
+      "aliases": [
+        "renaissance bank",
+        "renessans bank",
+        "ренессанс банк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3ad876e2-81b4-497a-ae81-396c2c9673bc",
+      "canonicalName": "РЖД",
+      "aliases": [
+        "rzd",
+        "rzhd",
+        "российские железные дороги",
+        "russian railways",
+        "ржд"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a7a580ec-f82f-41ad-8405-5af640870eb4",
+      "canonicalName": "РЖД Технологии",
+      "aliases": [
+        "rzd technologies",
+        "rzhd tekhnologii",
+        "ржд технологии"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "af5cbc86-24df-45c1-8a94-b8b683b2f15d",
+      "canonicalName": "Росатом",
+      "aliases": [
+        "rosatom",
+        "росатом"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b6637fa8-5130-4912-bc9a-c488edb8752e",
+      "canonicalName": "Росбанк",
+      "aliases": [
+        "rosbank",
+        "росбанк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "398d5448-b4a8-4074-8382-c68ecad5a9f2",
+      "canonicalName": "Ростелеком",
+      "aliases": [
+        "rostelecom",
+        "rostelekom",
+        "ростелеком"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "42168783-c0bb-483d-8864-5695d3320fec",
+      "canonicalName": "Ростелеком ИТ",
+      "aliases": [
+        "rostelecom it",
+        "rostelekom it",
+        "ростелеком ит"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "abd27d2b-427c-42ac-9c8d-4241e4184398",
+      "canonicalName": "Ростех",
+      "aliases": [
+        "rostec",
+        "rostekh",
+        "ростех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "cba01a96-0f52-4cd9-bce9-3c183394d4cb",
+      "canonicalName": "Росэл",
+      "aliases": [
+        "rosel",
+        "росэл"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e7e3d3f8-0914-4c8d-ba8e-8638045a51be",
+      "canonicalName": "РСХБ-Интех",
+      "aliases": [
+        "рсхб интех",
+        "rshb-intech",
+        "rshb intech",
+        "rskhb-intekh",
+        "rskhb intekh",
+        "рсхб-интех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "267b4325-e7a1-4ca2-9df2-169a43a18fed",
+      "canonicalName": "РТК-ЦОД",
+      "aliases": [
+        "ртк цод",
+        "rtk-cod",
+        "rtk cod",
+        "rtk tsod",
+        "rtk-tsod",
+        "ртк-цод"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "e6363c45-598b-47ee-aea0-1b75ad28efa9",
+      "canonicalName": "Самокат",
+      "aliases": [
+        "samokat",
+        "самокат"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "59eb9e40-8d3c-45d5-96c3-fb4bcee8891e",
+      "canonicalName": "Самолет Плюс",
+      "aliases": [
+        "samolet plus",
+        "samolet plyus",
+        "самолет плюс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "cbea7cb5-d549-4d8f-a5c6-b916c542164e",
+      "canonicalName": "Сбер",
+      "aliases": [
+        "sber",
+        "сбербанк",
+        "sberbank",
+        "сбер"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "7abe178c-5b57-4b72-93ec-3a6ec3aeeade",
+      "canonicalName": "СберАвто",
+      "aliases": [
+        "sberauto",
+        "sber auto",
+        "сбер авто",
+        "sberavto",
+        "сберавто"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a771dbab-2b3d-4a4c-8c18-63790c9922d6",
+      "canonicalName": "СберЗдоровье",
+      "aliases": [
+        "sberzdorovie",
+        "sber zdorovie",
+        "сбер здоровье",
+        "sberzdorove",
+        "сберздоровье"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "ff263d85-81b6-4e29-9811-1504efe102ef",
+      "canonicalName": "СберМаркет",
+      "aliases": [
+        "sbermarket",
+        "sber market",
+        "сбер маркет",
+        "сбермаркет"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "2029d2db-5829-4c2a-85a0-3b43b02d793f",
+      "canonicalName": "СберМобайл",
+      "aliases": [
+        "sbermobile",
+        "sber mobile",
+        "сбер мобайл",
+        "sbermobayl",
+        "сбермобайл"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "832a76d8-cd98-4795-a548-d8c4ca65f9cc",
+      "canonicalName": "СберТех",
+      "aliases": [
+        "sbertech",
+        "sber tech",
+        "сбер тех",
+        "sbertekh",
+        "сбертех"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6142f94a-7ad2-46b6-a5b8-b996bf80fbd7",
+      "canonicalName": "Северсталь",
+      "aliases": [
+        "severstal",
+        "северсталь"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8cee006c-6a10-4913-87a3-e2f2b5e8255b",
+      "canonicalName": "Северсталь-Инфоком",
+      "aliases": [
+        "северсталь инфоком",
+        "severstal infocom",
+        "severstal infokom",
+        "severstal-infokom",
+        "северсталь-инфоком"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "8ec954e7-2f11-49e6-9d02-4427d23d5e10",
+      "canonicalName": "Сибур",
+      "aliases": [
+        "sibur",
+        "сибур"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "51cc59e5-6de8-4258-8942-67356af8771e",
+      "canonicalName": "Синара",
+      "aliases": [
+        "sinara",
+        "синара"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "07f771b4-9d19-4465-8df5-5c4fa1d4c362",
+      "canonicalName": "Сириус.Курсы",
+      "aliases": [
+        "сириус курсы",
+        "sirius.kursy",
+        "sirius kursy",
+        "сириус.курсы"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6659103d-2138-4c14-b746-6bdc260c5f3c",
+      "canonicalName": "Ситимобил",
+      "aliases": [
+        "citymobil",
+        "city mobil",
+        "сити мобил",
+        "sitimobil",
+        "ситимобил"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c2b9be5e-273d-4735-9c60-5938d4ac1af4",
+      "canonicalName": "Ситроникс",
+      "aliases": [
+        "sitronics",
+        "sitroniks",
+        "ситроникс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5030a8ff-97fb-4a5c-b955-9b44937414e5",
+      "canonicalName": "Смарт-Софт",
+      "aliases": [
+        "смарт софт",
+        "smart-soft",
+        "smart soft",
+        "смартсофт",
+        "смарт-софт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f66611c1-d532-4815-a65d-f0b308a1ba84",
+      "canonicalName": "Совкомбанк",
+      "aliases": [
+        "sovcombank",
+        "sovkombank",
+        "совкомбанк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "aee00e5a-b0b7-4250-81b7-911c1dbf6dc3",
+      "canonicalName": "Совкомбанк Технологии",
+      "aliases": [
+        "sovcombank technologies",
+        "sovkombank technologies",
+        "sovkombank tekhnologii",
+        "совкомбанк технологии"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "360b9509-2242-4581-9cb6-068af14b1e12",
+      "canonicalName": "СОГАЗ",
+      "aliases": [
+        "sogaz",
+        "согаз"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a7ea1385-0038-4109-ac92-c9ae5583ec67",
+      "canonicalName": "Солар",
+      "aliases": [
+        "solar",
+        "солар"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "86863677-6ab3-45df-83e1-3dbb7cbad7d0",
+      "canonicalName": "Студия Лебедева",
+      "aliases": [
+        "art. lebedev studio",
+        "art lebedev studio",
+        "студия артемия лебедева",
+        "studiya lebedeva",
+        "студия лебедева"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b54fb095-239b-455b-b830-84bb2eaab63e",
+      "canonicalName": "Суточно.ру",
+      "aliases": [
+        "суточно ру",
+        "sutochno.ru",
+        "sutochno ru",
+        "суточно.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "68372d46-3032-4a95-9adc-96e331ccda9a",
+      "canonicalName": "Т-Банк",
+      "aliases": [
+        "т банк",
+        "t-bank",
+        "t bank",
+        "tbank",
+        "тбанк",
+        "т-банк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "3924c7b7-09ad-4d0a-8eda-e6dcafa5e905",
+      "canonicalName": "Т-Бизнес",
+      "aliases": [
+        "т бизнес",
+        "t-business",
+        "t business",
+        "тбизнес",
+        "t-biznes",
+        "t biznes",
+        "т-бизнес"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "6752a5ce-d850-4abd-92bf-6f7bc196d858",
+      "canonicalName": "Т-Инвестиции",
+      "aliases": [
+        "т инвестиции",
+        "t-investments",
+        "t investments",
+        "тинвестиции",
+        "t-investitsii",
+        "t investitsii",
+        "т-инвестиции"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "dd4b7d61-29d9-41ec-a131-b2a39d13284b",
+      "canonicalName": "Т1",
+      "aliases": [
+        "t1",
+        "т один",
+        "т1"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "fce1046b-20d5-496c-aa9b-16becb27f1ad",
+      "canonicalName": "Т1 Интеграция",
+      "aliases": [
+        "t1 integration",
+        "t1 интеграция",
+        "t1 integratsiya",
+        "т1 интеграция"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "725440f4-a8c8-49b4-bc03-26d9c2a379f7",
+      "canonicalName": "Т1 Консалтинг",
+      "aliases": [
+        "t1 consulting",
+        "t1 консалтинг",
+        "t1 konsalting",
+        "т1 консалтинг"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b6989c20-70c8-474c-bd54-bfefbccfeeb0",
+      "canonicalName": "Т1 Цифровая Академия",
+      "aliases": [
+        "t1 digital academy",
+        "t1 цифровая академия",
+        "t1 tsifrovaya akademiya",
+        "т1 цифровая академия"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "839e3c0d-f9d9-4ce7-9273-a2e4df943c23",
+      "canonicalName": "Тензор",
+      "aliases": [
+        "tensor",
+        "tenzor",
+        "тензор"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b4d01ffd-e832-4e66-ada1-fce57b391ecd",
+      "canonicalName": "Техносерв Консалтинг",
+      "aliases": [
+        "technoserv consulting",
+        "tekhnoserv konsalting",
+        "техносерв консалтинг"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f6b37398-103c-4f4d-b43b-415a31892365",
+      "canonicalName": "Толока",
+      "aliases": [
+        "toloka",
+        "толока"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "593a2595-1007-4983-ba85-91b88ccbc90f",
+      "canonicalName": "Туту",
+      "aliases": [
+        "tutu",
+        "tutu.ru",
+        "tutu ru",
+        "туту ру",
+        "туту"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d0fcc834-4eb4-459e-a82a-0c3f0bcb88c3",
+      "canonicalName": "Уралсиб",
+      "aliases": [
+        "uralsib",
+        "уралсиб"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "245fb824-0cd6-4f1c-bf0b-90d574035e45",
+      "canonicalName": "Учи.ру",
+      "aliases": [
+        "учи ру",
+        "uchi.ru",
+        "uchi ru",
+        "учи.ру"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "99f2775b-7683-4da8-9f3b-5fef831ef656",
+      "canonicalName": "Флант",
+      "aliases": [
+        "flant",
+        "флант"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "41a81f56-6507-4342-99bd-2f99cf86978f",
+      "canonicalName": "Фоксфорд",
+      "aliases": [
+        "foxford",
+        "foksford",
+        "фоксфорд"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "b0f25450-7392-4020-aa6e-549a33fa3602",
+      "canonicalName": "Форс",
+      "aliases": [
+        "fors",
+        "форс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "5200bee4-7545-45a5-9750-7e2f1ce2f0c8",
+      "canonicalName": "Хабр Карьера",
+      "aliases": [
+        "habr career",
+        "habr kariera",
+        "khabr karera",
+        "хабр карьера"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c7d9aad6-92b5-4037-b8fb-e3ecf9028ccc",
+      "canonicalName": "Циан",
+      "aliases": [
+        "cian",
+        "cyan",
+        "tsian",
+        "циан"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1aff96a4-353f-4bd9-b188-c7083e7068db",
+      "canonicalName": "Цифровая индустриальная платформа",
+      "aliases": [
+        "tsifrovaya industrialnaya platforma",
+        "цифровая индустриальная платформа"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "feb59dc6-d1e1-49e4-b5e4-5b7b198f801c",
+      "canonicalName": "Цифровые привычки",
+      "aliases": [
+        "tsifrovye privychki",
+        "цифровые привычки"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "07847b16-29f6-4677-8720-062e9a5575d9",
+      "canonicalName": "Цифровые технологии Аэрофлота",
+      "aliases": [
+        "tsifrovye tekhnologii aeroflota",
+        "цифровые технологии аэрофлота"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "fc8441e7-0773-43f8-b8f7-f6f185f26b67",
+      "canonicalName": "Цифровые технологии Росатома",
+      "aliases": [
+        "tsifrovye tekhnologii rosatoma",
+        "цифровые технологии росатома"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "47999982-5fab-496c-a31c-aab30cdb55d6",
+      "canonicalName": "ЦРТ",
+      "aliases": [
+        "tsrt",
+        "црт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "f80bfed7-3978-46fd-ae9c-d230fece30b5",
+      "canonicalName": "ЦФТ",
+      "aliases": [
+        "tsft",
+        "cft",
+        "центр финансовых технологий",
+        "цфт"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "0a1752c1-4fda-493b-9cd6-a473c928aaed",
+      "canonicalName": "Швабе",
+      "aliases": [
+        "shvabe",
+        "schwabe",
+        "швабе"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "34438ccc-b212-4dfb-b50a-803d3bc59bf9",
+      "canonicalName": "Эвотор",
+      "aliases": [
+        "evotor",
+        "эвотор"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "1cb58366-7405-40d1-b1ea-74fb6a8cdab2",
+      "canonicalName": "Эврика",
+      "aliases": [
+        "evrika",
+        "эврика"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "deebe825-522d-4882-b3f3-34f60a3d7256",
+      "canonicalName": "Экспобанк",
+      "aliases": [
+        "expobank",
+        "ekspobank",
+        "экспобанк"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "4dccf69b-af88-4a87-ad0a-21b151248f0a",
+      "canonicalName": "Экспресс 42",
+      "aliases": [
+        "express 42",
+        "express42",
+        "ekspress 42",
+        "экспресс 42"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "51d2d96d-9d60-429c-acd8-b769477bf987",
+      "canonicalName": "Элтекс",
+      "aliases": [
+        "eltex",
+        "elteks",
+        "элтекс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "20e2e984-c2c4-482e-bfda-0c31e4ade548",
+      "canonicalName": "ЭР-Телеком",
+      "aliases": [
+        "эр телеком",
+        "er-telecom",
+        "er telecom",
+        "er-telekom",
+        "er telekom",
+        "эр-телеком"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "15117535-befe-42a4-80c7-d45fa8dfee5a",
+      "canonicalName": "ЮMoney",
+      "aliases": [
+        "юмани",
+        "ю мани",
+        "yoomoney",
+        "yoo money",
+        "yumoney",
+        "юmoney"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "de47e4cd-e14b-4925-842d-0e347313912d",
+      "canonicalName": "Юрент",
+      "aliases": [
+        "urent",
+        "yurent",
+        "юрент"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "d99633da-57f0-458f-abc6-3f86d5d94ed8",
+      "canonicalName": "ЯКласс",
+      "aliases": [
+        "yaklass",
+        "ya klass",
+        "я класс",
+        "якласс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "bce22fc0-1136-4486-a6d1-089fd88eea23",
+      "canonicalName": "Яндекс",
+      "aliases": [
+        "yandex",
+        "yandeks",
+        "яндекс"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "58c51548-63b4-4da8-a460-b6ed03bc05ae",
+      "canonicalName": "Яндекс Go",
+      "aliases": [
+        "yandex go",
+        "яндекс го",
+        "yandeks go",
+        "яндекс go"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "a1aef515-2b3d-4118-9f78-9ee8ae6ff029",
+      "canonicalName": "Яндекс Еда",
+      "aliases": [
+        "yandex eda",
+        "yandeks eda",
+        "яндекс еда"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "73092189-3c5a-4fe1-b2f2-a00266064984",
+      "canonicalName": "Яндекс Лавка",
+      "aliases": [
+        "yandex lavka",
+        "yandeks lavka",
+        "яндекс лавка"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "c7108d73-bca1-47ee-8a0f-fa8837f080cf",
+      "canonicalName": "Яндекс Маркет",
+      "aliases": [
+        "yandex market",
+        "yandeks market",
+        "яндекс маркет"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "46a02284-4edd-4876-bb31-f07e615d7633",
+      "canonicalName": "Яндекс Практикум",
+      "aliases": [
+        "yandex practicum",
+        "yandex praktikum",
+        "yandeks praktikum",
+        "яндекс практикум"
+      ]
+    },
+    {
+      "type": "COMPANY",
+      "entityId": "84461390-a7dc-4bf8-81e7-23427be553fc",
+      "canonicalName": "Яндекс Фабрика данных",
+      "aliases": [
+        "yandex fabrika dannykh",
+        "yandeks fabrika dannykh",
+        "яндекс фабрика данных"
+      ]
+    }
+  ]
+}

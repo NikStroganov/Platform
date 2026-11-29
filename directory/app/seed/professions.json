@@ -1,0 +1,517 @@
+[
+  {
+    "name": "1С-разработчик",
+    "order": 1,
+    "category": "Development"
+  },
+  {
+    "name": "AI Engineer",
+    "order": 2,
+    "category": "Data"
+  },
+  {
+    "name": "Analytics Engineer",
+    "order": 3,
+    "category": "Data"
+  },
+  {
+    "name": "Android-разработчик",
+    "order": 4,
+    "category": "Development"
+  },
+  {
+    "name": "AppSec Engineer",
+    "order": 5,
+    "category": "Security"
+  },
+  {
+    "name": "Backend-разработчик",
+    "order": 6,
+    "category": "Development"
+  },
+  {
+    "name": "BI Developer",
+    "order": 7,
+    "category": "Data"
+  },
+  {
+    "name": "BI-аналитик",
+    "order": 8,
+    "category": "Analytics"
+  },
+  {
+    "name": "Blockchain Data Engineer",
+    "order": 9,
+    "category": "Data"
+  },
+  {
+    "name": "Blockchain-разработчик",
+    "order": 10,
+    "category": "Development"
+  },
+  {
+    "name": "Cloud Engineer",
+    "order": 11,
+    "category": "DevOps"
+  },
+  {
+    "name": "Computer Vision Engineer",
+    "order": 12,
+    "category": "Data"
+  },
+  {
+    "name": "Crypto Data Scientist",
+    "order": 13,
+    "category": "Data"
+  },
+  {
+    "name": "Data Analyst",
+    "order": 14,
+    "category": "Analytics"
+  },
+  {
+    "name": "Data Architect",
+    "order": 15,
+    "category": "Architecture"
+  },
+  {
+    "name": "Data Engineer",
+    "order": 16,
+    "category": "Data"
+  },
+  {
+    "name": "Data Product Analyst",
+    "order": 17,
+    "category": "Analytics"
+  },
+  {
+    "name": "Data Scientist",
+    "order": 18,
+    "category": "Data"
+  },
+  {
+    "name": "DeFi продуктовый менеджер",
+    "order": 19,
+    "category": "Product"
+  },
+  {
+    "name": "Desktop-разработчик",
+    "order": 20,
+    "category": "Development"
+  },
+  {
+    "name": "DevOps-инженер",
+    "order": 21,
+    "category": "DevOps"
+  },
+  {
+    "name": "DevSecOps Engineer",
+    "order": 22,
+    "category": "DevOps"
+  },
+  {
+    "name": "Embedded-разработчик",
+    "order": 23,
+    "category": "Development"
+  },
+  {
+    "name": "Enterprise Architect",
+    "order": 24,
+    "category": "Architecture"
+  },
+  {
+    "name": "Flutter-разработчик",
+    "order": 25,
+    "category": "Development"
+  },
+  {
+    "name": "Fraud-аналитик",
+    "order": 26,
+    "category": "Analytics"
+  },
+  {
+    "name": "Fullstack-разработчик",
+    "order": 27,
+    "category": "Development"
+  },
+  {
+    "name": "Game-разработчик",
+    "order": 28,
+    "category": "Development"
+  },
+  {
+    "name": "HR Business Partner",
+    "order": 29,
+    "category": "HR"
+  },
+  {
+    "name": "iOS-разработчик",
+    "order": 30,
+    "category": "Development"
+  },
+  {
+    "name": "IT-рекрутер",
+    "order": 31,
+    "category": "HR"
+  },
+  {
+    "name": "Kubernetes Engineer",
+    "order": 32,
+    "category": "DevOps"
+  },
+  {
+    "name": "Linux-администратор",
+    "order": 33,
+    "category": "DevOps"
+  },
+  {
+    "name": "Low-code разработчик",
+    "order": 34,
+    "category": "Development"
+  },
+  {
+    "name": "Manual QA Engineer",
+    "order": 35,
+    "category": "QA"
+  },
+  {
+    "name": "ML Engineer",
+    "order": 36,
+    "category": "Data"
+  },
+  {
+    "name": "MLOps Engineer",
+    "order": 37,
+    "category": "Data"
+  },
+  {
+    "name": "Motion Designer",
+    "order": 38,
+    "category": "Design"
+  },
+  {
+    "name": "NLP Engineer",
+    "order": 39,
+    "category": "Data"
+  },
+  {
+    "name": "No-code разработчик",
+    "order": 40,
+    "category": "Development"
+  },
+  {
+    "name": "On-chain аналитик",
+    "order": 41,
+    "category": "Analytics"
+  },
+  {
+    "name": "Performance Test Engineer",
+    "order": 42,
+    "category": "QA"
+  },
+  {
+    "name": "Platform Engineer",
+    "order": 43,
+    "category": "DevOps"
+  },
+  {
+    "name": "Product Designer",
+    "order": 44,
+    "category": "Design"
+  },
+  {
+    "name": "Prompt Engineer",
+    "order": 45,
+    "category": "Data"
+  },
+  {
+    "name": "QA Automation Engineer",
+    "order": 46,
+    "category": "QA"
+  },
+  {
+    "name": "QA Engineer",
+    "order": 47,
+    "category": "QA"
+  },
+  {
+    "name": "QA Lead",
+    "order": 48,
+    "category": "QA"
+  },
+  {
+    "name": "React Native-разработчик",
+    "order": 49,
+    "category": "Development"
+  },
+  {
+    "name": "Risk Manager",
+    "order": 50,
+    "category": "Finance"
+  },
+  {
+    "name": "Scrum Master",
+    "order": 51,
+    "category": "Management"
+  },
+  {
+    "name": "SDET",
+    "order": 52,
+    "category": "QA"
+  },
+  {
+    "name": "Security Engineer",
+    "order": 53,
+    "category": "Security"
+  },
+  {
+    "name": "SEO-специалист",
+    "order": 54,
+    "category": "Marketing"
+  },
+  {
+    "name": "Smart Contract разработчик",
+    "order": 55,
+    "category": "Development"
+  },
+  {
+    "name": "SMM-менеджер",
+    "order": 56,
+    "category": "Marketing"
+  },
+  {
+    "name": "SOC Analyst",
+    "order": 57,
+    "category": "Security"
+  },
+  {
+    "name": "Software Architect",
+    "order": 58,
+    "category": "Architecture"
+  },
+  {
+    "name": "Solidity-разработчик",
+    "order": 59,
+    "category": "Development"
+  },
+  {
+    "name": "Solution Architect",
+    "order": 60,
+    "category": "Architecture"
+  },
+  {
+    "name": "SRE-инженер",
+    "order": 61,
+    "category": "DevOps"
+  },
+  {
+    "name": "Support Engineer",
+    "order": 62,
+    "category": "Support"
+  },
+  {
+    "name": "Team Lead",
+    "order": 63,
+    "category": "Development"
+  },
+  {
+    "name": "Tech Lead",
+    "order": 64,
+    "category": "Development"
+  },
+  {
+    "name": "Tokenomics аналитик",
+    "order": 65,
+    "category": "Analytics"
+  },
+  {
+    "name": "UX/UI-дизайнер",
+    "order": 66,
+    "category": "Design"
+  },
+  {
+    "name": "Web-разработчик",
+    "order": 67,
+    "category": "Development"
+  },
+  {
+    "name": "Web3 Fullstack-разработчик",
+    "order": 68,
+    "category": "Development"
+  },
+  {
+    "name": "Аккаунт-менеджер",
+    "order": 69,
+    "category": "Sales"
+  },
+  {
+    "name": "Бизнес-аналитик",
+    "order": 70,
+    "category": "Analytics"
+  },
+  {
+    "name": "Ведущий разработчик",
+    "order": 71,
+    "category": "Development"
+  },
+  {
+    "name": "Владелец продукта",
+    "order": 72,
+    "category": "Product"
+  },
+  {
+    "name": "Графический дизайнер",
+    "order": 73,
+    "category": "Design"
+  },
+  {
+    "name": "Директор по разработке",
+    "order": 74,
+    "category": "Management"
+  },
+  {
+    "name": "Инженер сопровождения",
+    "order": 75,
+    "category": "Support"
+  },
+  {
+    "name": "Инженер технической поддержки",
+    "order": 76,
+    "category": "Support"
+  },
+  {
+    "name": "Контент-менеджер",
+    "order": 77,
+    "category": "Marketing"
+  },
+  {
+    "name": "Криптоаналитик",
+    "order": 78,
+    "category": "Analytics"
+  },
+  {
+    "name": "Криптопродуктовый менеджер",
+    "order": 79,
+    "category": "Product"
+  },
+  {
+    "name": "Маркетинг-менеджер продукта",
+    "order": 80,
+    "category": "Product"
+  },
+  {
+    "name": "Маркетинговый аналитик",
+    "order": 81,
+    "category": "Analytics"
+  },
+  {
+    "name": "Менеджер по продажам",
+    "order": 82,
+    "category": "Sales"
+  },
+  {
+    "name": "Менеджер по развитию бизнеса",
+    "order": 83,
+    "category": "Sales"
+  },
+  {
+    "name": "Менеджер поставки",
+    "order": 84,
+    "category": "Management"
+  },
+  {
+    "name": "Менеджер программ",
+    "order": 85,
+    "category": "Management"
+  },
+  {
+    "name": "Менеджер продукта",
+    "order": 86,
+    "category": "Product"
+  },
+  {
+    "name": "Менеджер проектов",
+    "order": 87,
+    "category": "Management"
+  },
+  {
+    "name": "Менеджер процессов",
+    "order": 88,
+    "category": "Operations"
+  },
+  {
+    "name": "Менеджер роста продукта",
+    "order": 89,
+    "category": "Product"
+  },
+  {
+    "name": "Менеджер тестирования",
+    "order": 90,
+    "category": "QA"
+  },
+  {
+    "name": "Менеджер экосистемы",
+    "order": 91,
+    "category": "Product"
+  },
+  {
+    "name": "Операционный менеджер",
+    "order": 92,
+    "category": "Operations"
+  },
+  {
+    "name": "Операционный менеджер продукта",
+    "order": 93,
+    "category": "Product"
+  },
+  {
+    "name": "Пентестер",
+    "order": 94,
+    "category": "Security"
+  },
+  {
+    "name": "Продуктовый аналитик",
+    "order": 95,
+    "category": "Analytics"
+  },
+  {
+    "name": "Руководитель поставки",
+    "order": 96,
+    "category": "Management"
+  },
+  {
+    "name": "Руководитель продуктового направления",
+    "order": 97,
+    "category": "Management"
+  },
+  {
+    "name": "Руководитель разработки",
+    "order": 98,
+    "category": "Management"
+  },
+  {
+    "name": "Системный администратор",
+    "order": 99,
+    "category": "DevOps"
+  },
+  {
+    "name": "Системный аналитик",
+    "order": 100,
+    "category": "Analytics"
+  },
+  {
+    "name": "Специалист по информационной безопасности",
+    "order": 101,
+    "category": "Security"
+  },
+  {
+    "name": "Технический менеджер продукта",
+    "order": 102,
+    "category": "Product"
+  },
+  {
+    "name": "Финансовый аналитик",
+    "order": 103,
+    "category": "Finance"
+  }
+]

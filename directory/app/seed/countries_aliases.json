@@ -1,0 +1,2294 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "COUNTRY",
+      "entityId": "d16f96a7-9428-485c-adfd-a7151a525e07",
+      "canonicalName": "Австралия",
+      "aliases": [
+        "au",
+        "australia",
+        "avstraliya",
+        "австралия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "3071a90c-a387-45b6-824b-4348147fd8aa",
+      "canonicalName": "Австрия",
+      "aliases": [
+        "at",
+        "austria",
+        "avstriya",
+        "австрия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "9305da93-c15a-41bc-9c2a-4c006333080a",
+      "canonicalName": "Азербайджан",
+      "aliases": [
+        "азербаиджан",
+        "az",
+        "azerbaijan",
+        "azerbaydzhan",
+        "азербайджан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f051b28b-ef5b-4496-b8e0-3cbd99df6787",
+      "canonicalName": "Албания",
+      "aliases": [
+        "al",
+        "albania",
+        "albaniya",
+        "албания"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "a0de1f64-8c52-41de-9dcb-1fd120f6a148",
+      "canonicalName": "Алжир",
+      "aliases": [
+        "dz",
+        "algeria",
+        "alzhir",
+        "алжир"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "34904e0f-f45f-4648-9418-f0ed5b1c468a",
+      "canonicalName": "Ангола",
+      "aliases": [
+        "ao",
+        "angola",
+        "ангола"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "47e964ad-8335-4e33-b75c-fc61644bb26d",
+      "canonicalName": "Андорра",
+      "aliases": [
+        "ad",
+        "andorra",
+        "андорра"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "be49fbd6-c930-4c6a-94d6-5f94c5df03a5",
+      "canonicalName": "Антигуа и Барбуда",
+      "aliases": [
+        "ag",
+        "antigua & barbuda",
+        "antigua and barbuda",
+        "antigua i barbuda",
+        "антигуа и барбуда"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "90706696-2209-452d-9ace-ef319b41020c",
+      "canonicalName": "Аргентина",
+      "aliases": [
+        "ar",
+        "argentina",
+        "аргентина"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "82a760bd-b0d1-4f69-9b08-03e1da6bb481",
+      "canonicalName": "Армения",
+      "aliases": [
+        "am",
+        "armenia",
+        "armeniya",
+        "армения"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "d59c7ba1-4dc3-46cc-b4be-bf9c3408a878",
+      "canonicalName": "Афганистан",
+      "aliases": [
+        "af",
+        "afghanistan",
+        "afganistan",
+        "афганистан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "94778f37-4cf6-4302-9467-ca01231f61a8",
+      "canonicalName": "Багамы",
+      "aliases": [
+        "bs",
+        "bahamas",
+        "bagamy",
+        "багамы"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "fb488689-b7ca-4def-b96c-c4af05c19da2",
+      "canonicalName": "Бангладеш",
+      "aliases": [
+        "bd",
+        "bangladesh",
+        "бангладеш"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "eeb7adba-51e6-483a-bd44-84dde8ac6d7a",
+      "canonicalName": "Барбадос",
+      "aliases": [
+        "bb",
+        "barbados",
+        "барбадос"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "4518cae3-d908-4365-8f9c-fa9304925f8b",
+      "canonicalName": "Бахрейн",
+      "aliases": [
+        "бахреин",
+        "bh",
+        "bahrain",
+        "bakhreyn",
+        "бахрейн"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "27d68aeb-9413-47e5-8439-743f3ddd93a3",
+      "canonicalName": "Беларусь",
+      "aliases": [
+        "белоруссия",
+        "республика беларусь",
+        "by",
+        "belarus",
+        "беларусь"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bfc83038-832c-43a9-99b2-7b358943b184",
+      "canonicalName": "Белиз",
+      "aliases": [
+        "bz",
+        "belize",
+        "beliz",
+        "белиз"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "58a93008-cdd9-4343-827d-425f44151e5d",
+      "canonicalName": "Бельгия",
+      "aliases": [
+        "be",
+        "belgium",
+        "belgiya",
+        "бельгия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "54caedf3-49d8-4822-a05d-0518f3284cd0",
+      "canonicalName": "Бенин",
+      "aliases": [
+        "bj",
+        "benin",
+        "бенин"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "6577a2d3-ce74-4c40-ae26-ba34e05dd382",
+      "canonicalName": "Болгария",
+      "aliases": [
+        "bg",
+        "bulgaria",
+        "bolgariya",
+        "болгария"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "ff3a22fc-db74-4b29-a7f6-ed4ea4dee877",
+      "canonicalName": "Боливия",
+      "aliases": [
+        "bolivia",
+        "многонациональное государство боливия",
+        "bo",
+        "boliviya",
+        "боливия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "8095642e-5be3-4d58-a8fc-a2a2adf9f7db",
+      "canonicalName": "Босния и Герцеговина",
+      "aliases": [
+        "bosnia and herzegovina",
+        "биг",
+        "ba",
+        "bosnia & herzegovina",
+        "bosniya i gertsegovina",
+        "босния и герцеговина"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "6f140058-71e1-4628-8b29-86eb46c265e3",
+      "canonicalName": "Ботсвана",
+      "aliases": [
+        "bw",
+        "botswana",
+        "botsvana",
+        "ботсвана"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "a3172ce7-5592-4240-b8f0-59b6f8cfb1b4",
+      "canonicalName": "Бразилия",
+      "aliases": [
+        "br",
+        "brazil",
+        "braziliya",
+        "бразилия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "be8a160f-7c73-413c-9da4-e593854bf3fd",
+      "canonicalName": "Бруней",
+      "aliases": [
+        "брунеи",
+        "бруней-даруссалам",
+        "бруней даруссалам",
+        "брунеи-даруссалам",
+        "brunei darussalam",
+        "bn",
+        "brunei",
+        "bruney",
+        "бруней"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "78e4ff52-234f-4504-8c62-2ca4bd5bc2c4",
+      "canonicalName": "Буркина-Фасо",
+      "aliases": [
+        "буркина фасо",
+        "bf",
+        "burkina faso",
+        "burkina-faso",
+        "буркина-фасо"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "7c06405f-119d-4bbf-b9a8-96ec6d0cf711",
+      "canonicalName": "Бурунди",
+      "aliases": [
+        "bi",
+        "burundi",
+        "бурунди"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "3685a289-c8da-4a33-9f7a-572636738254",
+      "canonicalName": "Бутан",
+      "aliases": [
+        "bt",
+        "bhutan",
+        "butan",
+        "бутан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "cf17df94-f108-4698-89a9-bc93f57cce63",
+      "canonicalName": "Вануату",
+      "aliases": [
+        "vu",
+        "vanuatu",
+        "вануату"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "90275cb0-459e-4f73-85ba-858900ef6f97",
+      "canonicalName": "Ватикан",
+      "aliases": [
+        "vatican",
+        "vatican city",
+        "va",
+        "vatikan",
+        "ватикан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "4331b100-3a5b-432c-a34a-09a58d246f52",
+      "canonicalName": "Великобритания",
+      "aliases": [
+        "uk",
+        "united kingdom",
+        "соединенное королевство",
+        "соединенное королевство великобритании и северной ирландии",
+        "соединенное королевство великобритании и севернои ирландии",
+        "gb",
+        "velikobritaniya",
+        "великобритания"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b6afc1b3-9678-4632-aedc-4390d34d7a20",
+      "canonicalName": "Венгрия",
+      "aliases": [
+        "hu",
+        "hungary",
+        "vengriya",
+        "венгрия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "2436b74a-35d5-4ed4-8f8d-d5dee43467a4",
+      "canonicalName": "Венесуэла",
+      "aliases": [
+        "боливарианская республика венесуэла",
+        "ve",
+        "venezuela",
+        "venesuela",
+        "венесуэла"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "27c1f97f-c2d5-4a9c-ad76-fd42c5a7482d",
+      "canonicalName": "Вьетнам",
+      "aliases": [
+        "vn",
+        "vietnam",
+        "vetnam",
+        "вьетнам"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "10e73e99-0d66-4132-a100-b9675083fb47",
+      "canonicalName": "Габон",
+      "aliases": [
+        "ga",
+        "gabon",
+        "габон"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "da2d115c-5d73-4ec8-b341-dd39019f43bf",
+      "canonicalName": "Гаити",
+      "aliases": [
+        "ht",
+        "haiti",
+        "gaiti",
+        "гаити"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "fc75fae4-7adc-4375-b547-6d97b02a4875",
+      "canonicalName": "Гайана",
+      "aliases": [
+        "гаиана",
+        "gy",
+        "guyana",
+        "gayana",
+        "гайана"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1fe21cc0-dcd7-45ca-abc3-e9da37dd943d",
+      "canonicalName": "Гамбия",
+      "aliases": [
+        "gm",
+        "gambia",
+        "gambiya",
+        "гамбия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1018fadb-675c-4674-9263-5d78d3e04b33",
+      "canonicalName": "Гана",
+      "aliases": [
+        "gh",
+        "ghana",
+        "gana",
+        "гана"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1edf18df-4adc-405a-895c-6adb68d6f672",
+      "canonicalName": "Гватемала",
+      "aliases": [
+        "gt",
+        "guatemala",
+        "gvatemala",
+        "гватемала"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bc7ba128-5dcb-4641-bbe7-5e44e9afcc66",
+      "canonicalName": "Гвинея",
+      "aliases": [
+        "gn",
+        "guinea",
+        "gvineya",
+        "гвинея"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "3f7e8976-1046-4067-aa90-13a3210be95b",
+      "canonicalName": "Гвинея-Бисау",
+      "aliases": [
+        "гвинея бисау",
+        "gw",
+        "guinea-bissau",
+        "guinea bissau",
+        "gvineya-bisau",
+        "gvineya bisau",
+        "гвинея-бисау"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "9860e818-a7cd-4b85-893b-65472992e24b",
+      "canonicalName": "Германия",
+      "aliases": [
+        "фрг",
+        "deutschland",
+        "федеративная республика германия",
+        "de",
+        "germany",
+        "germaniya",
+        "германия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bc0829c3-df8e-4b65-b7ea-07600135abea",
+      "canonicalName": "Гондурас",
+      "aliases": [
+        "hn",
+        "honduras",
+        "gonduras",
+        "гондурас"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f40f1257-abdf-42eb-bced-0fc49b3245b7",
+      "canonicalName": "Гренада",
+      "aliases": [
+        "gd",
+        "grenada",
+        "гренада"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "c460b057-e28c-4a45-914e-ef03b6a51391",
+      "canonicalName": "Греция",
+      "aliases": [
+        "gr",
+        "greece",
+        "gretsiya",
+        "греция"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "35a6d2f4-49a4-47e3-8eb6-11bc0172353a",
+      "canonicalName": "Грузия",
+      "aliases": [
+        "ge",
+        "georgia",
+        "gruziya",
+        "грузия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "15c21291-1fb8-48b6-82ca-f65a84304318",
+      "canonicalName": "Дания",
+      "aliases": [
+        "dk",
+        "denmark",
+        "daniya",
+        "дания"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "4681b618-7110-4f76-865d-7fde82a3cf20",
+      "canonicalName": "Демократическая Республика Конго",
+      "aliases": [
+        "дрк",
+        "drc",
+        "democratic republic of the congo",
+        "dr congo",
+        "конго-киншаса",
+        "конго киншаса",
+        "cd",
+        "congo - kinshasa",
+        "congo kinshasa",
+        "конго - киншаса",
+        "demokraticheskaya respublika kongo",
+        "демократическая республика конго"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f96fb52c-1668-4dd9-81ab-7002489a9f18",
+      "canonicalName": "Джибути",
+      "aliases": [
+        "dj",
+        "djibouti",
+        "dzhibuti",
+        "джибути"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "d38c89c0-829c-4cdd-9c87-dd018cc09df9",
+      "canonicalName": "Доминика",
+      "aliases": [
+        "dm",
+        "dominica",
+        "dominika",
+        "доминика"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "5614de76-c840-437e-b491-bae1ce7289a7",
+      "canonicalName": "Доминиканская Республика",
+      "aliases": [
+        "доминикана",
+        "dominican republic",
+        "do",
+        "dominikanskaya respublika",
+        "доминиканская республика"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "248a06e8-6556-4b17-a00e-c20da9186671",
+      "canonicalName": "Египет",
+      "aliases": [
+        "eg",
+        "egypt",
+        "egipet",
+        "египет"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b1d2150e-8629-41e1-ad72-67beaa69cbe0",
+      "canonicalName": "Замбия",
+      "aliases": [
+        "zm",
+        "zambia",
+        "zambiya",
+        "замбия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "2ec890fe-00cb-4281-bcba-4f54e6fe17c8",
+      "canonicalName": "Зимбабве",
+      "aliases": [
+        "zw",
+        "zimbabwe",
+        "zimbabve",
+        "зимбабве"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f9f208c1-500c-49f0-89a5-3b685aaba0e5",
+      "canonicalName": "Израиль",
+      "aliases": [
+        "il",
+        "israel",
+        "izrail",
+        "израиль"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f0ed81ba-894d-4b36-a9bf-709ae6cafcec",
+      "canonicalName": "Индия",
+      "aliases": [
+        "in",
+        "india",
+        "indiya",
+        "индия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "2b72e2ea-9c4e-48f5-8e5d-a684831c865f",
+      "canonicalName": "Индонезия",
+      "aliases": [
+        "id",
+        "indonesia",
+        "indoneziya",
+        "индонезия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "3723a2c1-591e-4024-90c9-400eac4c0497",
+      "canonicalName": "Иордания",
+      "aliases": [
+        "jo",
+        "jordan",
+        "iordaniya",
+        "иордания"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "ce0c29fb-28ca-40ed-9f99-185fe5fce7ed",
+      "canonicalName": "Ирак",
+      "aliases": [
+        "iq",
+        "iraq",
+        "irak",
+        "ирак"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f47154b5-4251-4197-801a-a9a126e51167",
+      "canonicalName": "Иран",
+      "aliases": [
+        "исламская республика иран",
+        "islamic republic of iran",
+        "ir",
+        "iran",
+        "иран"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "c630053c-3bf3-4383-90ab-638f640be1a7",
+      "canonicalName": "Ирландия",
+      "aliases": [
+        "ie",
+        "ireland",
+        "irlandiya",
+        "ирландия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "fa5aad32-d5a1-4584-abef-2e1243dc62d5",
+      "canonicalName": "Исландия",
+      "aliases": [
+        "is",
+        "iceland",
+        "islandiya",
+        "исландия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "907f4ae8-72ad-4359-a3a4-5e72c805a848",
+      "canonicalName": "Испания",
+      "aliases": [
+        "es",
+        "spain",
+        "ispaniya",
+        "испания"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "75c9b2bc-374a-4415-9988-c962020b558d",
+      "canonicalName": "Италия",
+      "aliases": [
+        "it",
+        "italy",
+        "italiya",
+        "италия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "fd7d69fb-a91b-4546-831b-f520468c9bc4",
+      "canonicalName": "Йемен",
+      "aliases": [
+        "иемен",
+        "ye",
+        "yemen",
+        "йемен"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "ae538e9c-26b7-455d-96fc-0c51e2dc70ea",
+      "canonicalName": "Кабо-Верде",
+      "aliases": [
+        "кабо верде",
+        "cabo verde",
+        "cape verde",
+        "cv",
+        "kabo-verde",
+        "kabo verde",
+        "кабо-верде"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "eee99a29-3387-438b-85e4-6c5da0bd0377",
+      "canonicalName": "Казахстан",
+      "aliases": [
+        "kazakstan",
+        "республика казахстан",
+        "kz",
+        "kazakhstan",
+        "казахстан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "108cc94c-d142-4025-bcd7-0e27537b309f",
+      "canonicalName": "Камбоджа",
+      "aliases": [
+        "kh",
+        "cambodia",
+        "kambodzha",
+        "камбоджа"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "22863b0e-65a7-4dfa-9f3e-464ca27e6fba",
+      "canonicalName": "Камерун",
+      "aliases": [
+        "cm",
+        "cameroon",
+        "kamerun",
+        "камерун"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "6fe0db74-d081-4f3b-85d0-907b222b594e",
+      "canonicalName": "Канада",
+      "aliases": [
+        "ca",
+        "canada",
+        "kanada",
+        "канада"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "8ae2f46f-43f5-4230-995b-4d51f7fda057",
+      "canonicalName": "Катар",
+      "aliases": [
+        "qa",
+        "qatar",
+        "katar",
+        "катар"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "9703fa29-96b1-4a22-853e-132a5d1194d3",
+      "canonicalName": "Кения",
+      "aliases": [
+        "ke",
+        "kenya",
+        "keniya",
+        "кения"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "edb22e55-3ba0-42cd-b7d7-15b68e81c3ed",
+      "canonicalName": "Кипр",
+      "aliases": [
+        "cy",
+        "cyprus",
+        "kipr",
+        "кипр"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "4b4b8f79-9405-48a6-844c-63b2f4f2d560",
+      "canonicalName": "Киргизия",
+      "aliases": [
+        "кыргызстан",
+        "кыргызская республика",
+        "kyrgyz republic",
+        "kg",
+        "kyrgyzstan",
+        "kirgiziya",
+        "киргизия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "470ed018-5867-49c5-82fc-7ff98bb0611d",
+      "canonicalName": "Кирибати",
+      "aliases": [
+        "ki",
+        "kiribati",
+        "кирибати"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1e68e747-ee77-4aee-bf93-154b97361744",
+      "canonicalName": "Китай",
+      "aliases": [
+        "китаи",
+        "кнр",
+        "prc",
+        "people's republic of china",
+        "китайская народная республика",
+        "китаиская народная республика",
+        "cn",
+        "china",
+        "kitay",
+        "китай"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "7f37c2d3-40a1-48cd-a663-6af747bc0202",
+      "canonicalName": "Колумбия",
+      "aliases": [
+        "co",
+        "colombia",
+        "kolumbiya",
+        "колумбия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "6f70ee0b-c212-438a-9611-d20acbcd267f",
+      "canonicalName": "Коморы",
+      "aliases": [
+        "коморские острова",
+        "союз комор",
+        "km",
+        "comoros",
+        "komory",
+        "коморы"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bbe11968-e12e-489c-bd6d-3ffb6a07e577",
+      "canonicalName": "Конго",
+      "aliases": [
+        "республика конго",
+        "конго-браззавиль",
+        "конго браззавиль",
+        "republic of the congo",
+        "congo-brazzaville",
+        "congo brazzaville",
+        "cg",
+        "congo - brazzaville",
+        "конго - браззавиль",
+        "kongo",
+        "конго"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "dde9185f-4a29-48ac-8081-fd2b7b766550",
+      "canonicalName": "Коста-Рика",
+      "aliases": [
+        "коста рика",
+        "cr",
+        "costa rica",
+        "kosta-rika",
+        "kosta rika",
+        "коста-рика"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "cc911925-3a6f-481f-9f09-a1652afa86af",
+      "canonicalName": "Кот-д'Ивуар",
+      "aliases": [
+        "кот д'ивуар",
+        "кот д ивуар",
+        "кот дивуар",
+        "ivory coast",
+        "cote d'ivoire",
+        "côte d'ivoire",
+        "ci",
+        "côte d’ivoire",
+        "cote d’ivoire",
+        "кот-д’ивуар",
+        "кот д’ивуар",
+        "kot-d'ivuar",
+        "kot d'ivuar",
+        "кот-д'ивуар"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1b69183f-3134-49b1-b2ad-eeb0a81284a0",
+      "canonicalName": "Куба",
+      "aliases": [
+        "cu",
+        "cuba",
+        "kuba",
+        "куба"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "d0caa433-91c3-47d4-b612-3027df250bc9",
+      "canonicalName": "Кувейт",
+      "aliases": [
+        "кувеит",
+        "kw",
+        "kuwait",
+        "kuveyt",
+        "кувейт"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "be696451-8127-4c1b-ab7b-728468868aa3",
+      "canonicalName": "Лаос",
+      "aliases": [
+        "лаосская народно-демократическая республика",
+        "лаосская народно демократическая республика",
+        "lao pdr",
+        "lao people's democratic republic",
+        "la",
+        "laos",
+        "лаос"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "a558b2f9-4ac6-4572-92bd-062bbf58ba16",
+      "canonicalName": "Латвия",
+      "aliases": [
+        "lv",
+        "latvia",
+        "latviya",
+        "латвия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "8d9b19f3-d1dc-4d75-9cfd-2303efdc29eb",
+      "canonicalName": "Лесото",
+      "aliases": [
+        "ls",
+        "lesotho",
+        "lesoto",
+        "лесото"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "58d5974c-3a5d-4f9c-baf6-00e94f615f15",
+      "canonicalName": "Либерия",
+      "aliases": [
+        "lr",
+        "liberia",
+        "liberiya",
+        "либерия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "158d2f7b-1354-4f6c-abe0-b001f1adea94",
+      "canonicalName": "Ливан",
+      "aliases": [
+        "lb",
+        "lebanon",
+        "livan",
+        "ливан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "8bdd709f-a3ec-45e5-a49a-fb5244f119df",
+      "canonicalName": "Ливия",
+      "aliases": [
+        "ly",
+        "libya",
+        "liviya",
+        "ливия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b1e3c729-7dc7-4720-910a-0158ceeb6782",
+      "canonicalName": "Литва",
+      "aliases": [
+        "lt",
+        "lithuania",
+        "litva",
+        "литва"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "9cac2b1d-eb9a-4b7f-8412-4bf4d4c87f37",
+      "canonicalName": "Лихтенштейн",
+      "aliases": [
+        "лихтенштеин",
+        "li",
+        "liechtenstein",
+        "likhtenshteyn",
+        "лихтенштейн"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "cbcf092d-064d-4de1-850d-69e587e34487",
+      "canonicalName": "Люксембург",
+      "aliases": [
+        "lu",
+        "luxembourg",
+        "lyuksemburg",
+        "люксембург"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "8b6c5594-1b0b-4025-95c0-a7601ff61a16",
+      "canonicalName": "Маврикий",
+      "aliases": [
+        "маврикии",
+        "mu",
+        "mauritius",
+        "mavrikiy",
+        "маврикий"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "fa65bb34-07da-4204-af82-4b6283bbe6c2",
+      "canonicalName": "Мавритания",
+      "aliases": [
+        "mr",
+        "mauritania",
+        "mavritaniya",
+        "мавритания"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "c5153396-856b-480a-b378-83aacf48a7fc",
+      "canonicalName": "Мадагаскар",
+      "aliases": [
+        "mg",
+        "madagascar",
+        "madagaskar",
+        "мадагаскар"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "88aafd1e-1745-45b3-a909-d4841c9b3455",
+      "canonicalName": "Малави",
+      "aliases": [
+        "mw",
+        "malawi",
+        "malavi",
+        "малави"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "51375acd-36a3-4918-b43c-c2794c053e92",
+      "canonicalName": "Малайзия",
+      "aliases": [
+        "малаизия",
+        "my",
+        "malaysia",
+        "malayziya",
+        "малайзия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "791627b4-230b-4c43-b428-7df54cea3532",
+      "canonicalName": "Мали",
+      "aliases": [
+        "ml",
+        "mali",
+        "мали"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "d0b17a24-1aec-4242-8ba4-e5d9ffa61158",
+      "canonicalName": "Мальдивы",
+      "aliases": [
+        "mv",
+        "maldives",
+        "maldivy",
+        "мальдивы"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "218a7568-1450-450b-b256-ee58677952f8",
+      "canonicalName": "Мальта",
+      "aliases": [
+        "mt",
+        "malta",
+        "мальта"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bbda8465-1d8f-49c0-860a-7f7babbbf0c6",
+      "canonicalName": "Марокко",
+      "aliases": [
+        "ma",
+        "morocco",
+        "marokko",
+        "марокко"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "7e9d8146-d769-4f76-a92c-eb3f778980be",
+      "canonicalName": "Маршалловы Острова",
+      "aliases": [
+        "mh",
+        "marshall islands",
+        "маршалловы о-ва",
+        "маршалловы о ва",
+        "marshallovy ostrova",
+        "маршалловы острова"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1e19d62f-e9e6-460b-9790-a2fdcf9c9504",
+      "canonicalName": "Мексика",
+      "aliases": [
+        "mx",
+        "mexico",
+        "meksika",
+        "мексика"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "cad335de-b475-443c-ad87-7e77f3909508",
+      "canonicalName": "Микронезия",
+      "aliases": [
+        "федеративные штаты микронезии",
+        "federated states of micronesia",
+        "fsm",
+        "fm",
+        "micronesia",
+        "mikroneziya",
+        "микронезия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "d2afa1ae-5119-475f-907c-1609477d31a7",
+      "canonicalName": "Мозамбик",
+      "aliases": [
+        "mz",
+        "mozambique",
+        "mozambik",
+        "мозамбик"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "9760d67b-f212-4c33-81b3-3b54cd52ce33",
+      "canonicalName": "Молдова",
+      "aliases": [
+        "молдавия",
+        "республика молдова",
+        "republic of moldova",
+        "md",
+        "moldova",
+        "молдова"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "78417af7-d3e0-43e7-b213-52652732027c",
+      "canonicalName": "Монако",
+      "aliases": [
+        "mc",
+        "monaco",
+        "monako",
+        "монако"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "87fd2acf-de78-4af5-bd33-9f8657630717",
+      "canonicalName": "Монголия",
+      "aliases": [
+        "mn",
+        "mongolia",
+        "mongoliya",
+        "монголия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "3251773d-1514-4591-8d13-c0f81051c167",
+      "canonicalName": "Мьянма",
+      "aliases": [
+        "myanmar",
+        "mm",
+        "myanma",
+        "мьянма"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "8c6dfc1f-932c-489c-9072-60db97938e72",
+      "canonicalName": "Намибия",
+      "aliases": [
+        "na",
+        "namibia",
+        "namibiya",
+        "намибия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "2154f12a-8ca2-4045-9f5f-5078b8f9a317",
+      "canonicalName": "Науру",
+      "aliases": [
+        "nr",
+        "nauru",
+        "науру"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "92a37d06-6e1b-428f-9b05-63fb74514727",
+      "canonicalName": "Непал",
+      "aliases": [
+        "np",
+        "nepal",
+        "непал"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "4672bb78-6043-4a5d-92cb-23c9215da6d6",
+      "canonicalName": "Нигер",
+      "aliases": [
+        "ne",
+        "niger",
+        "нигер"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "387826ff-448f-4311-860f-70bbdd43ad78",
+      "canonicalName": "Нигерия",
+      "aliases": [
+        "ng",
+        "nigeria",
+        "nigeriya",
+        "нигерия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "abac461e-0fa0-4dc2-9218-8c07276f76f9",
+      "canonicalName": "Нидерланды",
+      "aliases": [
+        "nl",
+        "netherlands",
+        "niderlandy",
+        "нидерланды"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "28c6ddcf-08de-4082-aecc-cf0870fdc1c7",
+      "canonicalName": "Никарагуа",
+      "aliases": [
+        "ni",
+        "nicaragua",
+        "nikaragua",
+        "никарагуа"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "e774e246-80d8-4741-a8db-919f99bfe59c",
+      "canonicalName": "Новая Зеландия",
+      "aliases": [
+        "nz",
+        "new zealand",
+        "novaya zelandiya",
+        "новая зеландия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "37c0b016-1979-4651-8c90-a5cd19ac456d",
+      "canonicalName": "Норвегия",
+      "aliases": [
+        "no",
+        "norway",
+        "norvegiya",
+        "норвегия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "0802b2e3-e307-4146-b55c-1ae054c07005",
+      "canonicalName": "Объединённые Арабские Эмираты",
+      "aliases": [
+        "оаэ",
+        "uae",
+        "united arab emirates",
+        "ae",
+        "obedinennye arabskie emiraty",
+        "объединенные арабские эмираты"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "40c96938-4db1-415e-874c-b6534b68db7c",
+      "canonicalName": "Оман",
+      "aliases": [
+        "om",
+        "oman",
+        "оман"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "da3f0535-14ec-4049-922b-1216591397e4",
+      "canonicalName": "Пакистан",
+      "aliases": [
+        "pk",
+        "pakistan",
+        "пакистан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "d493e1f0-4c32-45bd-94c2-45e43ebf2260",
+      "canonicalName": "Палау",
+      "aliases": [
+        "pw",
+        "palau",
+        "палау"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b62a6d18-e8c4-4b44-af9f-e795ff5cf85a",
+      "canonicalName": "Палестина",
+      "aliases": [
+        "государство палестина",
+        "state of palestine",
+        "palestine",
+        "ps",
+        "palestina",
+        "палестина"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "798243b4-4986-4725-8d4d-d661506dc2aa",
+      "canonicalName": "Панама",
+      "aliases": [
+        "pa",
+        "panama",
+        "панама"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "befac9ef-2ce4-4384-8643-e11b51e2f741",
+      "canonicalName": "Папуа — Новая Гвинея",
+      "aliases": [
+        "папуа новая гвинея",
+        "papua new guinea",
+        "png",
+        "pg",
+        "papua — novaya gvineya",
+        "papua novaya gvineya",
+        "папуа — новая гвинея"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "5e1cabb9-3eca-4d69-ac81-8029852a8441",
+      "canonicalName": "Парагвай",
+      "aliases": [
+        "парагваи",
+        "py",
+        "paraguay",
+        "paragvay",
+        "парагвай"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "7ee7e0b3-039b-4d9e-9ebe-bf874b1e7cb6",
+      "canonicalName": "Перу",
+      "aliases": [
+        "pe",
+        "peru",
+        "перу"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "47b41e8a-7aef-42c1-b698-4ae8f00e53f8",
+      "canonicalName": "Польша",
+      "aliases": [
+        "pl",
+        "poland",
+        "polsha",
+        "польша"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f5797bdc-4b6d-41d4-ba18-5922de4cd090",
+      "canonicalName": "Португалия",
+      "aliases": [
+        "pt",
+        "portugal",
+        "portugaliya",
+        "португалия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "2d0a1dc5-2d9c-450a-bf81-dcab4eb82605",
+      "canonicalName": "Россия",
+      "aliases": [
+        "рф",
+        "российская федерация",
+        "россииская федерация",
+        "russian federation",
+        "ru",
+        "russia",
+        "rossiya",
+        "россия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b39516ab-ef31-4d63-965e-c9452f7eec93",
+      "canonicalName": "Руанда",
+      "aliases": [
+        "rw",
+        "rwanda",
+        "ruanda",
+        "руанда"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "018c17be-1bbb-4f03-98ae-a709dbe52edb",
+      "canonicalName": "Румыния",
+      "aliases": [
+        "ro",
+        "romania",
+        "rumyniya",
+        "румыния"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "29d400e3-7dde-49ad-b302-779798914bbf",
+      "canonicalName": "Сальвадор",
+      "aliases": [
+        "эль-сальвадор",
+        "эль сальвадор",
+        "el salvador",
+        "sv",
+        "salvador",
+        "сальвадор"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b22d0dfc-990d-49b3-8d3c-0c127bb1786a",
+      "canonicalName": "Самоа",
+      "aliases": [
+        "ws",
+        "samoa",
+        "самоа"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "529c9a94-195b-4af0-a742-3dcfc8accaf7",
+      "canonicalName": "Сан-Марино",
+      "aliases": [
+        "сан марино",
+        "sm",
+        "san marino",
+        "san-marino",
+        "сан-марино"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b5bef108-11ae-46e7-b0e4-a0e2c0e5f184",
+      "canonicalName": "Сан-Томе и Принсипи",
+      "aliases": [
+        "сан томе и принсипи",
+        "sao tome and principe",
+        "são tomé and príncipe",
+        "st",
+        "são tomé & príncipe",
+        "sao tome & principe",
+        "san-tome i prinsipi",
+        "san tome i prinsipi",
+        "сан-томе и принсипи"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "a1aa7634-b5f5-4648-ad3a-5d31ff2a4f58",
+      "canonicalName": "Саудовская Аравия",
+      "aliases": [
+        "sa",
+        "saudi arabia",
+        "saudovskaya araviya",
+        "саудовская аравия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "a67f433c-31d6-45e2-acc9-397e806de529",
+      "canonicalName": "Северная Корея",
+      "aliases": [
+        "кндр",
+        "dprk",
+        "корейская народно-демократическая республика",
+        "корейская народно демократическая республика",
+        "кореиская народно-демократическая республика",
+        "democratic people's republic of korea",
+        "kp",
+        "north korea",
+        "severnaya koreya",
+        "северная корея"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "22c30edb-600f-415a-8d7b-fa1f0627bb96",
+      "canonicalName": "Северная Македония",
+      "aliases": [
+        "республика северная македония",
+        "republic of north macedonia",
+        "mk",
+        "north macedonia",
+        "severnaya makedoniya",
+        "северная македония"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "237526e1-dd8c-415d-8433-3b9b94d2fa4f",
+      "canonicalName": "Сейшельские Острова",
+      "aliases": [
+        "сеишельские острова",
+        "сейшелы",
+        "сеишелы",
+        "seychelles",
+        "sc",
+        "сейшельские о-ва",
+        "сейшельские о ва",
+        "сеишельские о-ва",
+        "seyshelskie ostrova",
+        "сейшельские острова"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "662971a8-c24b-4f4c-b733-47165f8a2904",
+      "canonicalName": "Сенегал",
+      "aliases": [
+        "sn",
+        "senegal",
+        "сенегал"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "a1d83642-03f3-4a7e-af5c-9f928f0747ce",
+      "canonicalName": "Сент-Винсент и Гренадины",
+      "aliases": [
+        "сент винсент и гренадины",
+        "saint vincent and the grenadines",
+        "st vincent and the grenadines",
+        "vc",
+        "st. vincent & grenadines",
+        "st. vincent and grenadines",
+        "sent-vinsent i grenadiny",
+        "sent vinsent i grenadiny",
+        "сент-винсент и гренадины"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "fb65f89e-87ec-4d30-9d69-068bb8c566ae",
+      "canonicalName": "Сент-Китс и Невис",
+      "aliases": [
+        "сент китс и невис",
+        "saint kitts and nevis",
+        "st kitts and nevis",
+        "kn",
+        "st. kitts & nevis",
+        "st. kitts and nevis",
+        "sent-kits i nevis",
+        "sent kits i nevis",
+        "сент-китс и невис"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "5be4c57e-459f-4311-b730-7df065ed5a9d",
+      "canonicalName": "Сент-Люсия",
+      "aliases": [
+        "сент люсия",
+        "saint lucia",
+        "st lucia",
+        "lc",
+        "st. lucia",
+        "sent-lyusiya",
+        "sent lyusiya",
+        "сент-люсия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "e23d6d41-7422-48fe-b0d1-c46882bdcacb",
+      "canonicalName": "Сербия",
+      "aliases": [
+        "rs",
+        "serbia",
+        "serbiya",
+        "сербия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "b09aff4f-16a8-4240-83d8-930ebea9868e",
+      "canonicalName": "Сингапур",
+      "aliases": [
+        "sg",
+        "singapore",
+        "singapur",
+        "сингапур"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "3293b75b-3051-47b7-b5d2-43e98a1c6ce3",
+      "canonicalName": "Сирия",
+      "aliases": [
+        "сирийская арабская республика",
+        "сирииская арабская республика",
+        "syrian arab republic",
+        "sy",
+        "syria",
+        "siriya",
+        "сирия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "00867908-2714-4c6d-a901-fb92dceb5078",
+      "canonicalName": "Словакия",
+      "aliases": [
+        "sk",
+        "slovakia",
+        "slovakiya",
+        "словакия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "94cc498f-258b-4f2e-aa3a-e8825c8a74e2",
+      "canonicalName": "Словения",
+      "aliases": [
+        "si",
+        "slovenia",
+        "sloveniya",
+        "словения"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "39d993e2-af17-4105-bb96-02a639ba4a1e",
+      "canonicalName": "Соединённые Штаты Америки",
+      "aliases": [
+        "сша",
+        "usa",
+        "united states",
+        "united states of america",
+        "u.s.a.",
+        "u.s.",
+        "us",
+        "соединенные штаты",
+        "soedinennye shtaty ameriki",
+        "соединенные штаты америки"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "419a906a-2953-4023-8f71-1bf7d68cc852",
+      "canonicalName": "Соломоновы Острова",
+      "aliases": [
+        "sb",
+        "solomon islands",
+        "соломоновы о-ва",
+        "соломоновы о ва",
+        "solomonovy ostrova",
+        "соломоновы острова"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "8d30809f-874d-4274-b510-b7d8587a43f9",
+      "canonicalName": "Сомали",
+      "aliases": [
+        "so",
+        "somalia",
+        "somali",
+        "сомали"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "6e3d5795-b29b-4ec6-98e1-eb2ee1883d41",
+      "canonicalName": "Судан",
+      "aliases": [
+        "sd",
+        "sudan",
+        "судан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1d04b2a1-afc4-46ec-86c8-e45b2f8787b3",
+      "canonicalName": "Суринам",
+      "aliases": [
+        "sr",
+        "suriname",
+        "surinam",
+        "суринам"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "a7b626df-3634-4556-bfb0-fe51bd3a1124",
+      "canonicalName": "Сьерра-Леоне",
+      "aliases": [
+        "сьерра леоне",
+        "sl",
+        "sierra leone",
+        "serra-leone",
+        "serra leone",
+        "сьерра-леоне"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "413a32f6-2ab6-44a6-a64c-6ee1b89a7716",
+      "canonicalName": "Таджикистан",
+      "aliases": [
+        "tj",
+        "tajikistan",
+        "tadzhikistan",
+        "таджикистан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "9ced9039-4990-4bde-a47e-cfc19e9be040",
+      "canonicalName": "Таиланд",
+      "aliases": [
+        "th",
+        "thailand",
+        "tailand",
+        "таиланд"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "da419ca5-3fff-48ba-9a1c-e54e5b6e414f",
+      "canonicalName": "Танзания",
+      "aliases": [
+        "объединенная республика танзания",
+        "united republic of tanzania",
+        "tz",
+        "tanzania",
+        "tanzaniya",
+        "танзания"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "176c4bc4-b200-4d1e-b115-ffe1a21dcb5c",
+      "canonicalName": "Тимор-Лешти",
+      "aliases": [
+        "тимор лешти",
+        "восточный тимор",
+        "восточныи тимор",
+        "east timor",
+        "timor leste",
+        "tl",
+        "timor-leste",
+        "timor-leshti",
+        "timor leshti",
+        "тимор-лешти"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "65bd8ebb-fa2b-48f3-992b-66a3d3ce29f8",
+      "canonicalName": "Того",
+      "aliases": [
+        "tg",
+        "togo",
+        "того"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "00b3855b-e94f-4df3-b112-76921dc2f5c3",
+      "canonicalName": "Тонга",
+      "aliases": [
+        "to",
+        "tonga",
+        "тонга"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "34751df6-73bd-4a49-bf03-c3e877d05c42",
+      "canonicalName": "Тринидад и Тобаго",
+      "aliases": [
+        "trinidad and tobago",
+        "tt",
+        "trinidad & tobago",
+        "trinidad i tobago",
+        "тринидад и тобаго"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "721bdc56-6383-4404-b2e4-20bf22c7a942",
+      "canonicalName": "Тувалу",
+      "aliases": [
+        "tv",
+        "tuvalu",
+        "тувалу"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "501d36be-97b9-41a4-8fb3-663fced5d621",
+      "canonicalName": "Тунис",
+      "aliases": [
+        "tn",
+        "tunisia",
+        "tunis",
+        "тунис"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "176c4165-201b-4830-a511-db795965c0a8",
+      "canonicalName": "Туркменистан",
+      "aliases": [
+        "туркмения",
+        "tm",
+        "turkmenistan",
+        "туркменистан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bbff50c9-331f-4ba0-bc2b-deb8c32f54bb",
+      "canonicalName": "Турция",
+      "aliases": [
+        "turkey",
+        "turkiye",
+        "türkiye",
+        "tr",
+        "turtsiya",
+        "турция"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "016036a1-0346-4b81-8c8f-52b6f2706246",
+      "canonicalName": "Уганда",
+      "aliases": [
+        "ug",
+        "uganda",
+        "уганда"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "2c508d83-5c55-4bad-b6eb-38ad7299882c",
+      "canonicalName": "Узбекистан",
+      "aliases": [
+        "uz",
+        "uzbekistan",
+        "узбекистан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "7c00462e-1499-4714-a6c8-c10622cb6f5d",
+      "canonicalName": "Украина",
+      "aliases": [
+        "ua",
+        "ukraine",
+        "ukraina",
+        "украина"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "0cdaa058-9758-4089-abee-6efac05b17fe",
+      "canonicalName": "Уругвай",
+      "aliases": [
+        "уругваи",
+        "uy",
+        "uruguay",
+        "urugvay",
+        "уругвай"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1e925bd6-0a6e-4478-bf3f-9de8798a892a",
+      "canonicalName": "Фиджи",
+      "aliases": [
+        "fj",
+        "fiji",
+        "fidzhi",
+        "фиджи"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "e1a58baa-3e30-42e5-94d5-406e4824715a",
+      "canonicalName": "Филиппины",
+      "aliases": [
+        "ph",
+        "philippines",
+        "filippiny",
+        "филиппины"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "adec4b79-433a-4801-a6c1-d4d07e7292f8",
+      "canonicalName": "Финляндия",
+      "aliases": [
+        "fi",
+        "finland",
+        "finlyandiya",
+        "финляндия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "942194fc-d918-4094-a351-8395623f9653",
+      "canonicalName": "Франция",
+      "aliases": [
+        "fr",
+        "france",
+        "frantsiya",
+        "франция"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1b9e3514-e365-474c-89dd-2ea501accd67",
+      "canonicalName": "Хорватия",
+      "aliases": [
+        "hr",
+        "croatia",
+        "khorvatiya",
+        "хорватия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "ce9c2693-fac6-4b78-ac84-7c2f0462dcb4",
+      "canonicalName": "Центральноафриканская Республика",
+      "aliases": [
+        "цар",
+        "central african republic",
+        "cf",
+        "центрально-африканская республика",
+        "центрально африканская республика",
+        "tsentralnoafrikanskaya respublika",
+        "центральноафриканская республика"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1a17f08b-4e87-4ec5-9b44-b70bbdd4f405",
+      "canonicalName": "Чад",
+      "aliases": [
+        "td",
+        "chad",
+        "чад"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1980e4b1-22b5-40c3-8ddf-1ad8d298c316",
+      "canonicalName": "Черногория",
+      "aliases": [
+        "me",
+        "montenegro",
+        "chernogoriya",
+        "черногория"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bfb4bb3f-8b41-4a62-a723-48ba823233da",
+      "canonicalName": "Чехия",
+      "aliases": [
+        "чешская республика",
+        "czech republic",
+        "czechia",
+        "cz",
+        "chekhiya",
+        "чехия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "bb368a58-89e1-4840-904b-9fb283da977a",
+      "canonicalName": "Чили",
+      "aliases": [
+        "cl",
+        "chile",
+        "chili",
+        "чили"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "12993c13-2f38-4189-81ab-ffc823878ef0",
+      "canonicalName": "Швейцария",
+      "aliases": [
+        "швеицария",
+        "ch",
+        "switzerland",
+        "shveytsariya",
+        "швейцария"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "60ba45c5-62f5-4a07-98b4-698675dd8f4b",
+      "canonicalName": "Швеция",
+      "aliases": [
+        "se",
+        "sweden",
+        "shvetsiya",
+        "швеция"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "e4a97d63-b7a1-4088-97ba-4096b8b8d255",
+      "canonicalName": "Шри-Ланка",
+      "aliases": [
+        "шри ланка",
+        "lk",
+        "sri lanka",
+        "shri-lanka",
+        "shri lanka",
+        "шри-ланка"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "792596d2-a004-4d6a-b4e2-295b7a109a9a",
+      "canonicalName": "Эквадор",
+      "aliases": [
+        "ec",
+        "ecuador",
+        "ekvador",
+        "эквадор"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "07817827-1817-4b2a-9db1-4c7698e96ae8",
+      "canonicalName": "Экваториальная Гвинея",
+      "aliases": [
+        "gq",
+        "equatorial guinea",
+        "ekvatorialnaya gvineya",
+        "экваториальная гвинея"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "f42a7630-8f06-4c33-834a-d5a5a1b1ef4c",
+      "canonicalName": "Эритрея",
+      "aliases": [
+        "er",
+        "eritrea",
+        "eritreya",
+        "эритрея"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "34bc7881-4d6c-4989-bece-5a388ea8e360",
+      "canonicalName": "Эсватини",
+      "aliases": [
+        "eswatini",
+        "sz",
+        "esvatini",
+        "эсватини"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "10b1cad1-159b-4997-aed4-245919363907",
+      "canonicalName": "Эстония",
+      "aliases": [
+        "ee",
+        "estonia",
+        "estoniya",
+        "эстония"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "1ef9b7bd-fe48-4b91-8387-dbba513735af",
+      "canonicalName": "Эфиопия",
+      "aliases": [
+        "et",
+        "ethiopia",
+        "efiopiya",
+        "эфиопия"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "7623952b-7040-474c-b878-50b3994d886f",
+      "canonicalName": "Южная Африка",
+      "aliases": [
+        "юар",
+        "южно-африканская республика",
+        "южно африканская республика",
+        "republic of south africa",
+        "south africa",
+        "za",
+        "yuzhnaya afrika",
+        "южная африка"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "82d1fb01-17ff-464e-831c-7ae2aa1fb4e4",
+      "canonicalName": "Южная Корея",
+      "aliases": [
+        "республика корея",
+        "republic of korea",
+        "rok",
+        "kr",
+        "south korea",
+        "yuzhnaya koreya",
+        "южная корея"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "d26229fb-bf95-44ad-a824-55384efaabda",
+      "canonicalName": "Южный Судан",
+      "aliases": [
+        "южныи судан",
+        "ss",
+        "south sudan",
+        "yuzhnyy sudan",
+        "южный судан"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "448f17b5-76f6-40ff-a68b-0286fa69c15d",
+      "canonicalName": "Ямайка",
+      "aliases": [
+        "ямаика",
+        "jm",
+        "jamaica",
+        "yamayka",
+        "ямайка"
+      ]
+    },
+    {
+      "type": "COUNTRY",
+      "entityId": "89aacc03-30be-4eb7-b1bc-6ef720ebbcd0",
+      "canonicalName": "Япония",
+      "aliases": [
+        "jp",
+        "japan",
+        "yaponiya",
+        "япония"
+      ]
+    }
+  ]
+}

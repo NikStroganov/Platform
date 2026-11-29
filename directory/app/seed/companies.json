@@ -1,0 +1,1997 @@
+[
+  {
+    "name": "1С",
+    "order": 1,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "2ГИС",
+    "order": 2,
+    "area": "Product"
+  },
+  {
+    "name": "A1 Systems",
+    "order": 3,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "AGIMA",
+    "order": 4,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "AIC",
+    "order": 5,
+    "area": "Product"
+  },
+  {
+    "name": "amoCRM",
+    "order": 6,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Angara Security",
+    "order": 7,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Arcadia",
+    "order": 8,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Arenadata",
+    "order": 9,
+    "area": "Data"
+  },
+  {
+    "name": "Astra Linux",
+    "order": 10,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Astrum Entertainment",
+    "order": 11,
+    "area": "GameDev"
+  },
+  {
+    "name": "AT Consulting",
+    "order": 12,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Auriga",
+    "order": 13,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Aviasales",
+    "order": 14,
+    "area": "TravelTech"
+  },
+  {
+    "name": "Axenix",
+    "order": 15,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Axoft",
+    "order": 16,
+    "area": "Product"
+  },
+  {
+    "name": "Azur Games",
+    "order": 17,
+    "area": "GameDev"
+  },
+  {
+    "name": "BelkaCar",
+    "order": 18,
+    "area": "Product"
+  },
+  {
+    "name": "Bell Integrator",
+    "order": 19,
+    "area": "System Integrator"
+  },
+  {
+    "name": "BellSoft",
+    "order": 20,
+    "area": "Product"
+  },
+  {
+    "name": "BestDoctor",
+    "order": 21,
+    "area": "Product"
+  },
+  {
+    "name": "BetBoom",
+    "order": 22,
+    "area": "Betting"
+  },
+  {
+    "name": "BotHelp",
+    "order": 23,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "BPMSoft",
+    "order": 24,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "BSS",
+    "order": 25,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Buka",
+    "order": 26,
+    "area": "GameDev"
+  },
+  {
+    "name": "Calltouch",
+    "order": 27,
+    "area": "Product"
+  },
+  {
+    "name": "Carrot quest",
+    "order": 28,
+    "area": "Product"
+  },
+  {
+    "name": "Chibbis",
+    "order": 29,
+    "area": "FoodTech"
+  },
+  {
+    "name": "CleverBots",
+    "order": 30,
+    "area": "AI"
+  },
+  {
+    "name": "ClickHouse",
+    "order": 31,
+    "area": "Data"
+  },
+  {
+    "name": "Cloud.ru",
+    "order": 32,
+    "area": "Cloud"
+  },
+  {
+    "name": "Cognitive Pilot",
+    "order": 33,
+    "area": "AI"
+  },
+  {
+    "name": "Comindware",
+    "order": 34,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "DashaMail",
+    "order": 35,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "DataArt",
+    "order": 36,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "DataLine",
+    "order": 37,
+    "area": "Cloud"
+  },
+  {
+    "name": "Datareon",
+    "order": 38,
+    "area": "Data"
+  },
+  {
+    "name": "Deckhouse",
+    "order": 39,
+    "area": "Cloud"
+  },
+  {
+    "name": "DEPO Computers",
+    "order": 40,
+    "area": "Product"
+  },
+  {
+    "name": "Digital Design",
+    "order": 41,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Directum",
+    "order": 42,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Docsvision",
+    "order": 43,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "EdgeCenter",
+    "order": 44,
+    "area": "Cloud"
+  },
+  {
+    "name": "ELMA",
+    "order": 45,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "EPAM",
+    "order": 46,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Evrone",
+    "order": 47,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "F.A.C.C.T.",
+    "order": 48,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Falcongaze",
+    "order": 49,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "First Line Software",
+    "order": 50,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "FirstVDS",
+    "order": 51,
+    "area": "Cloud"
+  },
+  {
+    "name": "Flowwow",
+    "order": 52,
+    "area": "Marketplace"
+  },
+  {
+    "name": "Fonbet",
+    "order": 53,
+    "area": "Betting"
+  },
+  {
+    "name": "Fusion Brain",
+    "order": 54,
+    "area": "AI"
+  },
+  {
+    "name": "Gaijin Entertainment",
+    "order": 55,
+    "area": "GameDev"
+  },
+  {
+    "name": "GeekBrains",
+    "order": 56,
+    "area": "EdTech"
+  },
+  {
+    "name": "GigaChat",
+    "order": 57,
+    "area": "AI"
+  },
+  {
+    "name": "GlowByte",
+    "order": 58,
+    "area": "System Integrator"
+  },
+  {
+    "name": "HeadHunter",
+    "order": 59,
+    "area": "HRTech"
+  },
+  {
+    "name": "Heads and Hands",
+    "order": 60,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Hexlet",
+    "order": 61,
+    "area": "EdTech"
+  },
+  {
+    "name": "Hoster.ru",
+    "order": 62,
+    "area": "Cloud"
+  },
+  {
+    "name": "HTML Academy",
+    "order": 63,
+    "area": "EdTech"
+  },
+  {
+    "name": "IBS",
+    "order": 64,
+    "area": "System Integrator"
+  },
+  {
+    "name": "ICL",
+    "order": 65,
+    "area": "System Integrator"
+  },
+  {
+    "name": "InSales",
+    "order": 66,
+    "area": "Product"
+  },
+  {
+    "name": "ISPsystem",
+    "order": 67,
+    "area": "Cloud"
+  },
+  {
+    "name": "ivi",
+    "order": 68,
+    "area": "Media"
+  },
+  {
+    "name": "JetBrains",
+    "order": 69,
+    "area": "Product"
+  },
+  {
+    "name": "Just AI",
+    "order": 70,
+    "area": "AI"
+  },
+  {
+    "name": "Kaiten",
+    "order": 71,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "KION",
+    "order": 72,
+    "area": "Media"
+  },
+  {
+    "name": "Kodland",
+    "order": 73,
+    "area": "EdTech"
+  },
+  {
+    "name": "Kraftway",
+    "order": 74,
+    "area": "Product"
+  },
+  {
+    "name": "Lamoda Tech",
+    "order": 75,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Leon",
+    "order": 76,
+    "area": "Betting"
+  },
+  {
+    "name": "Lesta Games",
+    "order": 77,
+    "area": "GameDev"
+  },
+  {
+    "name": "Level Kitchen",
+    "order": 78,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Level.Travel",
+    "order": 79,
+    "area": "TravelTech"
+  },
+  {
+    "name": "Luxoft",
+    "order": 80,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Mad Devs",
+    "order": 81,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Mango Office",
+    "order": 82,
+    "area": "Product"
+  },
+  {
+    "name": "MAXIMUM Education",
+    "order": 83,
+    "area": "EdTech"
+  },
+  {
+    "name": "MCN Telecom",
+    "order": 84,
+    "area": "Telecom"
+  },
+  {
+    "name": "Merlion",
+    "order": 85,
+    "area": "Product"
+  },
+  {
+    "name": "Mindbox",
+    "order": 86,
+    "area": "Product"
+  },
+  {
+    "name": "Miro",
+    "order": 87,
+    "area": "Product"
+  },
+  {
+    "name": "MTS AI",
+    "order": 88,
+    "area": "AI"
+  },
+  {
+    "name": "MWS",
+    "order": 89,
+    "area": "Cloud"
+  },
+  {
+    "name": "MWS Cloud",
+    "order": 90,
+    "area": "Cloud"
+  },
+  {
+    "name": "MY.GAMES",
+    "order": 91,
+    "area": "GameDev"
+  },
+  {
+    "name": "Mytona",
+    "order": 92,
+    "area": "GameDev"
+  },
+  {
+    "name": "Napoleon IT",
+    "order": 93,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Naumen",
+    "order": 94,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Nekki",
+    "order": 95,
+    "area": "GameDev"
+  },
+  {
+    "name": "Neoflex",
+    "order": 96,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Nexign",
+    "order": 97,
+    "area": "Telecom"
+  },
+  {
+    "name": "Nexters",
+    "order": 98,
+    "area": "GameDev"
+  },
+  {
+    "name": "NGR Softlab",
+    "order": 99,
+    "area": "Product"
+  },
+  {
+    "name": "Noveo",
+    "order": 100,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "NtechLab",
+    "order": 101,
+    "area": "AI"
+  },
+  {
+    "name": "Nubes",
+    "order": 102,
+    "area": "Cloud"
+  },
+  {
+    "name": "OCS",
+    "order": 103,
+    "area": "Product"
+  },
+  {
+    "name": "Okko",
+    "order": 104,
+    "area": "Media"
+  },
+  {
+    "name": "Olimpbet",
+    "order": 105,
+    "area": "Betting"
+  },
+  {
+    "name": "OneTwoTrip",
+    "order": 106,
+    "area": "TravelTech"
+  },
+  {
+    "name": "Open Solutions",
+    "order": 107,
+    "area": "System Integrator"
+  },
+  {
+    "name": "OpenYard",
+    "order": 108,
+    "area": "Cloud"
+  },
+  {
+    "name": "Owlcat Games",
+    "order": 109,
+    "area": "GameDev"
+  },
+  {
+    "name": "Ozon",
+    "order": 110,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Ozon Fintech",
+    "order": 111,
+    "area": "FinTech"
+  },
+  {
+    "name": "Ozon Fresh",
+    "order": 112,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Ozon Tech",
+    "order": 113,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Pari",
+    "order": 114,
+    "area": "Betting"
+  },
+  {
+    "name": "Pixonic",
+    "order": 115,
+    "area": "GameDev"
+  },
+  {
+    "name": "Playrix",
+    "order": 116,
+    "area": "GameDev"
+  },
+  {
+    "name": "Positive Technologies",
+    "order": 117,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Postgres Professional",
+    "order": 118,
+    "area": "Product"
+  },
+  {
+    "name": "PravoTech",
+    "order": 119,
+    "area": "Product"
+  },
+  {
+    "name": "ProductStar",
+    "order": 120,
+    "area": "EdTech"
+  },
+  {
+    "name": "Pyrus",
+    "order": 121,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "QIWI",
+    "order": 122,
+    "area": "FinTech"
+  },
+  {
+    "name": "Qoollo",
+    "order": 123,
+    "area": "Product"
+  },
+  {
+    "name": "Qrator Labs",
+    "order": 124,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "QSOFT",
+    "order": 125,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "R-Vision",
+    "order": 126,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Rambler&Co",
+    "order": 127,
+    "area": "Media"
+  },
+  {
+    "name": "Redmadrobot",
+    "order": 128,
+    "area": "Product"
+  },
+  {
+    "name": "REG.RU",
+    "order": 129,
+    "area": "Cloud"
+  },
+  {
+    "name": "Reksoft",
+    "order": 130,
+    "area": "Product"
+  },
+  {
+    "name": "RetailCRM",
+    "order": 131,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Roistat",
+    "order": 132,
+    "area": "Product"
+  },
+  {
+    "name": "RRC",
+    "order": 133,
+    "area": "Product"
+  },
+  {
+    "name": "RuPost",
+    "order": 134,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Rutube",
+    "order": 135,
+    "area": "Media"
+  },
+  {
+    "name": "RUVDS",
+    "order": 136,
+    "area": "Cloud"
+  },
+  {
+    "name": "RWB",
+    "order": 137,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Saber Interactive",
+    "order": 138,
+    "area": "GameDev"
+  },
+  {
+    "name": "Saby",
+    "order": 139,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Sber AI",
+    "order": 140,
+    "area": "AI"
+  },
+  {
+    "name": "Sber AI Lab",
+    "order": 141,
+    "area": "AI"
+  },
+  {
+    "name": "SberDevices",
+    "order": 142,
+    "area": "Product"
+  },
+  {
+    "name": "SberDevices AI",
+    "order": 143,
+    "area": "AI"
+  },
+  {
+    "name": "SearchInform",
+    "order": 144,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Secure-T",
+    "order": 145,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Securno",
+    "order": 146,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Selectel",
+    "order": 147,
+    "area": "Cloud"
+  },
+  {
+    "name": "Servers.com",
+    "order": 148,
+    "area": "Cloud"
+  },
+  {
+    "name": "Serverspace",
+    "order": 149,
+    "area": "Cloud"
+  },
+  {
+    "name": "Sibedge",
+    "order": 150,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Sigma",
+    "order": 151,
+    "area": "System Integrator"
+  },
+  {
+    "name": "SimbirSoft",
+    "order": 152,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "SimpleOne",
+    "order": 153,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Simtech Development",
+    "order": 154,
+    "area": "Product"
+  },
+  {
+    "name": "Skillbox",
+    "order": 155,
+    "area": "EdTech"
+  },
+  {
+    "name": "Skillfactory",
+    "order": 156,
+    "area": "EdTech"
+  },
+  {
+    "name": "Skyeng",
+    "order": 157,
+    "area": "EdTech"
+  },
+  {
+    "name": "Softline",
+    "order": 158,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Southbridge",
+    "order": 159,
+    "area": "Cloud"
+  },
+  {
+    "name": "Staffcop",
+    "order": 160,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Start",
+    "order": 161,
+    "area": "Media"
+  },
+  {
+    "name": "Stepik",
+    "order": 162,
+    "area": "EdTech"
+  },
+  {
+    "name": "SuperJob",
+    "order": 163,
+    "area": "HRTech"
+  },
+  {
+    "name": "Surf",
+    "order": 164,
+    "area": "Outsourcing"
+  },
+  {
+    "name": "Swordfish Security",
+    "order": 165,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "T-Data",
+    "order": 166,
+    "area": "FinTech"
+  },
+  {
+    "name": "T2",
+    "order": 167,
+    "area": "Telecom"
+  },
+  {
+    "name": "Tele2",
+    "order": 168,
+    "area": "Telecom"
+  },
+  {
+    "name": "Timeweb",
+    "order": 169,
+    "area": "Cloud"
+  },
+  {
+    "name": "Timeweb Cloud",
+    "order": 170,
+    "area": "Cloud"
+  },
+  {
+    "name": "tinyBuild",
+    "order": 171,
+    "area": "GameDev"
+  },
+  {
+    "name": "Travelata",
+    "order": 172,
+    "area": "TravelTech"
+  },
+  {
+    "name": "Treolan",
+    "order": 173,
+    "area": "Product"
+  },
+  {
+    "name": "UIS",
+    "order": 174,
+    "area": "Product"
+  },
+  {
+    "name": "Unione",
+    "order": 175,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "UserGate",
+    "order": 176,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "VisionLabs",
+    "order": 177,
+    "area": "AI"
+  },
+  {
+    "name": "VK",
+    "order": 178,
+    "area": "Product"
+  },
+  {
+    "name": "VK Cloud",
+    "order": 179,
+    "area": "Cloud"
+  },
+  {
+    "name": "VK Education",
+    "order": 180,
+    "area": "EdTech"
+  },
+  {
+    "name": "VK Play",
+    "order": 181,
+    "area": "GameDev"
+  },
+  {
+    "name": "VK Tech",
+    "order": 182,
+    "area": "Product"
+  },
+  {
+    "name": "VK Видео",
+    "order": 183,
+    "area": "Media"
+  },
+  {
+    "name": "Vprok.ru",
+    "order": 184,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Wallarm",
+    "order": 185,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "WB Tech",
+    "order": 186,
+    "area": "E-commerce"
+  },
+  {
+    "name": "WEEEK",
+    "order": 187,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Whoosh",
+    "order": 188,
+    "area": "Product"
+  },
+  {
+    "name": "Wildberries",
+    "order": 189,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Wink",
+    "order": 190,
+    "area": "Media"
+  },
+  {
+    "name": "Winline",
+    "order": 191,
+    "area": "Betting"
+  },
+  {
+    "name": "WorksPad",
+    "order": 192,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "X5 Group",
+    "order": 193,
+    "area": "E-commerce"
+  },
+  {
+    "name": "X5 Tech",
+    "order": 194,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Yadro",
+    "order": 195,
+    "area": "Product"
+  },
+  {
+    "name": "Yami Yami",
+    "order": 196,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Yandex Cloud",
+    "order": 197,
+    "area": "Cloud"
+  },
+  {
+    "name": "YandexGPT",
+    "order": 198,
+    "area": "AI"
+  },
+  {
+    "name": "Yota",
+    "order": 199,
+    "area": "Telecom"
+  },
+  {
+    "name": "YouDo",
+    "order": 200,
+    "area": "Marketplace"
+  },
+  {
+    "name": "YouGile",
+    "order": 201,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Аванпост",
+    "order": 202,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Авито",
+    "order": 203,
+    "area": "Product"
+  },
+  {
+    "name": "Авито Авто",
+    "order": 204,
+    "area": "Product"
+  },
+  {
+    "name": "Авито Работа",
+    "order": 205,
+    "area": "Product"
+  },
+  {
+    "name": "Авито Тех",
+    "order": 206,
+    "area": "Product"
+  },
+  {
+    "name": "Автоматика",
+    "order": 207,
+    "area": "Product"
+  },
+  {
+    "name": "Ай-Теко",
+    "order": 208,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Ак Барс Digital",
+    "order": 209,
+    "area": "FinTech"
+  },
+  {
+    "name": "Аквариус",
+    "order": 210,
+    "area": "Product"
+  },
+  {
+    "name": "Актив",
+    "order": 211,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Алгоритмика",
+    "order": 212,
+    "area": "EdTech"
+  },
+  {
+    "name": "Альфа-Банк",
+    "order": 213,
+    "area": "FinTech"
+  },
+  {
+    "name": "Альфа-Банк Тех",
+    "order": 214,
+    "area": "FinTech"
+  },
+  {
+    "name": "АльфаСтрахование",
+    "order": 215,
+    "area": "InsurTech"
+  },
+  {
+    "name": "Аптека.ру",
+    "order": 216,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Астра",
+    "order": 217,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "АТОЛ",
+    "order": 218,
+    "area": "Product"
+  },
+  {
+    "name": "Аэрофлот",
+    "order": 219,
+    "area": "Product"
+  },
+  {
+    "name": "Базальт СПО",
+    "order": 220,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Байкал Электроникс",
+    "order": 221,
+    "area": "Product"
+  },
+  {
+    "name": "Банк Санкт-Петербург",
+    "order": 222,
+    "area": "FinTech"
+  },
+  {
+    "name": "Банк Точка",
+    "order": 223,
+    "area": "FinTech"
+  },
+  {
+    "name": "БАРС Груп",
+    "order": 224,
+    "area": "Product"
+  },
+  {
+    "name": "Башинформсвязь",
+    "order": 225,
+    "area": "Telecom"
+  },
+  {
+    "name": "Би-Зон",
+    "order": 226,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Билайн",
+    "order": 227,
+    "area": "Telecom"
+  },
+  {
+    "name": "Битрикс24",
+    "order": 228,
+    "area": "Data"
+  },
+  {
+    "name": "БФТ",
+    "order": 229,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "ВкусВилл",
+    "order": 230,
+    "area": "FoodTech"
+  },
+  {
+    "name": "ВсеИнструменты.ру",
+    "order": 231,
+    "area": "E-commerce"
+  },
+  {
+    "name": "ВТБ",
+    "order": 232,
+    "area": "FinTech"
+  },
+  {
+    "name": "ВТБ Технологии",
+    "order": 233,
+    "area": "FinTech"
+  },
+  {
+    "name": "Газинформсервис",
+    "order": 234,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Газпромбанк",
+    "order": 235,
+    "area": "FinTech"
+  },
+  {
+    "name": "Гарант",
+    "order": 236,
+    "area": "Product"
+  },
+  {
+    "name": "Гарда",
+    "order": 237,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "ГПБ ИТ",
+    "order": 238,
+    "area": "FinTech"
+  },
+  {
+    "name": "Гринатом",
+    "order": 239,
+    "area": "Product"
+  },
+  {
+    "name": "Группа Астра",
+    "order": 240,
+    "area": "Product"
+  },
+  {
+    "name": "Дататех",
+    "order": 241,
+    "area": "Data"
+  },
+  {
+    "name": "Делимобиль",
+    "order": 242,
+    "area": "Product"
+  },
+  {
+    "name": "Дзен",
+    "order": 243,
+    "area": "Media"
+  },
+  {
+    "name": "Диасофт",
+    "order": 244,
+    "area": "FinTech"
+  },
+  {
+    "name": "Додо Инжиниринг",
+    "order": 245,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Доктор рядом",
+    "order": 246,
+    "area": "Product"
+  },
+  {
+    "name": "Дом.ру",
+    "order": 247,
+    "area": "Telecom"
+  },
+  {
+    "name": "Дом.РФ",
+    "order": 248,
+    "area": "FinTech"
+  },
+  {
+    "name": "Домклик",
+    "order": 249,
+    "area": "Marketplace"
+  },
+  {
+    "name": "Достаевский",
+    "order": 250,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Еда.ру",
+    "order": 251,
+    "area": "FoodTech"
+  },
+  {
+    "name": "ЕМИАС",
+    "order": 252,
+    "area": "Product"
+  },
+  {
+    "name": "Золотое Яблоко",
+    "order": 253,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Ингосстрах",
+    "order": 254,
+    "area": "InsurTech"
+  },
+  {
+    "name": "Иннотех",
+    "order": 255,
+    "area": "FinTech"
+  },
+  {
+    "name": "Инфосистемы Джет",
+    "order": 256,
+    "area": "System Integrator"
+  },
+  {
+    "name": "ИнфоТеКС",
+    "order": 257,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Киберпротект",
+    "order": 258,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Кинопоиск",
+    "order": 259,
+    "area": "Media"
+  },
+  {
+    "name": "Клеверенс",
+    "order": 260,
+    "area": "Product"
+  },
+  {
+    "name": "Код Безопасности",
+    "order": 261,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "КонсультантПлюс",
+    "order": 262,
+    "area": "Product"
+  },
+  {
+    "name": "Контур",
+    "order": 263,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Контур Толк",
+    "order": 264,
+    "area": "Product"
+  },
+  {
+    "name": "КОРУС Консалтинг",
+    "order": 265,
+    "area": "System Integrator"
+  },
+  {
+    "name": "КриптоПро",
+    "order": 266,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Крок",
+    "order": 267,
+    "area": "System Integrator"
+  },
+  {
+    "name": "КРЭТ",
+    "order": 268,
+    "area": "Product"
+  },
+  {
+    "name": "Купер",
+    "order": 269,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Купибилет",
+    "order": 270,
+    "area": "TravelTech"
+  },
+  {
+    "name": "Кухня на районе",
+    "order": 271,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Лаборатория Касперского",
+    "order": 272,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Лаборатория качества",
+    "order": 273,
+    "area": "Product"
+  },
+  {
+    "name": "Лайв Тайпинг",
+    "order": 274,
+    "area": "Product"
+  },
+  {
+    "name": "Ланит",
+    "order": 275,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Лига Ставок",
+    "order": 276,
+    "area": "Betting"
+  },
+  {
+    "name": "Лига Ставок Tech",
+    "order": 277,
+    "area": "Product"
+  },
+  {
+    "name": "Лига Цифровой Экономики",
+    "order": 278,
+    "area": "System Integrator"
+  },
+  {
+    "name": "М.Видео-Эльдорадо Tech",
+    "order": 279,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Магнит",
+    "order": 280,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Магнит Tech",
+    "order": 281,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Марафон",
+    "order": 282,
+    "area": "Betting"
+  },
+  {
+    "name": "Марвел-Дистрибуция",
+    "order": 283,
+    "area": "Product"
+  },
+  {
+    "name": "Мегамаркет",
+    "order": 284,
+    "area": "Marketplace"
+  },
+  {
+    "name": "Мегаплан",
+    "order": 285,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "МегаФон",
+    "order": 286,
+    "area": "Telecom"
+  },
+  {
+    "name": "Много Лосося",
+    "order": 287,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Модульбанк",
+    "order": 288,
+    "area": "FinTech"
+  },
+  {
+    "name": "МойОфис",
+    "order": 289,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "МойОфис Облако",
+    "order": 290,
+    "area": "Cloud"
+  },
+  {
+    "name": "МойСклад",
+    "order": 291,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Монт",
+    "order": 292,
+    "area": "Product"
+  },
+  {
+    "name": "Московская Биржа",
+    "order": 293,
+    "area": "FinTech"
+  },
+  {
+    "name": "МосТрансПроект ИТ",
+    "order": 294,
+    "area": "Product"
+  },
+  {
+    "name": "Моторика",
+    "order": 295,
+    "area": "HealthTech"
+  },
+  {
+    "name": "МТС",
+    "order": 296,
+    "area": "Telecom"
+  },
+  {
+    "name": "МТС Digital",
+    "order": 297,
+    "area": "Telecom"
+  },
+  {
+    "name": "МТС Exolve",
+    "order": 298,
+    "area": "Telecom"
+  },
+  {
+    "name": "МТС Банк",
+    "order": 299,
+    "area": "FinTech"
+  },
+  {
+    "name": "МТС Линк",
+    "order": 300,
+    "area": "Product"
+  },
+  {
+    "name": "МТС Финтех",
+    "order": 301,
+    "area": "FinTech"
+  },
+  {
+    "name": "МТТ",
+    "order": 302,
+    "area": "Telecom"
+  },
+  {
+    "name": "Нетология",
+    "order": 303,
+    "area": "EdTech"
+  },
+  {
+    "name": "Норникель",
+    "order": 304,
+    "area": "Product"
+  },
+  {
+    "name": "Норникель Спутник",
+    "order": 305,
+    "area": "Product"
+  },
+  {
+    "name": "Норси-Транс",
+    "order": 306,
+    "area": "Product"
+  },
+  {
+    "name": "НОТА",
+    "order": 307,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "ОБИТ",
+    "order": 308,
+    "area": "Cloud"
+  },
+  {
+    "name": "Одноклассники",
+    "order": 309,
+    "area": "Media"
+  },
+  {
+    "name": "Островок",
+    "order": 310,
+    "area": "TravelTech"
+  },
+  {
+    "name": "ОТР",
+    "order": 311,
+    "area": "System Integrator"
+  },
+  {
+    "name": "ПланФикс",
+    "order": 312,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Платформа ОФД",
+    "order": 313,
+    "area": "Product"
+  },
+  {
+    "name": "Почта Tech",
+    "order": 314,
+    "area": "Product"
+  },
+  {
+    "name": "Почта России",
+    "order": 315,
+    "area": "Product"
+  },
+  {
+    "name": "Промобот",
+    "order": 316,
+    "area": "AI"
+  },
+  {
+    "name": "Профи.ру",
+    "order": 317,
+    "area": "Marketplace"
+  },
+  {
+    "name": "ПСБ",
+    "order": 318,
+    "area": "FinTech"
+  },
+  {
+    "name": "ПСБ Лаб",
+    "order": 319,
+    "area": "FinTech"
+  },
+  {
+    "name": "Р-Стайл Софтлаб",
+    "order": 320,
+    "area": "FinTech"
+  },
+  {
+    "name": "Р7-Офис",
+    "order": 321,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Работа.ру",
+    "order": 322,
+    "area": "HRTech"
+  },
+  {
+    "name": "Райффайзен Банк",
+    "order": 323,
+    "area": "FinTech"
+  },
+  {
+    "name": "Райффайзен Технологии",
+    "order": 324,
+    "area": "FinTech"
+  },
+  {
+    "name": "Ред Софт",
+    "order": 325,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Ренессанс Банк",
+    "order": 326,
+    "area": "FinTech"
+  },
+  {
+    "name": "РЖД",
+    "order": 327,
+    "area": "Product"
+  },
+  {
+    "name": "РЖД Технологии",
+    "order": 328,
+    "area": "Product"
+  },
+  {
+    "name": "Росатом",
+    "order": 329,
+    "area": "Product"
+  },
+  {
+    "name": "Росбанк",
+    "order": 330,
+    "area": "FinTech"
+  },
+  {
+    "name": "Ростелеком",
+    "order": 331,
+    "area": "Telecom"
+  },
+  {
+    "name": "Ростелеком ИТ",
+    "order": 332,
+    "area": "Telecom"
+  },
+  {
+    "name": "Ростех",
+    "order": 333,
+    "area": "Product"
+  },
+  {
+    "name": "Росэл",
+    "order": 334,
+    "area": "Product"
+  },
+  {
+    "name": "РСХБ-Интех",
+    "order": 335,
+    "area": "Product"
+  },
+  {
+    "name": "РТК-ЦОД",
+    "order": 336,
+    "area": "Cloud"
+  },
+  {
+    "name": "Самокат",
+    "order": 337,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Самолет Плюс",
+    "order": 338,
+    "area": "Product"
+  },
+  {
+    "name": "Сбер",
+    "order": 339,
+    "area": "FinTech"
+  },
+  {
+    "name": "СберАвто",
+    "order": 340,
+    "area": "Marketplace"
+  },
+  {
+    "name": "СберЗдоровье",
+    "order": 341,
+    "area": "HealthTech"
+  },
+  {
+    "name": "СберМаркет",
+    "order": 342,
+    "area": "E-commerce"
+  },
+  {
+    "name": "СберМобайл",
+    "order": 343,
+    "area": "Product"
+  },
+  {
+    "name": "СберТех",
+    "order": 344,
+    "area": "FinTech"
+  },
+  {
+    "name": "Северсталь",
+    "order": 345,
+    "area": "Product"
+  },
+  {
+    "name": "Северсталь-Инфоком",
+    "order": 346,
+    "area": "Product"
+  },
+  {
+    "name": "Сибур",
+    "order": 347,
+    "area": "Product"
+  },
+  {
+    "name": "Синара",
+    "order": 348,
+    "area": "FinTech"
+  },
+  {
+    "name": "Сириус.Курсы",
+    "order": 349,
+    "area": "EdTech"
+  },
+  {
+    "name": "Ситимобил",
+    "order": 350,
+    "area": "Product"
+  },
+  {
+    "name": "Ситроникс",
+    "order": 351,
+    "area": "Product"
+  },
+  {
+    "name": "Смарт-Софт",
+    "order": 352,
+    "area": "Product"
+  },
+  {
+    "name": "Совкомбанк",
+    "order": 353,
+    "area": "FinTech"
+  },
+  {
+    "name": "Совкомбанк Технологии",
+    "order": 354,
+    "area": "FinTech"
+  },
+  {
+    "name": "СОГАЗ",
+    "order": 355,
+    "area": "InsurTech"
+  },
+  {
+    "name": "Солар",
+    "order": 356,
+    "area": "Cybersecurity"
+  },
+  {
+    "name": "Студия Лебедева",
+    "order": 357,
+    "area": "Product"
+  },
+  {
+    "name": "Суточно.ру",
+    "order": 358,
+    "area": "TravelTech"
+  },
+  {
+    "name": "Т-Банк",
+    "order": 359,
+    "area": "FinTech"
+  },
+  {
+    "name": "Т-Бизнес",
+    "order": 360,
+    "area": "FinTech"
+  },
+  {
+    "name": "Т-Инвестиции",
+    "order": 361,
+    "area": "FinTech"
+  },
+  {
+    "name": "Т1",
+    "order": 362,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Т1 Интеграция",
+    "order": 363,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Т1 Консалтинг",
+    "order": 364,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Т1 Цифровая Академия",
+    "order": 365,
+    "area": "Product"
+  },
+  {
+    "name": "Тензор",
+    "order": 366,
+    "area": "Enterprise Software"
+  },
+  {
+    "name": "Техносерв Консалтинг",
+    "order": 367,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Толока",
+    "order": 368,
+    "area": "AI"
+  },
+  {
+    "name": "Туту",
+    "order": 369,
+    "area": "TravelTech"
+  },
+  {
+    "name": "Уралсиб",
+    "order": 370,
+    "area": "FinTech"
+  },
+  {
+    "name": "Учи.ру",
+    "order": 371,
+    "area": "EdTech"
+  },
+  {
+    "name": "Флант",
+    "order": 372,
+    "area": "Cloud"
+  },
+  {
+    "name": "Фоксфорд",
+    "order": 373,
+    "area": "EdTech"
+  },
+  {
+    "name": "Форс",
+    "order": 374,
+    "area": "System Integrator"
+  },
+  {
+    "name": "Хабр Карьера",
+    "order": 375,
+    "area": "HRTech"
+  },
+  {
+    "name": "Циан",
+    "order": 376,
+    "area": "Marketplace"
+  },
+  {
+    "name": "Цифровая индустриальная платформа",
+    "order": 377,
+    "area": "Product"
+  },
+  {
+    "name": "Цифровые привычки",
+    "order": 378,
+    "area": "Product"
+  },
+  {
+    "name": "Цифровые технологии Аэрофлота",
+    "order": 379,
+    "area": "Product"
+  },
+  {
+    "name": "Цифровые технологии Росатома",
+    "order": 380,
+    "area": "Product"
+  },
+  {
+    "name": "ЦРТ",
+    "order": 381,
+    "area": "AI"
+  },
+  {
+    "name": "ЦФТ",
+    "order": 382,
+    "area": "FinTech"
+  },
+  {
+    "name": "Швабе",
+    "order": 383,
+    "area": "Product"
+  },
+  {
+    "name": "Эвотор",
+    "order": 384,
+    "area": "FinTech"
+  },
+  {
+    "name": "Эврика",
+    "order": 385,
+    "area": "Product"
+  },
+  {
+    "name": "Экспобанк",
+    "order": 386,
+    "area": "FinTech"
+  },
+  {
+    "name": "Экспресс 42",
+    "order": 387,
+    "area": "Product"
+  },
+  {
+    "name": "Элтекс",
+    "order": 388,
+    "area": "Telecom"
+  },
+  {
+    "name": "ЭР-Телеком",
+    "order": 389,
+    "area": "Telecom"
+  },
+  {
+    "name": "ЮMoney",
+    "order": 390,
+    "area": "FinTech"
+  },
+  {
+    "name": "Юрент",
+    "order": 391,
+    "area": "Product"
+  },
+  {
+    "name": "ЯКласс",
+    "order": 392,
+    "area": "EdTech"
+  },
+  {
+    "name": "Яндекс",
+    "order": 393,
+    "area": "Product"
+  },
+  {
+    "name": "Яндекс Go",
+    "order": 394,
+    "area": "Product"
+  },
+  {
+    "name": "Яндекс Еда",
+    "order": 395,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Яндекс Лавка",
+    "order": 396,
+    "area": "FoodTech"
+  },
+  {
+    "name": "Яндекс Маркет",
+    "order": 397,
+    "area": "E-commerce"
+  },
+  {
+    "name": "Яндекс Практикум",
+    "order": 398,
+    "area": "EdTech"
+  },
+  {
+    "name": "Яндекс Фабрика данных",
+    "order": 399,
+    "area": "Data"
+  }
+]

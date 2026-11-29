@@ -1,0 +1,1291 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "PROFESSION",
+      "entityId": "89f783d5-4653-4f7f-bff3-21c227dd1411",
+      "canonicalName": "1С-разработчик",
+      "aliases": [
+        "1с разработчик",
+        "1c developer",
+        "1c-разработчик",
+        "1c разработчик",
+        "разработчик 1с",
+        "программист 1с",
+        "1с программист",
+        "1с-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "6648a36b-b3dc-4386-958f-572fea95a82c",
+      "canonicalName": "AI Engineer",
+      "aliases": [
+        "инженер искусственного интеллекта",
+        "ии-инженер",
+        "ии инженер",
+        "artificial intelligence engineer",
+        "аи инженер",
+        "ai engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "66bca345-b360-4c76-8150-f86749e815a0",
+      "canonicalName": "Analytics Engineer",
+      "aliases": [
+        "инженер аналитики",
+        "аналитикс инженер",
+        "analytics engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "3ac6b2cc-acb1-4162-a5d1-cf73b5b96677",
+      "canonicalName": "Android-разработчик",
+      "aliases": [
+        "android разработчик",
+        "android developer",
+        "андроид-разработчик",
+        "андроид разработчик",
+        "разработчик android",
+        "разработчик андроид",
+        "android-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4bf6e492-3f8b-494c-83ba-35c8a37ff2b8",
+      "canonicalName": "AppSec Engineer",
+      "aliases": [
+        "application security engineer",
+        "инженер безопасности приложений",
+        "инженер по безопасности приложений",
+        "аппсек инженер",
+        "appsec engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "dc705a92-7e34-4845-8a6a-5f5a81c3db3c",
+      "canonicalName": "Backend-разработчик",
+      "aliases": [
+        "backend разработчик",
+        "backend developer",
+        "back-end developer",
+        "back end developer",
+        "бэкенд-разработчик",
+        "бэкенд разработчик",
+        "бекенд-разработчик",
+        "бекенд разработчик",
+        "разработчик серверной части",
+        "backend-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "e2e78aaa-1b92-4962-8200-8b27eb73bfb1",
+      "canonicalName": "BI Developer",
+      "aliases": [
+        "business intelligence developer",
+        "bi-разработчик",
+        "bi разработчик",
+        "разработчик bi",
+        "разработчик бизнес-аналитических систем",
+        "разработчик бизнес аналитических систем",
+        "bi developer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "962adfed-a4c0-4663-a942-2337c8ae728c",
+      "canonicalName": "BI-аналитик",
+      "aliases": [
+        "bi аналитик",
+        "bi analyst",
+        "business intelligence analyst",
+        "аналитик bi",
+        "би-аналитик",
+        "би аналитик",
+        "bi-аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "d10e22af-0bb9-4c4f-8a41-0b85a63a1388",
+      "canonicalName": "Blockchain Data Engineer",
+      "aliases": [
+        "инженер данных блокчейна",
+        "блокчейн-инженер данных",
+        "блокчейн инженер данных",
+        "blockchain data engineering specialist",
+        "blockchain data engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "5f90a2ac-bdf4-4dbf-9f25-6edd04f83533",
+      "canonicalName": "Blockchain-разработчик",
+      "aliases": [
+        "blockchain разработчик",
+        "blockchain developer",
+        "блокчейн-разработчик",
+        "блокчейн разработчик",
+        "разработчик блокчейна",
+        "blockchain-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "e1f95e07-638c-4473-8695-ab03ddced371",
+      "canonicalName": "Cloud Engineer",
+      "aliases": [
+        "облачный инженер",
+        "инженер облачной инфраструктуры",
+        "клауд-инженер",
+        "клауд инженер",
+        "cloud engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "37f52bd5-9055-4865-bd6a-2cc5aabdda67",
+      "canonicalName": "Computer Vision Engineer",
+      "aliases": [
+        "cv engineer",
+        "инженер компьютерного зрения",
+        "инженер по компьютерному зрению",
+        "computer vision engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "b68c031e-783e-4815-977f-787b69a7d461",
+      "canonicalName": "Crypto Data Scientist",
+      "aliases": [
+        "специалист по анализу данных в криптовалютах",
+        "крипто дата-сайентист",
+        "крипто дата сайентист",
+        "crypto data science specialist",
+        "crypto data scientist"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4c8a2011-681d-4f91-8455-8ae38021184c",
+      "canonicalName": "Data Analyst",
+      "aliases": [
+        "аналитик данных",
+        "дата-аналитик",
+        "дата аналитик",
+        "data analyst"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "af82d44b-34a3-467b-a98b-5b7e70250696",
+      "canonicalName": "Data Architect",
+      "aliases": [
+        "архитектор данных",
+        "дата-архитектор",
+        "дата архитектор",
+        "data architect"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "1863af36-272f-44f2-8d21-63a7d00268fc",
+      "canonicalName": "Data Engineer",
+      "aliases": [
+        "инженер данных",
+        "дата-инженер",
+        "дата инженер",
+        "data engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "b1377e87-de95-4508-b69b-c9768645a61c",
+      "canonicalName": "Data Product Analyst",
+      "aliases": [
+        "аналитик продуктов данных",
+        "аналитик дата-продуктов",
+        "аналитик дата продуктов",
+        "data product analytics specialist",
+        "data product analyst"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4640363c-9f00-4be6-ae46-673e23519782",
+      "canonicalName": "Data Scientist",
+      "aliases": [
+        "дата-сайентист",
+        "дата сайентист",
+        "дата саентист",
+        "специалист по data science",
+        "специалист по науке о данных",
+        "data scientist"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "5c43dacc-a738-4684-a9db-ef2ecb854088",
+      "canonicalName": "DeFi продуктовый менеджер",
+      "aliases": [
+        "defi product manager",
+        "продуктовый менеджер defi",
+        "менеджер defi-продуктов",
+        "менеджер defi продуктов",
+        "менеджер продуктов децентрализованных финансов",
+        "defi продуктовый менеджер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "e3b2238b-2f14-4e35-9544-df10d146d4c3",
+      "canonicalName": "Desktop-разработчик",
+      "aliases": [
+        "desktop разработчик",
+        "desktop developer",
+        "разработчик настольных приложений",
+        "десктоп-разработчик",
+        "десктоп разработчик",
+        "desktop-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "b528e442-02c5-4a12-ba38-917a550e3ebd",
+      "canonicalName": "DevOps-инженер",
+      "aliases": [
+        "devops инженер",
+        "devops engineer",
+        "девопс-инженер",
+        "девопс инженер",
+        "девопс",
+        "devops",
+        "devops-инженер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "3bae9f08-39de-434b-bec7-e73c76f96d17",
+      "canonicalName": "DevSecOps Engineer",
+      "aliases": [
+        "devsecops-инженер",
+        "devsecops инженер",
+        "девсекопс-инженер",
+        "девсекопс инженер",
+        "devsecops",
+        "devsecops engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "9e5c64c4-5042-44ab-8516-9ec50bcfdb81",
+      "canonicalName": "Embedded-разработчик",
+      "aliases": [
+        "embedded разработчик",
+        "embedded developer",
+        "embedded software developer",
+        "разработчик встраиваемого по",
+        "разработчик встраиваемых систем",
+        "эмбеддед-разработчик",
+        "эмбеддед разработчик",
+        "embedded-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "a81dda36-b7bf-4e2a-a2ae-34af368730e8",
+      "canonicalName": "Enterprise Architect",
+      "aliases": [
+        "корпоративный архитектор",
+        "архитектор предприятия",
+        "энтерпрайз-архитектор",
+        "энтерпрайз архитектор",
+        "enterprise architect"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "e2b70188-60e1-4a4d-91ca-f60f1dca298f",
+      "canonicalName": "Flutter-разработчик",
+      "aliases": [
+        "flutter разработчик",
+        "flutter developer",
+        "флаттер-разработчик",
+        "флаттер разработчик",
+        "разработчик flutter",
+        "flutter-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "2457d078-8047-486f-832a-ac4dc9374e4f",
+      "canonicalName": "Fraud-аналитик",
+      "aliases": [
+        "fraud аналитик",
+        "fraud analyst",
+        "антифрод-аналитик",
+        "антифрод аналитик",
+        "аналитик по противодействию мошенничеству",
+        "fraud-аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "671a1bfb-2035-426e-ac6c-27b07ae1ce99",
+      "canonicalName": "Fullstack-разработчик",
+      "aliases": [
+        "fullstack разработчик",
+        "fullstack developer",
+        "full stack developer",
+        "full-stack developer",
+        "фулстек-разработчик",
+        "фулстек разработчик",
+        "фуллстек-разработчик",
+        "фуллстек разработчик",
+        "fullstack-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "3f6f5a74-c43f-4dd9-a7ae-156735e2e8bd",
+      "canonicalName": "Game-разработчик",
+      "aliases": [
+        "game разработчик",
+        "game developer",
+        "разработчик игр",
+        "игровой разработчик",
+        "гейм-разработчик",
+        "гейм разработчик",
+        "game-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "f54ec218-2d3c-4159-8075-4862b72106c0",
+      "canonicalName": "HR Business Partner",
+      "aliases": [
+        "hrbp",
+        "hr бизнес-партнер",
+        "hr бизнес партнер",
+        "эйчар бизнес-партнер",
+        "эйчар бизнес партнер",
+        "бизнес-партнер по персоналу",
+        "бизнес партнер по персоналу",
+        "hr business partner"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "efd13461-2adb-430c-83b7-9630569f93e6",
+      "canonicalName": "iOS-разработчик",
+      "aliases": [
+        "ios разработчик",
+        "ios developer",
+        "айос-разработчик",
+        "айос разработчик",
+        "разработчик ios",
+        "ios-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "b585b484-1e5f-4e33-8ac5-952313a7cc91",
+      "canonicalName": "IT-рекрутер",
+      "aliases": [
+        "it рекрутер",
+        "it recruiter",
+        "technical recruiter",
+        "ит-рекрутер",
+        "ит рекрутер",
+        "айти-рекрутер",
+        "айти рекрутер",
+        "рекрутер в it",
+        "it-рекрутер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "9a934f41-c80f-4a81-866f-f65258ddfbcc",
+      "canonicalName": "Kubernetes Engineer",
+      "aliases": [
+        "k8s engineer",
+        "kubernetes-инженер",
+        "kubernetes инженер",
+        "инженер kubernetes",
+        "кубернетес-инженер",
+        "кубернетес инженер",
+        "kubernetes engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "b7859987-866d-4fe3-a7bf-96fbc6c9c63a",
+      "canonicalName": "Linux-администратор",
+      "aliases": [
+        "linux администратор",
+        "linux administrator",
+        "linux system administrator",
+        "администратор linux",
+        "линукс-администратор",
+        "линукс администратор",
+        "linux-администратор"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "9ac063ad-80a0-4477-9922-35a0cb50e8b4",
+      "canonicalName": "Low-code разработчик",
+      "aliases": [
+        "low code разработчик",
+        "low-code developer",
+        "low code developer",
+        "лоукод-разработчик",
+        "лоукод разработчик",
+        "лоу-код разработчик",
+        "лоу код разработчик",
+        "low-code разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "d3a94d07-5621-49c5-b7f7-59517008597f",
+      "canonicalName": "Manual QA Engineer",
+      "aliases": [
+        "manual tester",
+        "ручной тестировщик",
+        "специалист по ручному тестированию",
+        "manual qa",
+        "инженер ручного тестирования",
+        "manual qa engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "07534e4d-b4a4-40c1-995d-3580337724ab",
+      "canonicalName": "ML Engineer",
+      "aliases": [
+        "machine learning engineer",
+        "инженер машинного обучения",
+        "мл-инженер",
+        "мл инженер",
+        "ml-инженер",
+        "ml инженер",
+        "ml engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "af4ef369-0e67-45bf-adb7-f12f9ea148b8",
+      "canonicalName": "MLOps Engineer",
+      "aliases": [
+        "mlops-инженер",
+        "mlops инженер",
+        "млопс-инженер",
+        "млопс инженер",
+        "mlops",
+        "mlops engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "0fc506be-762b-455c-a7ff-8df56ee0bd76",
+      "canonicalName": "Motion Designer",
+      "aliases": [
+        "моушн-дизайнер",
+        "моушн дизайнер",
+        "моушен-дизайнер",
+        "моушен дизайнер",
+        "дизайнер анимационной графики",
+        "motion designer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "5fc9090b-6738-4523-beda-19c59c6070b3",
+      "canonicalName": "NLP Engineer",
+      "aliases": [
+        "natural language processing engineer",
+        "инженер обработки естественного языка",
+        "nlp-инженер",
+        "nlp инженер",
+        "nlp engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "801a1c83-bfe0-4563-9485-71926e4d01e7",
+      "canonicalName": "No-code разработчик",
+      "aliases": [
+        "no code разработчик",
+        "no-code developer",
+        "no code developer",
+        "ноукод-разработчик",
+        "ноукод разработчик",
+        "ноу-код разработчик",
+        "ноу код разработчик",
+        "no-code разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "3f833fb7-4687-4dfe-9aa3-c47729d8322c",
+      "canonicalName": "On-chain аналитик",
+      "aliases": [
+        "on chain аналитик",
+        "on-chain analyst",
+        "on chain analyst",
+        "onchain analyst",
+        "ончейн-аналитик",
+        "ончейн аналитик",
+        "он-чейн аналитик",
+        "он чейн аналитик",
+        "on-chain аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "9657c076-68f1-46cf-88a7-0854518be4a5",
+      "canonicalName": "Performance Test Engineer",
+      "aliases": [
+        "performance tester",
+        "performance testing engineer",
+        "инженер нагрузочного тестирования",
+        "специалист по тестированию производительности",
+        "нагрузочный тестировщик",
+        "performance test engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4768b4c3-4bb7-43f4-9b2c-d4472ef87a76",
+      "canonicalName": "Platform Engineer",
+      "aliases": [
+        "платформенный инженер",
+        "инженер платформы",
+        "платформ-инженер",
+        "платформ инженер",
+        "platform engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "37beadd4-c175-457f-8a16-126f17715548",
+      "canonicalName": "Product Designer",
+      "aliases": [
+        "продуктовый дизайнер",
+        "дизайнер продукта",
+        "продакт-дизайнер",
+        "продакт дизайнер",
+        "product designer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "09701948-6ad7-4c74-a88a-69680b442d41",
+      "canonicalName": "Prompt Engineer",
+      "aliases": [
+        "промпт-инженер",
+        "промпт инженер",
+        "инженер промптов",
+        "промптинг-инженер",
+        "промптинг инженер",
+        "prompt engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "299eb231-578a-4eac-aedb-b5377950c5b5",
+      "canonicalName": "QA Automation Engineer",
+      "aliases": [
+        "automation qa engineer",
+        "automation tester",
+        "тестировщик-автоматизатор",
+        "тестировщик автоматизатор",
+        "инженер автоматизации тестирования",
+        "автотестировщик",
+        "aqa",
+        "qa automation engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "c1229367-6ef3-45d9-81b5-764ca5a351a1",
+      "canonicalName": "QA Engineer",
+      "aliases": [
+        "quality assurance engineer",
+        "инженер по тестированию",
+        "qa-инженер",
+        "qa инженер",
+        "тестировщик по",
+        "qa engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "7b6031ad-5cc8-4cfc-9a91-1a352c199bca",
+      "canonicalName": "QA Lead",
+      "aliases": [
+        "quality assurance lead",
+        "руководитель команды тестирования",
+        "qa-лид",
+        "qa лид",
+        "лид тестирования",
+        "qa lead"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4b195573-e284-4ae2-97ef-1198282fce1e",
+      "canonicalName": "React Native-разработчик",
+      "aliases": [
+        "react native разработчик",
+        "react native developer",
+        "реакт нейтив разработчик",
+        "разработчик react native",
+        "react native-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "02f26286-1cc3-46e1-995b-0ca8b12bbc7a",
+      "canonicalName": "Risk Manager",
+      "aliases": [
+        "риск-менеджер",
+        "риск менеджер",
+        "менеджер по рискам",
+        "менеджер рисков",
+        "risk manager"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "ef5133ec-1268-4a17-b79f-9ef4f65ce157",
+      "canonicalName": "Scrum Master",
+      "aliases": [
+        "скрам-мастер",
+        "скрам мастер",
+        "scrum-мастер",
+        "scrum мастер",
+        "scrum master"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "5b486afc-549e-46f1-a795-723bd7f40d5f",
+      "canonicalName": "SDET",
+      "aliases": [
+        "software development engineer in test",
+        "software developer in test",
+        "разработчик в тестировании",
+        "sdet"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "35e512e0-e562-40c0-a0c4-8227a70784ee",
+      "canonicalName": "Security Engineer",
+      "aliases": [
+        "инженер безопасности",
+        "инженер по безопасности",
+        "секьюрити-инженер",
+        "секьюрити инженер",
+        "security engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "e5a290f0-cac8-4fcf-b727-14209c5e4798",
+      "canonicalName": "SEO-специалист",
+      "aliases": [
+        "seo специалист",
+        "seo specialist",
+        "сео-специалист",
+        "сео специалист",
+        "специалист по поисковой оптимизации",
+        "seo-специалист"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4359061f-a309-4a40-bdff-9b60882efeaf",
+      "canonicalName": "Smart Contract разработчик",
+      "aliases": [
+        "smart contract developer",
+        "разработчик смарт-контрактов",
+        "разработчик смарт контрактов",
+        "смарт-контракт разработчик",
+        "смарт контракт разработчик",
+        "smart contract разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "205720e1-106a-4165-b83e-a434111097cf",
+      "canonicalName": "SMM-менеджер",
+      "aliases": [
+        "smm менеджер",
+        "smm manager",
+        "social media manager",
+        "смм-менеджер",
+        "смм менеджер",
+        "менеджер социальных сетей",
+        "smm-менеджер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "f65ed117-cb15-4d0c-b2fc-da071d0ebebf",
+      "canonicalName": "SOC Analyst",
+      "aliases": [
+        "security operations center analyst",
+        "soc-аналитик",
+        "soc аналитик",
+        "сок-аналитик",
+        "сок аналитик",
+        "аналитик центра мониторинга безопасности",
+        "soc analyst"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "a815eda4-c181-4506-b01f-5c7e388ac9ac",
+      "canonicalName": "Software Architect",
+      "aliases": [
+        "архитектор программного обеспечения",
+        "архитектор по",
+        "программный архитектор",
+        "софтвер-архитектор",
+        "софтвер архитектор",
+        "software architect"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "ccbb049e-ea5b-46a0-9583-64750b6a767b",
+      "canonicalName": "Solidity-разработчик",
+      "aliases": [
+        "solidity разработчик",
+        "solidity developer",
+        "солидити-разработчик",
+        "солидити разработчик",
+        "разработчик solidity",
+        "solidity-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "c03c4f13-d1de-4d93-a0d6-c57a2965b095",
+      "canonicalName": "Solution Architect",
+      "aliases": [
+        "solutions architect",
+        "архитектор решений",
+        "солюшен-архитектор",
+        "солюшен архитектор",
+        "solution architect"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "67352a9a-1091-4491-9822-fcc7955b445e",
+      "canonicalName": "SRE-инженер",
+      "aliases": [
+        "sre инженер",
+        "site reliability engineer",
+        "sre engineer",
+        "инженер надежности сервисов",
+        "инженер по надежности сервисов",
+        "sre",
+        "sre-инженер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "320b80f3-f2dd-4a66-bd94-27180a54754c",
+      "canonicalName": "Support Engineer",
+      "aliases": [
+        "саппорт-инженер",
+        "саппорт инженер",
+        "инженер поддержки",
+        "support engineer"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4eeecd04-9481-470d-ad83-9ac3c0882c9b",
+      "canonicalName": "Team Lead",
+      "aliases": [
+        "teamlead",
+        "тимлид",
+        "тим-лид",
+        "тим лид",
+        "руководитель команды",
+        "team lead"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "a9b6c9f8-1dbd-4059-b007-e500722fb4b5",
+      "canonicalName": "Tech Lead",
+      "aliases": [
+        "technical lead",
+        "techlead",
+        "техлид",
+        "технический лидер",
+        "tech lead"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "de63ab94-1f50-46ee-8482-2b2c4e22ef4b",
+      "canonicalName": "Tokenomics аналитик",
+      "aliases": [
+        "tokenomics analyst",
+        "аналитик токеномики",
+        "токеномикс-аналитик",
+        "токеномикс аналитик",
+        "tokenomics аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "24ce4a17-285b-4d56-b986-82dface8e985",
+      "canonicalName": "UX/UI-дизайнер",
+      "aliases": [
+        "ux/ui дизайнер",
+        "ux/ui designer",
+        "ui/ux designer",
+        "ux ui designer",
+        "ui ux designer",
+        "ux-ui дизайнер",
+        "ux ui дизайнер",
+        "ui-ux дизайнер",
+        "ui ux дизайнер",
+        "ux/ui-дизайнер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "0bbd1a40-ead0-4630-924b-2124682fb8d1",
+      "canonicalName": "Web-разработчик",
+      "aliases": [
+        "web разработчик",
+        "web developer",
+        "веб-разработчик",
+        "веб разработчик",
+        "веб-программист",
+        "веб программист",
+        "разработчик веб-приложений",
+        "разработчик веб приложений",
+        "web-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "f516eef6-a43b-489f-89b7-843feb31d84a",
+      "canonicalName": "Web3 Fullstack-разработчик",
+      "aliases": [
+        "web3 fullstack разработчик",
+        "web3 fullstack developer",
+        "web3 full stack developer",
+        "web3 фулстек-разработчик",
+        "web3 фулстек разработчик",
+        "веб3 фулстек-разработчик",
+        "веб3 фулстек разработчик",
+        "web3 fullstack-разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "8a4f50f2-ce5d-4956-9f5b-e42a219a448d",
+      "canonicalName": "Аккаунт-менеджер",
+      "aliases": [
+        "аккаунт менеджер",
+        "account manager",
+        "менеджер по работе с клиентами",
+        "аккаунт-менеджер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "75428b2a-e4ad-4a7f-a251-7b7b07983eb4",
+      "canonicalName": "Бизнес-аналитик",
+      "aliases": [
+        "бизнес аналитик",
+        "business analyst",
+        "бизнес-аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "9b414471-80bd-4f47-b0b1-7b7238c1860f",
+      "canonicalName": "Ведущий разработчик",
+      "aliases": [
+        "lead developer",
+        "ведущий программист",
+        "ведущий разработчик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "8a866f92-62b2-438a-8b6c-c94560c04a15",
+      "canonicalName": "Владелец продукта",
+      "aliases": [
+        "product owner",
+        "продакт-оунер",
+        "продакт оунер",
+        "продукт оунер",
+        "владелец продукта"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "fbec8835-25a8-4645-b76e-b98a84e06184",
+      "canonicalName": "Графический дизайнер",
+      "aliases": [
+        "graphic designer",
+        "дизайнер графики",
+        "графический дизайнер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "62cd11c0-f8d7-402d-b6a6-c89d90334f35",
+      "canonicalName": "Директор по разработке",
+      "aliases": [
+        "director of engineering",
+        "engineering director",
+        "директор разработки",
+        "директор по разработке"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "800a8198-7621-4358-82c9-7972109eb321",
+      "canonicalName": "Инженер сопровождения",
+      "aliases": [
+        "application support engineer",
+        "инженер сопровождения по",
+        "инженер сопровождения приложений",
+        "инженер сопровождения"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "f3ef22de-4681-472c-89d1-c1538b84ab24",
+      "canonicalName": "Инженер технической поддержки",
+      "aliases": [
+        "technical support engineer",
+        "инженер техподдержки",
+        "инженер технической поддержки"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "30687c06-caff-4f63-bf8b-b2af85aea91b",
+      "canonicalName": "Контент-менеджер",
+      "aliases": [
+        "контент менеджер",
+        "content manager",
+        "менеджер контента",
+        "контент-менеджер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "83368adb-6542-4afe-ba55-7cde7792eb86",
+      "canonicalName": "Криптоаналитик",
+      "aliases": [
+        "crypto analyst",
+        "крипто-аналитик",
+        "крипто аналитик",
+        "криптоаналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "2c8e5013-972c-4062-8561-6d5979c0d198",
+      "canonicalName": "Криптопродуктовый менеджер",
+      "aliases": [
+        "crypto product manager",
+        "менеджер криптопродуктов",
+        "крипто продакт-менеджер",
+        "крипто продакт менеджер",
+        "криптопродуктовый менеджер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "eae97964-f73d-4dee-b039-ce163b225983",
+      "canonicalName": "Маркетинг-менеджер продукта",
+      "aliases": [
+        "маркетинг менеджер продукта",
+        "product marketing manager",
+        "продуктовый маркетолог",
+        "менеджер по маркетингу продукта",
+        "pmm",
+        "маркетинг-менеджер продукта"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "95a88db9-84a5-453a-8847-d7fa28983885",
+      "canonicalName": "Маркетинговый аналитик",
+      "aliases": [
+        "marketing analyst",
+        "аналитик маркетинга",
+        "маркетинговый аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "592a3b67-58bb-4f2d-9bcc-5bc0f69346cf",
+      "canonicalName": "Менеджер по продажам",
+      "aliases": [
+        "sales manager",
+        "сейлз-менеджер",
+        "сейлз менеджер",
+        "менеджер по продажам"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "1362ff9d-6543-4ee1-820a-bbc97f09f9da",
+      "canonicalName": "Менеджер по развитию бизнеса",
+      "aliases": [
+        "business development manager",
+        "bizdev manager",
+        "bdm",
+        "биздев-менеджер",
+        "биздев менеджер",
+        "менеджер по развитию бизнеса"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "098083db-8948-47c5-9bcc-2ad4f6fd1b31",
+      "canonicalName": "Менеджер поставки",
+      "aliases": [
+        "delivery manager",
+        "деливери-менеджер",
+        "деливери менеджер",
+        "менеджер по поставке",
+        "менеджер поставки"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "73d1874b-c0ea-44d8-a1b5-f16d95431f19",
+      "canonicalName": "Менеджер программ",
+      "aliases": [
+        "program manager",
+        "programme manager",
+        "менеджер программы",
+        "менеджер программ"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "71357c8e-59d9-4eda-898e-fd41268d8ca0",
+      "canonicalName": "Менеджер продукта",
+      "aliases": [
+        "product manager",
+        "продакт-менеджер",
+        "продакт менеджер",
+        "продуктовый менеджер",
+        "менеджер продукта"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "ef44be74-8090-47cf-a313-78faefe494c4",
+      "canonicalName": "Менеджер проектов",
+      "aliases": [
+        "project manager",
+        "проектный менеджер",
+        "менеджер проекта",
+        "проджект-менеджер",
+        "проджект менеджер",
+        "менеджер проектов"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "c4e3b332-2003-4b48-adac-e6616a6b3ae1",
+      "canonicalName": "Менеджер процессов",
+      "aliases": [
+        "process manager",
+        "процессный менеджер",
+        "менеджер по процессам",
+        "менеджер процессов"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "419020af-a24c-4741-a009-b7db24aa3f2b",
+      "canonicalName": "Менеджер роста продукта",
+      "aliases": [
+        "growth product manager",
+        "product growth manager",
+        "менеджер по росту продукта",
+        "менеджер роста продукта"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "bb0867ac-83ba-4832-b743-73580ebcbcef",
+      "canonicalName": "Менеджер тестирования",
+      "aliases": [
+        "test manager",
+        "testing manager",
+        "менеджер по тестированию",
+        "менеджер тестирования"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "f76c8e10-9303-49a9-a546-f3d72e173462",
+      "canonicalName": "Менеджер экосистемы",
+      "aliases": [
+        "ecosystem manager",
+        "менеджер по развитию экосистемы",
+        "менеджер экосистемы"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "49174c69-b60c-4faf-be48-f6de37f40564",
+      "canonicalName": "Операционный менеджер",
+      "aliases": [
+        "operations manager",
+        "operational manager",
+        "менеджер операций",
+        "операционный менеджер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "4b002d59-ef86-4a2b-b988-c05bba7c3bec",
+      "canonicalName": "Операционный менеджер продукта",
+      "aliases": [
+        "product operations manager",
+        "product ops manager",
+        "менеджер продуктовых операций",
+        "операционный менеджер продукта"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "69daf59e-0670-4881-a72b-ad0c2e3fe22e",
+      "canonicalName": "Пентестер",
+      "aliases": [
+        "pentester",
+        "penetration tester",
+        "специалист по тестированию на проникновение",
+        "тестировщик на проникновение",
+        "пентестер"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "c3f6c312-d3e7-454c-939b-957aa69543fc",
+      "canonicalName": "Продуктовый аналитик",
+      "aliases": [
+        "product analyst",
+        "аналитик продукта",
+        "продуктовый аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "0d2d1415-191a-4c3b-a789-cbd64518af96",
+      "canonicalName": "Руководитель поставки",
+      "aliases": [
+        "head of delivery",
+        "delivery lead",
+        "руководитель направления поставки",
+        "руководитель поставки"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "13b45c1d-96ac-4602-b50b-f47bc9faa819",
+      "canonicalName": "Руководитель продуктового направления",
+      "aliases": [
+        "head of product",
+        "руководитель направления продукта",
+        "руководитель продуктового направления"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "c52787ed-a1ed-4a04-aba2-b9b6e391f412",
+      "canonicalName": "Руководитель разработки",
+      "aliases": [
+        "head of development",
+        "руководитель отдела разработки",
+        "руководитель разработки"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "65363089-16f1-46bf-83be-d4d686a41536",
+      "canonicalName": "Системный администратор",
+      "aliases": [
+        "system administrator",
+        "systems administrator",
+        "sysadmin",
+        "сисадмин",
+        "системный администратор"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "515a952c-6c99-4cf1-9cbd-203c7c9eddcc",
+      "canonicalName": "Системный аналитик",
+      "aliases": [
+        "system analyst",
+        "systems analyst",
+        "аналитик систем",
+        "системный аналитик"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "059862d4-6a55-421b-8eb3-796d30312795",
+      "canonicalName": "Специалист по информационной безопасности",
+      "aliases": [
+        "information security specialist",
+        "infosec specialist",
+        "специалист по иб",
+        "специалист иб",
+        "специалист по информационной безопасности"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "57bf0aad-8409-4b0b-aca7-5eb3bfc0e70d",
+      "canonicalName": "Технический менеджер продукта",
+      "aliases": [
+        "technical product manager",
+        "технический продакт-менеджер",
+        "технический продакт менеджер",
+        "технический менеджер продукта"
+      ]
+    },
+    {
+      "type": "PROFESSION",
+      "entityId": "1a5c8da8-8b02-4cc2-9bbf-c4ff1776adbf",
+      "canonicalName": "Финансовый аналитик",
+      "aliases": [
+        "financial analyst",
+        "аналитик финансов",
+        "финансовый аналитик"
+      ]
+    }
+  ]
+}

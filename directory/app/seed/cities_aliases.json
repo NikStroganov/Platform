@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "CITY",
+      "entityId": "dc5fe910-a10c-4528-834b-551af68142a2",
+      "canonicalName": "Москва",
+      "aliases": [
+        "moscow",
+        "moskva",
+        "мск",
+        "msk",
+        "москва"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "23a7430e-845b-44e0-8b3e-ac562867310f",
+      "canonicalName": "Санкт-Петербург",
+      "aliases": [
+        "санкт петербург",
+        "спб",
+        "питер",
+        "saint petersburg",
+        "st petersburg",
+        "st. petersburg",
+        "sankt peterburg",
+        "spb",
+        "sankt-peterburg",
+        "санкт-петербург"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "a3deb049-7e08-46dc-abfa-f183aa40dd7c",
+      "canonicalName": "Екатеринбург",
+      "aliases": [
+        "yekaterinburg",
+        "ekaterinburg",
+        "екат",
+        "екб",
+        "ekb",
+        "екатеринбург"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "cf84fbdb-6c7e-4312-a3c6-c95967171eec",
+      "canonicalName": "Новосибирск",
+      "aliases": [
+        "novosibirsk",
+        "нск",
+        "nsk",
+        "новосибирск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "5753a01d-ec4d-48ef-acbb-5a98d1054531",
+      "canonicalName": "Нижний Новгород",
+      "aliases": [
+        "nizhny novgorod",
+        "nizhniy novgorod",
+        "нн",
+        "нижний новгород"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "88aa1350-02b0-4981-bee6-66d5faca9248",
+      "canonicalName": "Самара",
+      "aliases": [
+        "samara",
+        "самара"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "6a177014-43bc-4770-ab2e-702b58247761",
+      "canonicalName": "Казань",
+      "aliases": [
+        "kazan",
+        "kazan'",
+        "казань"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "fbe88542-0de7-45ed-a689-c2e0a1a02094",
+      "canonicalName": "Краснодар",
+      "aliases": [
+        "krasnodar",
+        "краснодар"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "2eed27c0-31cd-49cb-b78a-bc5dbb0b1487",
+      "canonicalName": "Красноярск",
+      "aliases": [
+        "krasnoyarsk",
+        "красноярск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "014bae4a-be53-4999-91e1-bf31ccd0bb0d",
+      "canonicalName": "Челябинск",
+      "aliases": [
+        "chelyabinsk",
+        "челябинск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "696e0e00-efc5-4966-9233-f3816f10202a",
+      "canonicalName": "Ростов-на-Дону",
+      "aliases": [
+        "ростов на дону",
+        "rostov-on-don",
+        "rostov on don",
+        "rostov na donu",
+        "rostov-na-donu",
+        "ростов-на-дону"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "b6c5b3d2-0dee-45c4-a906-fb5bceb24d1d",
+      "canonicalName": "Пермь",
+      "aliases": [
+        "perm",
+        "perm'",
+        "пермь"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "72bd6bdf-9950-42a4-ad15-e2c7c8457c98",
+      "canonicalName": "Воронеж",
+      "aliases": [
+        "voronezh",
+        "воронеж"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "21952f70-e68e-4245-88fb-2d9e6b93a0f2",
+      "canonicalName": "Уфа",
+      "aliases": [
+        "ufa",
+        "уфа"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "4976cf41-2e7b-42b0-9637-aa729bbb324b",
+      "canonicalName": "Тюмень",
+      "aliases": [
+        "tyumen",
+        "tiumen",
+        "тюмень"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "6c7c3b13-b82a-4e22-8560-c0d4094ca70b",
+      "canonicalName": "Волгоград",
+      "aliases": [
+        "volgograd",
+        "волгоград"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "bcb7cd69-98cc-43ed-82b3-a10c2c0e6c18",
+      "canonicalName": "Владивосток",
+      "aliases": [
+        "vladivostok",
+        "владивосток"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "7e53fcf9-bd52-46b4-a63d-c98fc579402f",
+      "canonicalName": "Барнаул",
+      "aliases": [
+        "barnaul",
+        "барнаул"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "ec2cc8e5-1b15-4379-ac39-1a89ef13bfed",
+      "canonicalName": "Ярославль",
+      "aliases": [
+        "yaroslavl",
+        "yaroslavl'",
+        "ярославль"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "0e327487-2cc3-474a-a12b-d318bb13a52f",
+      "canonicalName": "Саратов",
+      "aliases": [
+        "saratov",
+        "саратов"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "46bc73e9-923c-4d02-ac53-4ac12ac0903e",
+      "canonicalName": "Ижевск",
+      "aliases": [
+        "izhevsk",
+        "ижевск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "9dfb9b64-8fba-497a-bcff-15eaaed9f25d",
+      "canonicalName": "Иркутск",
+      "aliases": [
+        "irkutsk",
+        "иркутск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "89405ab6-4065-4d6b-86b6-9669bbff201c",
+      "canonicalName": "Ставрополь",
+      "aliases": [
+        "stavropol",
+        "ставрополь"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "3129bfdc-3273-4e6b-b666-a83052832baa",
+      "canonicalName": "Омск",
+      "aliases": [
+        "omsk",
+        "омск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "37fd53d7-3db4-4113-bcda-ba355d3f188d",
+      "canonicalName": "Калининград",
+      "aliases": [
+        "kaliningrad",
+        "калининград"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "74d5d092-cb5c-456b-88ac-fb894746219c",
+      "canonicalName": "Хабаровск",
+      "aliases": [
+        "khabarovsk",
+        "хабаровск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "f5438a83-c834-4ff6-b193-26f33d5e6861",
+      "canonicalName": "Томск",
+      "aliases": [
+        "tomsk",
+        "томск"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "2c2cfab2-a7dd-4126-a1e7-922f0d1b63a6",
+      "canonicalName": "Белгород",
+      "aliases": [
+        "belgorod",
+        "белгород"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "bfe9423d-d91b-4b30-b138-caabe54918f9",
+      "canonicalName": "Кемерово",
+      "aliases": [
+        "kemerovo",
+        "кемерово"
+      ]
+    },
+    {
+      "type": "CITY",
+      "entityId": "d1abc9a3-c30a-45a4-b3b7-bd2ce77a83f1",
+      "canonicalName": "Липецк",
+      "aliases": [
+        "lipetsk",
+        "липецк"
+      ]
+    }
+  ]
+}
