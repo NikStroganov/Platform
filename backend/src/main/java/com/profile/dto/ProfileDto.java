@@ -1,43 +1,31 @@
 package com.profile.dto;
 
+import com.catalog.dto.*;
+import com.catalog.options.dto.CatalogOptionDto;
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.constraints.Email;
-import jakarta.validation.constraints.NotBlank;
-import lombok.*;
+import lombok.Builder;
+
+import java.math.BigDecimal;
+import java.util.List;
 
 @Builder
-@NoArgsConstructor
-@AllArgsConstructor
-@Setter
-@Getter
 @Schema(description = "DTO для профиля пользователя")
-public class ProfileDto {
+public record ProfileDto(
 
-    @NotBlank
-    @Schema(description = "Имя пользователя", example = "Иван")
-    private String firstName;
 
-    @NotBlank
-    @Schema(description = "Фамилия пользователя", example = "Иванов")
-    private String lastName;
+    String nickname,
 
-    @NotBlank
-    @Email
-    @Schema(description = "Почта пользователя", example = "ИванИванов@mail.ru")
-    private String email;
+    CompanyDto company,
+    CountryDto country,
+    CityDto city,
+    ProfessionDto profession,
 
-    @Schema(description = "Должность пользователя", example = "Разработчик")
-    private String position;
-
-    @Schema(description = "Страна пользователя", example = "Россия")
-    private String country;
-
-    @Schema(description = "Место работы пользователя", example = "ПАО Сбербанк")
-    private String currentJob;
-
-    @Schema(description = "Образование пользователя", example = "СПбГЭТУ ЛЭТИ")
-    private String education;
-
-    @Schema(description = "Основная информация о пользователе", example = "Привет! Я Иван из России. Люблю писать код")
-    private String generalInfo;
-}
+    CatalogOptionDto workFormat,
+    CatalogOptionDto seniorityLevel,
+    String companyGrade,
+    BigDecimal workExperienceYears,
+    BigDecimal salary,
+    BigDecimal bonus,
+    CatalogOptionDto currency,
+    List<SkillDto> skills
+) {}
