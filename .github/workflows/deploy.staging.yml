@@ -101,17 +101,31 @@ jobs:
           host: ${{ secrets.STAGING_HOST }}
           username: ${{ secrets.STAGING_USER }}
           key: ${{ secrets.STAGING_PRIVATE_KEY }}
-          source: "docker-compose.staging.yml"
+          source: "docker-compose.staging.yml,nginx/pgadmin.careit.tech_location"
           target: "~/deploy/staging"
 
       - name: deploy
         uses: appleboy/ssh-action@master
+        env:
+          PGADMIN_DEFAULT_EMAIL: ${{ secrets.STAGING_PGADMIN_EMAIL }}
+          PGADMIN_DEFAULT_PASSWORD: ${{ secrets.STAGING_PGADMIN_PASSWORD }}
         with:
           host: ${{ secrets.STAGING_HOST }}
           username: ${{ secrets.STAGING_USER }}
           key: ${{ secrets.STAGING_PRIVATE_KEY }}
+          envs: PGADMIN_DEFAULT_EMAIL,PGADMIN_DEFAULT_PASSWORD
           script: |
+            set -e
+            if [ -n "${PGADMIN_DEFAULT_EMAIL:-}${PGADMIN_DEFAULT_PASSWORD:-}" ]; then
+              : "${PGADMIN_DEFAULT_EMAIL:?Set STAGING_PGADMIN_EMAIL in GitHub Actions secrets}"
+              : "${PGADMIN_DEFAULT_PASSWORD:?Set STAGING_PGADMIN_PASSWORD in GitHub Actions secrets}"
+              export COMPOSE_PROFILES=pgadmin
+              docker cp ~/deploy/staging/nginx/pgadmin.careit.tech_location nginx-proxy:/etc/nginx/vhost.d/pgadmin.careit.tech_location
+            fi
             docker pull srkinj/platform-frontend:staging 
             docker pull srkinj/platform-storybook:staging
             docker pull srkinj/platform-backend:staging
             docker compose -f ~/deploy/staging/docker-compose.staging.yml up -d
+            if [ "${COMPOSE_PROFILES:-}" = pgadmin ]; then
+              docker exec nginx-proxy nginx -s reload
+            fi
