@@ -52,7 +52,33 @@ ALIASES_CONFIG = {
 }
 
 
-def seed_companies(db):
+def load_aliases():
+    aliases = {}
+    ids = {}
+
+    for entity_type, config in ALIASES_CONFIG.items():
+        with open(config["file"], "r", encoding="utf-8") as file:
+            items = json.load(file)["items"]
+
+        ids_by_name = {}
+        for item in items:
+            if item["type"] != entity_type:
+                raise ValueError(
+                    f"Invalid type in {config['file']}: {item['type']}"
+                )
+
+            name = item["canonicalName"]
+            if name in ids_by_name:
+                raise ValueError(f"Duplicate canonical name in {config['file']}: {name!r}")
+            ids_by_name[name] = uuid.UUID(item["entityId"])
+
+        aliases[entity_type] = items
+        ids[entity_type] = ids_by_name
+
+    return aliases, ids
+
+
+def seed_companies(db, ids_by_name):
     with open(COMPANIES_FILE, "r", encoding="utf-8") as file:
         companies = json.load(file)
 
@@ -64,6 +90,7 @@ def seed_companies(db):
 
         if company is None:
             company = Company(
+                id=ids_by_name[item["name"]],
                 name=item["name"],
                 order=item["order"],
                 area=item["area"]
@@ -78,7 +105,7 @@ def seed_companies(db):
     print(f"Companies: created={created}, updated={updated}")
 
 
-def seed_professions(db):
+def seed_professions(db, ids_by_name):
     with open(PROFESSIONS_FILE, "r", encoding="utf-8") as file:
         professions = json.load(file)
 
@@ -90,6 +117,7 @@ def seed_professions(db):
 
         if profession is None:
             profession = Profession(
+                id=ids_by_name[item["name"]],
                 name=item["name"],
                 order=item["order"],
                 category=item["category"]
@@ -103,7 +131,7 @@ def seed_professions(db):
 
     print(f"Professions: created={created}, updated={updated}")
 
-def seed_countries(db):
+def seed_countries(db, ids_by_name):
     with open(COUNTRIES_FILE, "r", encoding="utf-8") as file:
         countries = json.load(file)
 
@@ -119,6 +147,7 @@ def seed_countries(db):
 
         if country is None:
             country = Country(
+                id=ids_by_name[item["name"]],
                 code=item["code"],
                 name=item["name"],
                 city_selection_enabled=item["city_selection_enabled"],
@@ -134,12 +163,12 @@ def seed_countries(db):
             country.sort_order = item["sort_order"]
             updated += 1
 
-    # Страны должны получить UUID до загрузки городов.
+    # Города ищут страны в БД.
     db.flush()
 
     print(f"Countries: created={created}, updated={updated}")
 
-def seed_cities(db):
+def seed_cities(db, ids_by_name):
     with open(CITIES_FILE, "r", encoding="utf-8") as file:
         cities = json.load(file)
 
@@ -171,6 +200,7 @@ def seed_cities(db):
 
         if city is None:
             city = City(
+                id=ids_by_name[item["name"]],
                 country=country,
                 name=item["name"],
                 sort_order=item["sort_order"],
@@ -183,7 +213,7 @@ def seed_cities(db):
 
     print(f"Cities: created={created}, updated={updated}")
 
-def seed_skills(db):
+def seed_skills(db, ids_by_name):
     with open(SKILLS_FILE, "r", encoding="utf-8") as file:
         skills = json.load(file)
 
@@ -199,6 +229,7 @@ def seed_skills(db):
 
         if skill is None:
             skill = Skill(
+                id=ids_by_name[item["name"]],
                 name=item["name"]
             )
             db.add(skill)
@@ -245,25 +276,17 @@ def seed_top_skills(db):
 
     print(f"Top skills: processed={processed}")
 
-def seed_aliases(db):
+def seed_aliases(db, aliases, ids):
     created = 0
     skipped = 0
 
     for entity_type, config in ALIASES_CONFIG.items():
-        with open(config["file"], "r", encoding="utf-8") as file:
-            items = json.load(file)["items"]
-
         table = config["table"]
         entity_table = config["entity_table"]
         foreign_key = config["foreign_key"]
 
-        for item in items:
-            if item["type"] != entity_type:
-                raise ValueError(
-                    f"Invalid type in {config['file']}: {item['type']}"
-                )
-
-            entity_id = uuid.UUID(item["entityId"])
+        for item in aliases[entity_type]:
+            entity_id = ids[entity_type][item["canonicalName"]]
 
             # Проверяем, что сущность существует
             entity_name = db.execute(
@@ -311,19 +334,20 @@ def seed_aliases(db):
     print(f"Aliases: created={created}, skipped={skipped}")
 
 def main():
+    aliases, ids = load_aliases()
     db = SessionLocal()
 
     try:
-        seed_companies(db)
-        seed_professions(db)
-        seed_countries(db)
-        seed_cities(db)
-        seed_skills(db)
+        seed_companies(db, ids["COMPANY"])
+        seed_professions(db, ids["PROFESSION"])
+        seed_countries(db, ids["COUNTRY"])
+        seed_cities(db, ids["CITY"])
+        seed_skills(db, ids["SKILL"])
 
         db.flush()
 
         # Загрузка алиасов для умного поиска
-        seed_aliases(db)
+        seed_aliases(db, aliases, ids)
 
         # Связи профессий и навыков
         seed_top_skills(db)
