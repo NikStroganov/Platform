@@ -1,4 +1,6 @@
 import { chromium } from "playwright";
+import os from "node:os";
+import path from "node:path";
 
 const storybookUrl = process.env.STORYBOOK_URL ?? "http://127.0.0.1:6007";
 const storyUrl = storybookUrl + "/iframe.html?id=ui-designsystemcomponents--chip-input-overflow-story&viewMode=story";
@@ -7,7 +9,7 @@ function expectEqual(actual, expected, message) {
   if (actual !== expected) throw new Error(message + ": expected " + expected + ", got " + actual);
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ ignoreDefaultArgs: ["--hide-scrollbars"] });
 const page = await browser.newPage({ viewport: { width: 900, height: 720 }, deviceScaleFactor: 1 });
 
 try {
@@ -41,7 +43,7 @@ try {
   });
 
   const searchInput = page.locator("[data-testid='chip-input-active'] input[type='text']");
-  await searchInput.focus();
+  await searchInput.click();
   await page.waitForSelector("[data-testid='chip-input-active-list']", { state: "visible", timeout: 30000 });
 
   const listMetrics = await page.evaluate(() => {
@@ -57,7 +59,15 @@ try {
 
   expectEqual(listMetrics.optionCount, 22, "result list contains all overflow skills");
   if (listMetrics.scrollHeight <= listMetrics.clientHeight) throw new Error("result list must overflow");
-  expectEqual(listMetrics.scrollbarWidth, "thin", "result list uses native thin scrollbar");
+  expectEqual(listMetrics.scrollbarWidth, "auto", "result list uses the Figma scrollbar styling in Chromium");
+  await page.evaluate(async () => {
+    await Promise.all(["up", "down"].map((direction) => {
+      const arrow = new Image();
+      arrow.src = `/onboarding/skills-scroll-${direction}.svg`;
+      return arrow.decode();
+    }));
+  });
+  await page.screenshot({ path: path.join(os.tmpdir(), "chip-input-overflow-overlay.png") });
 
   const figmaOption = page.locator("[data-testid='chip-input-active-option']", { hasText: "Figma" });
   await figmaOption.click();

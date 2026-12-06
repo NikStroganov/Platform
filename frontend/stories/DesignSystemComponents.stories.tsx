@@ -93,6 +93,7 @@ const searchResults = [
   { value: "designer", label: "UX/UI Дизайнер", description: "Специальность" },
   { value: "figma", label: "Figma", description: "Навык" },
   { value: "photoshop", label: "Adobe Photoshop", description: "Навык" },
+  { value: "wildberries", label: "Wildberries" },
 ];
 
 const meta = {

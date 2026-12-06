@@ -3,7 +3,7 @@
 import Box from "@mui/material/Box";
 
 import { CompanyButtons, type CompanyButtonItem } from "@/components/shared/company-buttons";
-import { FieldInput } from "@/components/shared/field-input";
+import { SearchInput, type SearchInputOption } from "@/components/shared/search-input";
 
 import { OnboardingScreen } from "./OnboardingScreen";
 
@@ -16,23 +16,44 @@ export type CompanyStepProps = {
   inputValue: string;
   selectedValue: string;
   items: CompanyButtonItem[];
+  options: SearchInputOption[];
   canContinue: boolean;
   loading?: boolean;
   error?: string;
   currentStep: number;
   stepCount: number;
   onInputChange: (value: string) => void;
-  onCompanySelect: (value: string) => void;
+  onOptionSelect: (option: SearchInputOption) => void;
   onNext: () => void;
   onStepSelect: (index: number) => void;
 };
 
-export function CompanyStep({ inputValue, selectedValue, items, canContinue, loading, error, currentStep, stepCount, onInputChange, onCompanySelect, onNext, onStepSelect }: CompanyStepProps) {
+export function CompanyStep({ inputValue, selectedValue, items, options, canContinue, loading, error, currentStep, stepCount, onInputChange, onOptionSelect, onNext, onStepSelect }: CompanyStepProps) {
   return (
     <OnboardingScreen nodeId="2238:7051" title={title} description={description} canContinue={canContinue} loading={loading} error={error} currentStep={currentStep} stepCount={stepCount} onNext={onNext} onStepSelect={onStepSelect}>
       <Box sx={{ display: "grid", gap: 3 }}>
-        <FieldInput value={inputValue} onChange={(event) => onInputChange(event.currentTarget.value)} onKeyDown={(event) => { if (event.key === "Enter" && canContinue && !loading) onNext(); }} placeholder={placeholder} prefixImageSrc="/onboarding/company-search.svg" sx={{ width: "100%", "& .MuiOutlinedInput-root": { gap: 2 }, "& .MuiInputAdornment-positionStart, & .MuiInputAdornment-positionStart img": { width: 28, height: 28 } }} />
-        <CompanyButtons items={items} value={selectedValue} onChange={onCompanySelect} sx={{ justifyContent: "center", width: "100%", "& > button": { minHeight: 116, p: "15px" } }} />
+        <SearchInput
+          value={inputValue}
+          options={options}
+          emitChangeOnOptionSelect={false}
+          clearable
+          placeholder={placeholder}
+          onChange={(event) => onInputChange(event.currentTarget.value)}
+          onOptionSelect={onOptionSelect}
+          onKeyDown={(event) => {
+            if (event.key === "Enter" && !event.defaultPrevented && canContinue && !loading) onNext();
+          }}
+          sx={{ width: "100%" }}
+        />
+        <CompanyButtons
+          items={items}
+          value={selectedValue}
+          onChange={(value) => {
+            const item = items.find((item) => item.value === value);
+            if (item) onOptionSelect(item);
+          }}
+          sx={{ justifyContent: "center", width: "100%", "& > button": { minHeight: 116, p: "15px" } }}
+        />
       </Box>
     </OnboardingScreen>
   );

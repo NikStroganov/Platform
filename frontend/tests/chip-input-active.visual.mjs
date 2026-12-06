@@ -1,10 +1,10 @@
 import { chromium } from "playwright";
-import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 
 const storybookUrl = process.env.STORYBOOK_URL ?? "http://127.0.0.1:6007";
 const storyUrl = `${storybookUrl}/iframe.html?id=ui-designsystemcomponents--chip-input-active-story&viewMode=story`;
-const screenshotPath = path.join(process.cwd(), "test-results", "chip-input-active-story.png");
+const screenshotPath = path.join(os.tmpdir(), "chip-input-active-story.png");
 const placeholder = "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043d\u0430\u0432\u044b\u043a";
 const skill4 = "\u041d\u0430\u0432\u044b\u043a 4";
 const expectedOptions = ["Figma", "Adobe Photoshop", "\u041d\u0430\u0432\u044b\u043a 3", skill4, "\u041d\u0430\u0432\u044b\u043a 5"].join("|");
@@ -21,7 +21,7 @@ function expectNear(actual, expected, tolerance, message) {
   }
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ ignoreDefaultArgs: ["--hide-scrollbars"] });
 const page = await browser.newPage({ viewport: { width: 900, height: 560 }, deviceScaleFactor: 1 });
 
 try {
@@ -94,7 +94,7 @@ try {
   expectEqual(initialMetrics.inputStyles.lineHeight, "28px", "search input line-height matches Figma");
 
   const searchInput = page.locator("[data-testid='chip-input-active'] input[type='text']");
-  await searchInput.focus();
+  await searchInput.click();
   await page.waitForSelector("[data-testid='chip-input-active-option']", { timeout: 30000 });
 
   const focusedMetrics = await page.evaluate(() => {
@@ -131,17 +131,23 @@ try {
         borderTopColor: listboxStyles.borderTopColor,
         borderBottomLeftRadius: listboxStyles.borderBottomLeftRadius,
         borderBottomRightRadius: listboxStyles.borderBottomRightRadius,
+        boxShadow: listboxStyles.boxShadow,
+        font: listboxStyles.getPropertyValue("--font-manrope"),
       },
+      fieldFont: topStyles.getPropertyValue("--font-manrope"),
     };
   });
 
-  expectEqual(focusedMetrics.wrapper.h, 429, "focused state shows dropdown");
+  expectEqual(focusedMetrics.wrapper.h, initialMetrics.wrapper.h, "opening the dropdown does not increase the field height");
+  expectEqual(focusedMetrics.listbox.y, focusedMetrics.top.y + focusedMetrics.top.h, "dropdown is anchored below the field");
   expectEqual(focusedMetrics.topStyles.borderBottomLeftRadius, "0px", "focused top bottom left radius joins dropdown");
   expectEqual(focusedMetrics.topStyles.borderBottomRightRadius, "0px", "focused top bottom right radius joins dropdown");
   expectEqual(focusedMetrics.listbox.w, 800, "dropdown width matches Figma");
   expectEqual(focusedMetrics.listboxStyles.borderTopColor, "rgb(222, 222, 222)", "dropdown separator matches Figma");
-  expectEqual(focusedMetrics.listboxStyles.borderBottomLeftRadius, "48px", "dropdown bottom left radius matches Figma");
-  expectEqual(focusedMetrics.listboxStyles.borderBottomRightRadius, "48px", "dropdown bottom right radius matches Figma");
+  expectEqual(focusedMetrics.listboxStyles.borderBottomLeftRadius, "24px", "dropdown bottom left radius matches Figma");
+  expectEqual(focusedMetrics.listboxStyles.borderBottomRightRadius, "24px", "dropdown bottom right radius matches Figma");
+  expectEqual(focusedMetrics.listboxStyles.boxShadow, "none", "dropdown keeps its original shadow style");
+  expectEqual(focusedMetrics.listboxStyles.font, focusedMetrics.fieldFont, "dropdown inherits the same font as the field");
   expectEqual(focusedMetrics.firstRow.h, 60, "option row height matches Figma");
   expectEqual(focusedMetrics.selectedCount, 2, "checkboxes sync with initial chips");
   expectEqual(focusedMetrics.optionLabels.join("|"), expectedOptions, "initial options match story data");
@@ -160,14 +166,33 @@ try {
   const figmaSelected = await page.locator("[data-testid='chip-input-active-option']", { hasText: "Figma" }).getAttribute("aria-selected");
   expectEqual(figmaSelected, "false", "deleting a chip unchecks matching option");
 
+  await searchInput.press("ArrowDown");
+  expectEqual(await page.locator(":focus").getAttribute("role"), "option", "keyboard can focus the overlay options");
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("[data-testid='chip-input-active-list']", { state: "detached" });
+  expectEqual(await searchInput.evaluate((input) => input === document.activeElement), true, "Escape restores focus to the field");
+  await searchInput.click();
+  await page.waitForSelector("[data-testid='chip-input-active-list']", { state: "visible" });
   await page.mouse.click(10, 10);
   await page.waitForSelector("[data-testid='chip-input-active-list']", { state: "detached" });
   const closedBottomRadius = await page.locator("[data-testid='chip-input-active-top']").evaluate((element) => getComputedStyle(element).borderBottomLeftRadius);
   expectEqual(closedBottomRadius, "24px", "blur restores unfocused bottom radius");
+  for (const label of ["Adobe Photoshop", skill4]) {
+    const deleteButton = page.getByRole("button", { name: `Удалить ${label}`, exact: true });
+    await deleteButton.click();
+    await deleteButton.waitFor({ state: "detached" });
+    expectEqual(await page.getByTestId("chip-input-active-list").count(), 0, "deleting a chip leaves the closed list closed");
+  }
   await searchInput.focus();
-  await page.waitForSelector("[data-testid='chip-input-active-list']", { state: "visible" });
+  expectEqual(await page.getByTestId("chip-input-active-list").count(), 0, "focusing without clicking leaves the list closed");
+  await searchInput.click();
+  await page.getByTestId("chip-input-active-list").waitFor();
 
-  fs.mkdirSync(path.dirname(screenshotPath), { recursive: true });
+  const emptyField = await page.getByTestId("chip-input-active-top").boundingBox();
+  const emptyList = await page.getByTestId("chip-input-active-list").boundingBox();
+  expectEqual(emptyField.height, 76, "empty field height matches the Figma state");
+  expectEqual(emptyList.y, emptyField.y + emptyField.height, "the empty field and results touch with no gap");
+  expectEqual(await page.getByRole("option", { selected: true }).count(), 0, "screenshot matches the unchecked Figma state");
   await page.locator("body").screenshot({ path: screenshotPath });
   console.log(JSON.stringify({ initialMetrics, focusedMetrics }, null, 2));
   console.log(`Saved screenshot: ${screenshotPath}`);

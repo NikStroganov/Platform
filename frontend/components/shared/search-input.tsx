@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import * as React from "react";
 
@@ -7,12 +7,13 @@ import ButtonBase from "@mui/material/ButtonBase";
 import ClickAwayListener from "@mui/material/ClickAwayListener";
 import InputAdornment from "@mui/material/InputAdornment";
 import Paper from "@mui/material/Paper";
-import Popper from "@mui/material/Popper";
 import { useForkRef } from "@mui/material/utils";
 
 import { Icon } from "@/components/shared/icon";
+import { InputDropdown } from "@/components/shared/input-dropdown";
 import SearchClearCircleIcon from "@/components/shared/icon/icons/search-clear-circle.svg";
 import SearchOutlinedIcon from "@/components/shared/icon/icons/search-outlined-a.svg";
+import ExpandedSearchOutlinedIcon from "@/components/shared/icon/icons/search-outlined-expanded.svg";
 import { AppTextField, type AppTextFieldProps } from "@/components/ui/app-text-field";
 
 export type SearchInputOption = {
@@ -22,10 +23,14 @@ export type SearchInputOption = {
   disabled?: boolean;
 };
 
+const fieldHeight = 64;
+const expandedFieldHeight = 80;
+
 export type SearchInputProps<TOption extends SearchInputOption = SearchInputOption> = AppTextFieldProps & {
   clearable?: boolean;
   hideSearchIcon?: boolean;
   clearButtonAriaLabel?: string;
+  emitChangeOnOptionSelect?: boolean;
   getOptionLabel?: (option: TOption) => string;
   maxVisibleOptions?: number;
   noOptionsText?: React.ReactNode;
@@ -42,6 +47,7 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
   clearable = false,
   hideSearchIcon = false,
   clearButtonAriaLabel = "Очистить поиск",
+  emitChangeOnOptionSelect = true,
   getOptionLabel = (option) => option.label,
   maxVisibleOptions = 6,
   noOptionsText = "Ничего не найдено",
@@ -59,6 +65,7 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
   ...props
 }: SearchInputProps<TOption>) {
   const rootRef = React.useRef<HTMLDivElement | null>(null);
+  const [field, setField] = React.useState<HTMLDivElement | null>(null);
   const inputElementRef = React.useRef<HTMLInputElement | HTMLTextAreaElement | null>(null);
   const handleInputRef = useForkRef(inputElementRef, inputRef);
   const isControlled = value !== undefined;
@@ -137,7 +144,9 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
     setIsDropdownOpen(false);
     inputElementRef.current?.focus();
     onOptionSelect?.(option);
-    emitChange(nextValue);
+    if (emitChangeOnOptionSelect) {
+      emitChange(nextValue);
+    }
   }
 
   function handleFocus(event: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement>) {
@@ -197,10 +206,66 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
       </InputAdornment>
     ) : undefined;
 
+  const dropdown = shouldShowDropdown ? (
+    <Paper
+      elevation={0}
+      role="listbox"
+      sx={{
+        maxHeight: "min(321px, var(--input-dropdown-available-height, 321px))",
+        overflowY: "auto",
+        bgcolor: "#ffffff",
+        borderRadius: "0 0 48px 48px",
+        borderTop: "1px solid rgba(0, 0, 0, 0.1)",
+      }}
+    >
+      {filteredOptions.length > 0 ? (
+        filteredOptions.map((option) => (
+          <ButtonBase
+            key={option.value}
+            role="option"
+            disabled={option.disabled}
+            onMouseDown={(event) => event.preventDefault()}
+            onClick={() => handleOptionSelect(option)}
+            sx={{
+              display: "flex",
+              width: "100%",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              justifyContent: "center",
+              minHeight: 80,
+              gap: 0.5,
+              p: "12px 24px",
+              textAlign: "left",
+              color: "#111111",
+              "&:hover, &:focus-visible": {
+                bgcolor: "#f8f7fc",
+              },
+              "&.Mui-disabled": {
+                color: "#adadad",
+              },
+            }}
+          >
+            <Box sx={{ fontSize: 20, fontWeight: 500, lineHeight: "28px", overflowWrap: "anywhere" }}>{getOptionLabel(option)}</Box>
+            {option.description ? (
+              <Box sx={{ color: "#757575", fontSize: 14, fontWeight: 500, lineHeight: "18px" }}>
+                {option.description}
+              </Box>
+            ) : null}
+          </ButtonBase>
+        ))
+      ) : (
+        <Box sx={{ display: "flex", alignItems: "center", minHeight: 80, color: "#adadad", fontSize: 20, fontWeight: 500, lineHeight: "28px", px: 3 }}>
+          {noOptionsText}
+        </Box>
+      )}
+    </Paper>
+  ) : null;
+
   return (
     <ClickAwayListener onClickAway={() => setIsDropdownOpen(false)}>
-      <Box ref={rootRef} sx={{ position: "relative", width: props.fullWidth === false ? "auto" : "100%" }}>
+      <Box ref={rootRef} sx={{ display: "flex", position: "relative", width: props.fullWidth === false ? "auto" : "100%" }}>
         <AppTextField
+          ref={setField}
           type="search"
           placeholder={placeholder}
           value={value}
@@ -212,17 +277,19 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
           inputRef={handleInputRef}
           sx={[
             {
+              // The extra height of the open field belongs to the overlay.
+              mb: shouldShowDropdown ? `${fieldHeight - expandedFieldHeight}px` : 0,
               "& .MuiOutlinedInput-root": {
-                height: 64,
-                minHeight: 64,
+                height: shouldShowDropdown ? expandedFieldHeight : fieldHeight,
+                minHeight: shouldShowDropdown ? expandedFieldHeight : fieldHeight,
                 gap: 2,
                 alignItems: "center",
-                borderRadius: "64px",
+                borderRadius: shouldShowDropdown ? "48px 48px 0 0" : "64px",
                 bgcolor: "#ffffff",
                 p: "0 24px",
                 "& .MuiOutlinedInput-notchedOutline": {
                   border: 0,
-                  borderRadius: "64px",
+                  borderRadius: "inherit",
                 },
                 "&:hover .MuiOutlinedInput-notchedOutline, &.Mui-focused .MuiOutlinedInput-notchedOutline": {
                   border: 0,
@@ -232,8 +299,8 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
                 },
               },
               "& .MuiInputAdornment-positionStart": {
-                width: 28,
-                height: 28,
+                width: shouldShowDropdown ? 32 : 28,
+                height: shouldShowDropdown ? 32 : 28,
                 maxHeight: "none",
                 m: 0,
                 color: "#adadad",
@@ -280,7 +347,11 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
               ...inputSlotProps,
               startAdornment: hideSearchIcon ? undefined : (
                 <InputAdornment position="start">
-                  <Icon component={SearchOutlinedIcon} sx={{ width: 28, height: 28, display: "block" }} />
+                  {shouldShowDropdown ? (
+                    <Icon component={ExpandedSearchOutlinedIcon} sx={{ width: "auto", height: "auto", display: "block" }} />
+                  ) : (
+                    <Icon component={SearchOutlinedIcon} sx={{ width: 28, height: 28, display: "block" }} />
+                  )}
                 </InputAdornment>
               ),
               endAdornment,
@@ -288,66 +359,11 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
           }}
           {...props}
         />
-        {shouldShowDropdown ? (
-          <Popper
-            open
-            anchorEl={rootRef.current}
-            placement="bottom-start"
-            sx={{ width: rootRef.current?.clientWidth, zIndex: (theme) => theme.zIndex.modal }}
-          >
-            <Paper
-              elevation={0}
-              role="listbox"
-              sx={{
-                mt: 1,
-                maxHeight: 280,
-                overflowY: "auto",
-                borderRadius: "16px",
-                border: "1px solid #e6e6e6",
-                boxShadow: "0 16px 40px rgba(17, 17, 17, 0.12)",
-              }}
-            >
-              {filteredOptions.length > 0 ? (
-                filteredOptions.map((option) => (
-                  <ButtonBase
-                    key={option.value}
-                    role="option"
-                    disabled={option.disabled}
-                    onMouseDown={(event) => event.preventDefault()}
-                    onClick={() => handleOptionSelect(option)}
-                    sx={{
-                      display: "flex",
-                      width: "100%",
-                      flexDirection: "column",
-                      alignItems: "flex-start",
-                      gap: 0.5,
-                      p: "12px 24px",
-                      textAlign: "left",
-                      color: "#111111",
-                      "&:hover, &:focus-visible": {
-                        bgcolor: "#f8f7fc",
-                      },
-                      "&.Mui-disabled": {
-                        color: "#adadad",
-                      },
-                    }}
-                  >
-                    <Box sx={{ fontSize: 16, fontWeight: 600, lineHeight: "22px" }}>{getOptionLabel(option)}</Box>
-                    {option.description ? (
-                      <Box sx={{ color: "#757575", fontSize: 14, fontWeight: 500, lineHeight: "18px" }}>
-                        {option.description}
-                      </Box>
-                    ) : null}
-                  </ButtonBase>
-                ))
-              ) : (
-                <Box sx={{ color: "#adadad", fontSize: 16, fontWeight: 500, lineHeight: "22px", p: "16px 24px" }}>
-                  {noOptionsText}
-                </Box>
-              )}
-            </Paper>
-          </Popper>
-        ) : null}
+        {dropdown && (
+          <InputDropdown anchorEl={field}>
+            {dropdown}
+          </InputDropdown>
+        )}
       </Box>
     </ClickAwayListener>
   );

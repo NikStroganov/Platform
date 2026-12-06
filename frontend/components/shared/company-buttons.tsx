@@ -25,7 +25,15 @@ export type CompanyButtonsProps = Omit<BoxProps, "onChange"> & {
 export function CompanyButtons({ items, value, onChange, sx, ...props }: CompanyButtonsProps) {
   return (
     <Box
-      sx={[{ display: "flex", flexWrap: "wrap", gap: 2, alignItems: "flex-start" }, ...(Array.isArray(sx) ? sx : [sx])]}
+      sx={[
+        {
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, min(120px, 100%))",
+          gridAutoRows: "1fr",
+          gap: 2,
+        },
+        ...(Array.isArray(sx) ? sx : [sx]),
+      ]}
       {...props}
     >
       {items.map((item) => {
@@ -41,7 +49,7 @@ export function CompanyButtons({ items, value, onChange, sx, ...props }: Company
             aria-pressed={selected}
             onClick={() => onChange?.(item.value)}
             sx={{
-              width: 120,
+              width: "100%",
               minHeight: 120,
               display: "flex",
               flexDirection: "column",
@@ -63,6 +71,7 @@ export function CompanyButtons({ items, value, onChange, sx, ...props }: Company
               sx={{
                 width: 48,
                 height: 48,
+                flexShrink: 0,
                 borderRadius: "32px",
                 overflow: "hidden",
                 bgcolor: alphaHex(item.colorHex, "#1ca2d3", 0.18),
@@ -77,7 +86,7 @@ export function CompanyButtons({ items, value, onChange, sx, ...props }: Company
                 item.label.slice(0, 1)
               )}
             </Box>
-            <Typography sx={{ fontSize: 16, fontWeight: 600, lineHeight: "28px" }}>{item.label}</Typography>
+            <Typography sx={{ minWidth: 0, maxWidth: "100%", overflowWrap: "anywhere", fontSize: 16, fontWeight: 600, lineHeight: "28px" }}>{item.label}</Typography>
           </ButtonBase>
         );
       })}

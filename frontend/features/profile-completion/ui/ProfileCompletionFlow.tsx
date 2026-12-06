@@ -49,6 +49,14 @@ function findLabel(options: { value: string; label: string }[], value: string) {
   return options.find((option) => option.value === value)?.label ?? value;
 }
 
+function mergeSearchOptions(results: SearchInputOption[], popular: SearchInputOption[]) {
+  const options = new Map(results.map((option) => [option.value, option]));
+  for (const option of popular) {
+    if (!options.has(option.value)) options.set(option.value, option);
+  }
+  return [...options.values()];
+}
+
 function mergeSkills(previous: ChipInputOption[], next: ChipInputOption[]) {
   return [...new Map([...previous, ...next].map(option => [option.value, option])).values()];
 }
@@ -366,35 +374,33 @@ export function ProfileCompletionFlow() {
   }
 
   if (step.id === "company") {
-    const filteredCompanyItems = companyQuery.trim()
-      ? [...new Map([
-          ...companyItems.filter((item) => item.label.toLowerCase().includes(companyQuery.trim().toLowerCase())),
-          ...companySearch.map(option => companyItems.find(item => item.value === option.value) ?? { value: option.value, label: option.label }),
-        ].map(item => [item.value, item])).values()]
-      : companyItems;
+    function setCompanyDraft(query: string) {
+      setCompanyQuery(query);
+      if (state.companyId && query !== state.display.company?.label) {
+        updateState({ companyId: "" });
+      }
+    }
 
     return (
       <CompanyStep
         inputValue={companyQuery}
         selectedValue={state.companyId}
-        items={filteredCompanyItems}
+        items={companyItems}
+        options={mergeSearchOptions(companySearch, companyItems)}
         canContinue={canContinue}
         loading={loading}
         error={error}
         currentStep={Math.max(visibleStepIndex, 0)}
         stepCount={visibleSteps.length}
         onInputChange={(query) => {
-          setCompanyQuery(query);
-          if (state.companyId) {
-            updateState({ companyId: "" });
-          }
+          setCompanyDraft(query);
           void handleSearch("COMPANY", query);
         }}
-        onCompanySelect={(value) => {
-          const item = filteredCompanyItems.find((option) => option.value === value);
-          updateState({ companyId: value });
-          updateDisplay({ company: makeDisplay(item?.label ?? value, item?.colorHex, item?.logoUrl) });
-          setCompanyQuery(item?.label ?? "");
+        onOptionSelect={(option) => {
+          const item = companyItems.find((item) => item.value === option.value);
+          updateState({ companyId: option.value });
+          updateDisplay({ company: makeDisplay(option.label, item?.colorHex, item?.logoUrl) });
+          setCompanyQuery(option.label);
         }}
         onNext={handleNext}
         onStepSelect={handleVisibleStepSelect}
@@ -405,6 +411,13 @@ export function ProfileCompletionFlow() {
   if (step.id === "location") {
     const isRussia = countryQuery === "\u0420\u043e\u0441\u0441\u0438\u044f" && state.display.country?.label === "\u0420\u043e\u0441\u0441\u0438\u044f";
 
+    function setCityDraft(query: string) {
+      setCityQuery(query);
+      if (state.cityId && query !== state.display.city?.label) {
+        updateState({ cityId: "" });
+      }
+    }
+
     return (
       <LocationStep
         countryValue={countryQuery}
@@ -412,7 +425,7 @@ export function ProfileCompletionFlow() {
         selectedCityValue={state.cityId}
         workFormatValue={state.workFormat}
         countryOptions={countrySearch}
-        cityOptions={citySearch}
+        cityOptions={mergeSearchOptions(citySearch, cityItems)}
         cityItems={cityItems}
         workFormatOptions={workFormatOptions}
         showCityInput={isRussia}
@@ -440,23 +453,13 @@ export function ProfileCompletionFlow() {
           }
         }}
         onCityInputChange={(query) => {
-          const matchesLoadedCity = citySearch.some((option) => option.label === query) || cityItems.some((option) => option.label === query);
-          setCityQuery(query);
-          if (query !== state.display.city?.label && !matchesLoadedCity) {
-            updateState({ cityId: "" });
-          }
+          setCityDraft(query);
           void handleSearch("CITY", query);
         }}
         onCitySelect={(option) => {
           updateState({ cityId: option.value });
           updateDisplay({ city: makeDisplay(option.label, getCityAccent(option.label)) });
           setCityQuery(option.label);
-        }}
-        onCityButtonSelect={(value) => {
-          const item = cityItems.find((option) => option.value === value);
-          updateState({ cityId: value });
-          updateDisplay({ city: makeDisplay(item?.label ?? value, item?.colorHex) });
-          setCityQuery(item?.label ?? "");
         }}
         onWorkFormatChange={(value) => {
           updateState({ workFormat: value as ProfileCompletionState["workFormat"] });
@@ -469,39 +472,32 @@ export function ProfileCompletionFlow() {
   }
 
   if (step.id === "profession") {
-    const filteredProfessionItems = professionQuery.trim()
-      ? professionItems.filter((item) => item.label.toLowerCase().includes(professionQuery.trim().toLowerCase()))
-      : professionItems;
+    function setProfessionDraft(query: string) {
+      setProfessionQuery(query);
+      if (state.professionId && query !== state.display.profession?.label) {
+        updateState({ professionId: "" });
+      }
+    }
 
     return (
       <ProfessionStep
         inputValue={professionQuery}
         selectedValue={state.professionId}
-        items={filteredProfessionItems}
-        options={professionSearch}
+        items={professionItems}
+        options={mergeSearchOptions(professionSearch, professionItems)}
         canContinue={canContinue}
         loading={loading}
         error={error}
         currentStep={Math.max(visibleStepIndex, 0)}
         stepCount={visibleSteps.length}
         onInputChange={(query) => {
-          const matchesLoadedProfession = professionSearch.some((option) => option.label === query) || professionItems.some((option) => option.label === query);
-          setProfessionQuery(query);
-          if (query !== state.display.profession?.label && !matchesLoadedProfession) {
-            updateState({ professionId: "" });
-          }
+          setProfessionDraft(query);
           void handleSearch("PROFESSION", query);
         }}
         onOptionSelect={(option) => {
           updateState({ professionId: option.value });
           updateDisplay({ profession: makeDisplay(option.label, getProfessionAccent(option.label)) });
           setProfessionQuery(option.label);
-        }}
-        onProfessionSelect={(value) => {
-          const item = professionItems.find((option) => option.value === value);
-          updateState({ professionId: value });
-          updateDisplay({ profession: makeDisplay(item?.label ?? value, item?.colorHex) });
-          setProfessionQuery(item?.label ?? "");
         }}
         onNext={handleNext}
         onStepSelect={handleVisibleStepSelect}

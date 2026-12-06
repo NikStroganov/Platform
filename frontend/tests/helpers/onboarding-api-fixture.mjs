@@ -17,7 +17,11 @@ export async function mockOnboardingApi(page) {
         return reply({ nickname: url.searchParams.get("nickname"), available: url.searchParams.get("nickname") !== "Skannek" });
       case "/api/v1/catalog/companies/top":
         if (state.failCatalogs) return fail();
-        return reply([{ companyId: catalogId(1), name: "Компания API" }]);
+        return reply([
+          { companyId: catalogId(1), name: "Компания API" },
+          { companyId: catalogId(14), name: "OZON" },
+          { companyId: catalogId(15), name: "Международная технологическая компания" },
+        ]);
       case "/api/v1/catalog/professions/top":
         return reply([{ professionId: catalogId(2), name: "Frontend API" }, { professionId: catalogId(3), name: "Backend API" }]);
       case "/api/v1/catalog/cities/top":
@@ -34,8 +38,10 @@ export async function mockOnboardingApi(page) {
         return reply([{ skillId: catalogId(7), name: "Backend Skill" }]);
       case "/api/v1/search_result": {
         const type = url.searchParams.get("type");
-        const items = type === "COUNTRY" ? [{ id: catalogId(8), name: "Казахстан", type }]
+        const items = type === "COUNTRY" ? [{ id: catalogId(8), name: "Казахстан", type }, { id: catalogId(11), name: "Россия", type }]
           : type === "COMPANY" ? [{ id: catalogId(9), name: "Новая компания", type }]
+          : type === "CITY" ? [{ id: catalogId(12), name: "Тверь", type }]
+          : type === "PROFESSION" ? [{ id: catalogId(13), name: "Дизайнер API", type }]
           : type === "SKILL" ? [{ id: catalogId(10), name: "Новый навык API", type }]
           : [];
         return reply({ items, type, query: url.searchParams.get("query"), hasNext: false });

@@ -33,21 +33,36 @@ export type LocationStepProps = {
   onCountrySelect: (option: SearchInputOption) => void;
   onCityInputChange: (value: string) => void;
   onCitySelect: (option: SearchInputOption) => void;
-  onCityButtonSelect: (value: string) => void;
   onWorkFormatChange: (value: string) => void;
   onNext: () => void;
   onStepSelect: (index: number) => void;
 };
 
-export function LocationStep({ countryValue, cityValue, selectedCityValue, workFormatValue, countryOptions, cityOptions, cityItems, workFormatOptions, showCityInput, canContinue, loading, error, currentStep, stepCount, onCountryInputChange, onCountrySelect, onCityInputChange, onCitySelect, onCityButtonSelect, onWorkFormatChange, onNext, onStepSelect }: LocationStepProps) {
+export function LocationStep({ countryValue, cityValue, selectedCityValue, workFormatValue, countryOptions, cityOptions, cityItems, workFormatOptions, showCityInput, canContinue, loading, error, currentStep, stepCount, onCountryInputChange, onCountrySelect, onCityInputChange, onCitySelect, onWorkFormatChange, onNext, onStepSelect }: LocationStepProps) {
   return (
     <OnboardingScreen nodeId="2238:7218" title={title} description={<>{descriptionLine1}<br />{descriptionLine2}</>} canContinue={canContinue} loading={loading} error={error} currentStep={currentStep} stepCount={stepCount} onNext={onNext} onStepSelect={onStepSelect}>
       <Box sx={{ display: "grid", gap: 6 }}>
         <SearchInput value={countryValue} options={countryOptions} showOptionsOnFocus clearable hideSearchIcon placeholder={countryPlaceholder} onChange={(event) => onCountryInputChange(event.currentTarget.value)} onOptionSelect={onCountrySelect} />
         {showCityInput ? (
           <Box data-motion="city" sx={{ display: "grid", gap: 3 }}>
-            <SearchInput value={cityValue} options={cityOptions} showOptionsOnFocus clearable placeholder={cityPlaceholder} onChange={(event) => onCityInputChange(event.currentTarget.value)} onOptionSelect={onCitySelect} />
-            <CityButtons items={cityItems} value={selectedCityValue} onChange={onCityButtonSelect} sx={{ "& > button": { minHeight: 36, lineHeight: "24px" } }} />
+            <SearchInput
+              value={cityValue}
+              options={cityOptions}
+              emitChangeOnOptionSelect={false}
+              clearable
+              placeholder={cityPlaceholder}
+              onChange={(event) => onCityInputChange(event.currentTarget.value)}
+              onOptionSelect={onCitySelect}
+            />
+            <CityButtons
+              items={cityItems}
+              value={selectedCityValue}
+              onChange={(value) => {
+                const item = cityItems.find((item) => item.value === value);
+                if (item) onCitySelect(item);
+              }}
+              sx={{ "& > button": { minHeight: 36, lineHeight: "24px" } }}
+            />
           </Box>
         ) : null}
         <SwitchButtons options={workFormatOptions} value={workFormatValue} onChange={onWorkFormatChange} sx={{ "& > button": { fontSize: { xs: 16, sm: 20 } } }} />

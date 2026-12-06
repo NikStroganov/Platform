@@ -23,17 +23,33 @@ export type ProfessionStepProps = {
   stepCount: number;
   onInputChange: (value: string) => void;
   onOptionSelect: (option: SearchInputOption) => void;
-  onProfessionSelect: (value: string) => void;
   onNext: () => void;
   onStepSelect: (index: number) => void;
 };
 
-export function ProfessionStep({ inputValue, selectedValue, items, options, canContinue, loading, error, currentStep, stepCount, onInputChange, onOptionSelect, onProfessionSelect, onNext, onStepSelect }: ProfessionStepProps) {
+export function ProfessionStep({ inputValue, selectedValue, items, options, canContinue, loading, error, currentStep, stepCount, onInputChange, onOptionSelect, onNext, onStepSelect }: ProfessionStepProps) {
   return (
     <OnboardingScreen nodeId="2238:7331" title={title} description={description} canContinue={canContinue} loading={loading} error={error} currentStep={currentStep} stepCount={stepCount} onNext={onNext} onStepSelect={onStepSelect}>
       <Box sx={{ display: "grid", gap: 3 }}>
-        <SearchInput value={inputValue} options={options} showOptionsOnFocus clearable placeholder={placeholder} onChange={(event) => onInputChange(event.currentTarget.value)} onOptionSelect={onOptionSelect} sx={{ width: "100%" }} />
-        <SpecialityButtons items={items} value={selectedValue} onChange={onProfessionSelect} sx={{ width: "100%", "& > button": { px: "15px", py: "7px" } }} />
+        <SearchInput
+          value={inputValue}
+          options={options}
+          emitChangeOnOptionSelect={false}
+          clearable
+          placeholder={placeholder}
+          onChange={(event) => onInputChange(event.currentTarget.value)}
+          onOptionSelect={onOptionSelect}
+          sx={{ width: "100%" }}
+        />
+        <SpecialityButtons
+          items={items}
+          value={selectedValue}
+          onChange={(value) => {
+            const item = items.find((item) => item.value === value);
+            if (item) onOptionSelect(item);
+          }}
+          sx={{ width: "100%", "& > button": { px: "15px", py: "7px" } }}
+        />
       </Box>
     </OnboardingScreen>
   );
