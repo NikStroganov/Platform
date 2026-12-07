@@ -37,6 +37,7 @@ export type SearchInputProps<TOption extends SearchInputOption = SearchInputOpti
   onClear?: () => void;
   onOptionSelect?: (option: TOption) => void;
   options?: readonly TOption[];
+  renderOptionStart?: (option: TOption) => React.ReactNode;
   showOptionsOnFocus?: boolean;
 };
 
@@ -54,6 +55,7 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
   onClear,
   onOptionSelect,
   options,
+  renderOptionStart,
   showOptionsOnFocus = false,
   value,
   defaultValue,
@@ -196,6 +198,13 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
     </ButtonBase>
   ) : null;
 
+  const searchIcon = shouldShowDropdown ? (
+    <Icon component={ExpandedSearchOutlinedIcon} sx={{ width: "auto", height: "auto", display: "block" }} />
+  ) : (
+    <Icon component={SearchOutlinedIcon} sx={{ width: 28, height: 28, display: "block" }} />
+  );
+  const startAdornment = inputSlotProps?.startAdornment ?? (hideSearchIcon ? null : searchIcon);
+
   const endAdornment =
     inputSlotProps?.endAdornment || clearButton ? (
       <InputAdornment position="end">
@@ -229,11 +238,10 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
             sx={{
               display: "flex",
               width: "100%",
-              flexDirection: "column",
-              alignItems: "flex-start",
-              justifyContent: "center",
+              alignItems: "center",
+              justifyContent: "flex-start",
               minHeight: 80,
-              gap: 0.5,
+              gap: 2,
               p: "12px 24px",
               textAlign: "left",
               color: "#111111",
@@ -245,12 +253,15 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
               },
             }}
           >
-            <Box sx={{ fontSize: 20, fontWeight: 500, lineHeight: "28px", overflowWrap: "anywhere" }}>{getOptionLabel(option)}</Box>
-            {option.description ? (
-              <Box sx={{ color: "#757575", fontSize: 14, fontWeight: 500, lineHeight: "18px" }}>
-                {option.description}
-              </Box>
-            ) : null}
+            {renderOptionStart?.(option)}
+            <Box sx={{ display: "flex", flexDirection: "column", gap: 0.5, minWidth: 0 }}>
+              <Box sx={{ fontSize: 20, fontWeight: 500, lineHeight: "28px", overflowWrap: "anywhere" }}>{getOptionLabel(option)}</Box>
+              {option.description ? (
+                <Box sx={{ color: "#757575", fontSize: 14, fontWeight: 500, lineHeight: "18px" }}>
+                  {option.description}
+                </Box>
+              ) : null}
+            </Box>
           </ButtonBase>
         ))
       ) : (
@@ -345,15 +356,9 @@ export function SearchInput<TOption extends SearchInputOption = SearchInputOptio
             ...slotProps,
             input: {
               ...inputSlotProps,
-              startAdornment: hideSearchIcon ? undefined : (
-                <InputAdornment position="start">
-                  {shouldShowDropdown ? (
-                    <Icon component={ExpandedSearchOutlinedIcon} sx={{ width: "auto", height: "auto", display: "block" }} />
-                  ) : (
-                    <Icon component={SearchOutlinedIcon} sx={{ width: 28, height: 28, display: "block" }} />
-                  )}
-                </InputAdornment>
-              ),
+              startAdornment: startAdornment ? (
+                <InputAdornment position="start">{startAdornment}</InputAdornment>
+              ) : undefined,
               endAdornment,
             },
           }}

@@ -3,6 +3,7 @@
 import Box from "@mui/material/Box";
 
 import { CompanyButtons, type CompanyButtonItem } from "@/components/shared/company-buttons";
+import { CompanyLogo } from "@/components/shared/company-logo";
 import { SearchInput, type SearchInputOption } from "@/components/shared/search-input";
 
 import { OnboardingScreen } from "./OnboardingScreen";
@@ -29,12 +30,19 @@ export type CompanyStepProps = {
 };
 
 export function CompanyStep({ inputValue, selectedValue, items, options, canContinue, loading, error, currentStep, stepCount, onInputChange, onOptionSelect, onNext, onStepSelect }: CompanyStepProps) {
+  function renderLogo(companyId: string) {
+    const logoUrl = items.find((item) => item.value === companyId)?.logoUrl;
+    return logoUrl ? <CompanyLogo src={logoUrl} size={28} /> : undefined;
+  }
+
   return (
     <OnboardingScreen nodeId="2238:7051" title={title} description={description} canContinue={canContinue} loading={loading} error={error} currentStep={currentStep} stepCount={stepCount} onNext={onNext} onStepSelect={onStepSelect}>
       <Box sx={{ display: "grid", gap: 3 }}>
         <SearchInput
           value={inputValue}
           options={options}
+          renderOptionStart={(option) => renderLogo(option.value)}
+          slotProps={{ input: { startAdornment: renderLogo(selectedValue) } }}
           emitChangeOnOptionSelect={false}
           clearable
           placeholder={placeholder}

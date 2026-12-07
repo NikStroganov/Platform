@@ -77,6 +77,12 @@ try {
   const companyInput = page.getByPlaceholder("Название компании");
   const companyCard = page.getByRole("button", { name: /Компания API$/ });
   const companyCards = page.locator('[data-motion="company"]');
+  const yandexLogo = 'img[src="/company-logos/yandex.png"]';
+  for (const logo of [companyCard.locator(yandexLogo), page.getByRole("button", { name: "OZON", exact: true }).locator('img[src="/company-logos/ozon.png"]')]) {
+    await logo.waitFor();
+    await page.waitForFunction(image => image.complete && image.naturalWidth === 100, await logo.elementHandle());
+  }
+  assert.equal(await companyCards.nth(2).locator("img").count(), 0, "Companies without logo keys keep their card fallback");
   const cardSizes = () => companyCards.evaluateAll(cards => cards.map(card => ({
     height: card.offsetHeight,
     top: card.offsetTop,
@@ -89,12 +95,31 @@ try {
   assert.equal(new Set(mobileCards.map(card => card.top)).size, 2, "Company cards wrap on narrow screens");
   assert.equal(new Set(mobileCards.map(card => card.height)).size, 1, "Company cards match in height across multiple rows");
   await page.setViewportSize({ width: 1440, height: 1000 });
+  const companyField = page.locator(".MuiOutlinedInput-root").filter({ has: companyInput });
+  const ozonLogo = 'img[src="/company-logos/ozon.png"]';
+  const selectedLogo = companyField.locator(ozonLogo);
+  const ozonSearch = page.waitForResponse(response => response.url().includes("search_result") && new URL(response.url()).searchParams.get("query") === "OZ");
+  await companyInput.fill("OZ");
+  await ozonSearch;
+  const ozonResult = page.getByRole("option", { name: "OZON", exact: true });
+  const resultLogo = ozonResult.locator(ozonLogo);
+  await resultLogo.waitFor();
+  assert.equal((await resultLogo.boundingBox()).width, 28, "The search result displays the 28px company logo");
+  await ozonResult.click();
+  assert.equal(await companyInput.inputValue(), "OZON");
+  await selectedLogo.waitFor();
+  assert.equal((await selectedLogo.boundingBox()).width, 28, "The selected company displays the same 28px logo in the field");
+  await page.getByRole("button", { name: "Очистить поиск" }).click();
+  await selectedLogo.waitFor({ state: "detached" });
+  assert.equal(await companyInput.inputValue(), "");
   await companyCard.click();
+  await companyField.locator(yandexLogo).waitFor();
   assert.equal(await companyInput.inputValue(), "Компания API");
   assert.equal(await companyCard.getAttribute("aria-pressed"), "true");
   assert(await next.isEnabled(), "Company card confirms the selection");
   const companyCardTop = (await companyCard.boundingBox()).y;
   await companyInput.fill("Новая");
+  await companyField.locator(yandexLogo).waitFor({ state: "detached" });
   assert(await next.isDisabled(), "Editing a confirmed company requires another selection");
   const companyResult = page.getByRole("option", { name: "Новая компания", exact: true });
   await companyResult.waitFor();
@@ -236,7 +261,15 @@ try {
   await next.click();
   await page.getByText("Backend Skill", { exact: true }).waitFor();
   await page.getByText("Новый навык API", { exact: true }).waitFor();
-  await page.getByTestId("review-profile-card").getByText(/IC5/).waitFor();
+  const review = page.getByTestId("review-profile-card");
+  await review.getByText(/IC5/).waitFor();
+  assert.equal(await page.locator('img[src^="/company-logos/"]').count(), 0, "A non-top company has no logo on review");
+  await steps.nth(1).click();
+  await companyCard.click();
+  await steps.nth(7).click();
+  const reviewLogo = page.locator(yandexLogo);
+  await reviewLogo.waitFor();
+  await page.waitForFunction(image => image.complete && image.naturalWidth === 100, await reviewLogo.elementHandle());
   await steps.nth(4).click();
   assert.equal(await page.locator("#company-grade").inputValue(), "IC5", "Text company grade survives navigation");
   await steps.nth(7).click();

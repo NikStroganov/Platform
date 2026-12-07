@@ -45,6 +45,12 @@ function makeDisplay(label: string, colorHex?: string, logoUrl?: string): Select
   return { label, colorHex, logoUrl };
 }
 
+function getCompanyLogoUrl(logoKey?: string) {
+  // The catalog API can return either the key or a URL ending in that key.
+  const key = logoKey?.trim().match(/^(?:(?:https?:\/\/[^/]+)?\/company-logos\/)?([a-z0-9][a-z0-9_-]*)(?:\.png)?$/)?.[1];
+  return key && key !== "null" ? `/company-logos/${key}.png` : undefined;
+}
+
 function findLabel(options: { value: string; label: string }[], value: string) {
   return options.find((option) => option.value === value)?.label ?? value;
 }
@@ -157,7 +163,7 @@ export function ProfileCompletionFlow() {
           companies.map((item) => ({
             value: item.companyId ?? "",
             label: item.name ?? "Компания",
-            logoUrl: item.logoKey,
+            logoUrl: getCompanyLogoUrl(item.logoKey),
             ...(companyPalette[item.name ?? ""] ?? { colorHex: "#3d82ff", backgroundHex: item.backgroundColor }),
           })),
         );

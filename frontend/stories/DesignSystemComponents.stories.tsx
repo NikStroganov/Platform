@@ -11,6 +11,7 @@ import { ChipInput } from "@/components/shared/chip-input";
 import { ChipSuggestion } from "@/components/shared/chip-suggestion";
 import { CityButtons, type CityButtonItem } from "@/components/shared/city-buttons";
 import { CompanyButtons, type CompanyButtonItem } from "@/components/shared/company-buttons";
+import { CompanyLogo } from "@/components/shared/company-logo";
 import { FieldInput } from "@/components/shared/field-input";
 import { GradeSelect } from "@/components/shared/grade-select";
 import { SearchInput } from "@/components/shared/search-input";
@@ -199,6 +200,43 @@ export const SearchInputWithResults: Story = {
           showOptionsOnFocus
           noOptionsText="Ничего не найдено"
           placeholder="Поиск компании или навыка"
+          sx={{ maxWidth: 548 }}
+        />
+      </ComponentPreviewPanel>
+    );
+  },
+};
+
+const companySearchResults = [
+  { value: "wildberries", label: "Wildberries" },
+  { value: "ozon", label: "Ozon" },
+];
+
+export const SearchInputWithCompanyLogo: Story = {
+  name: "Search input / Company logo",
+  render: function CompanyLogoExample() {
+    const [selected, setSelected] = React.useState<(typeof companySearchResults)[number] | null>(companySearchResults[0]);
+    const [query, setQuery] = React.useState("");
+
+    const renderLogo = (company: (typeof companySearchResults)[number]) => (
+      <CompanyLogo src={`/company-logos/${company.value}.png`} size={28} />
+    );
+
+    return (
+      <ComponentPreviewPanel>
+        <SearchInput
+          clearable
+          placeholder="Название компании"
+          value={selected?.label ?? query}
+          options={companySearchResults}
+          renderOptionStart={renderLogo}
+          slotProps={{ input: { startAdornment: selected ? renderLogo(selected) : undefined } }}
+          onChange={(event) => {
+            setSelected(null);
+            setQuery(event.target.value);
+          }}
+          onOptionSelect={setSelected}
+          emitChangeOnOptionSelect={false}
           sx={{ maxWidth: 548 }}
         />
       </ComponentPreviewPanel>
