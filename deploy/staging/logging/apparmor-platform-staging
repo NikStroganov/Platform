@@ -1,0 +1,4 @@
+  /run/platform-staging-logs.sock rw,
+  /usr/local/libexec/platform-staging-logrotate rix,
+  /usr/bin/dash ix,
+  /usr/sbin/logrotate ix,

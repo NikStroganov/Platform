@@ -1,7 +1,16 @@
 version: "3.8"
 
+x-logging: &container-logging
+  driver: syslog
+  options:
+    syslog-address: unixgram:///run/platform-staging-logs.sock
+    syslog-format: rfc5424micro
+    tag: "{{.Name}}"
+    cache-disabled: "true"
+
 services:
   postgres:
+    logging: *container-logging
     image: postgres:16.0-alpine
     restart: unless-stopped
     container_name: platform_db
@@ -15,6 +24,8 @@ services:
       - platform
 
   pgadmin:
+    logging:
+      driver: "none"
     image: dpage/pgadmin4:9.19
     restart: unless-stopped
     profiles:
@@ -38,6 +49,7 @@ services:
       - platform
 
   backend:
+    logging: *container-logging
     image: srkinj/platform-backend:staging
     restart: unless-stopped
     depends_on:
@@ -64,6 +76,7 @@ services:
       - platform
 
   frontend:
+    logging: *container-logging
     image: srkinj/platform-frontend:staging
     networks:
       - platform
@@ -76,6 +89,8 @@ services:
       VIRTUAL_PORT: 3000
 
   storybook:
+    logging:
+      driver: "none"
     image: srkinj/platform-storybook:staging
     networks:
       - platform

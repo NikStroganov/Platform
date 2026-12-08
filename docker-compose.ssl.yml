@@ -1,5 +1,7 @@
 services:
   nginx-proxy:
+    logging:
+      driver: "none"
     restart: always
     image: jwilder/nginx-proxy:alpine
     container_name: nginx-proxy
@@ -16,6 +18,8 @@ services:
       - platform
 
   nginx-acme-companion:
+    logging:
+      driver: "none"
     restart: always
     image: nginxproxy/acme-companion
     volumes:

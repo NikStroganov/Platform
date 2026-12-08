@@ -1,0 +1,6 @@
+/var/log/platform-staging/current.jsonl {
+    rotate 9
+    nocreate
+    nocompress
+    nodateext
+}
