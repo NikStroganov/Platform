@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
     "apigen": "npx swagger-typescript-api generate --axios --extract-responses -p ../docs/openapi.json -o ./lib/api/gen -n apigen.ts --modular",
     "storybook": "storybook dev -p 6006 --no-open",
     "build-storybook": "storybook build",

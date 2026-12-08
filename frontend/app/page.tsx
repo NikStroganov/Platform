@@ -4,15 +4,15 @@ import { useEffect } from "react";
 import { Button } from "@mui/material";
 import { useRouter } from "next/navigation";
 
-import { api } from "@/lib/api/client";
 import { clearAuthTokens } from "@/features/auth/lib/token-storage";
+import { api } from "@/lib/api/client";
 
 export default function Home() {
   const router = useRouter();
 
   useEffect(() => {
-    void api.testRest().catch((error) => {
-      console.error("testRest request failed", error);
+    void api.getProfile().catch((error) => {
+      console.error("getProfile request failed", error);
     });
   }, []);
 

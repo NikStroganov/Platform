@@ -6,116 +6,11 @@
     },
     "servers": [
         {
-            "url": "https://backend.careit.tech",
+            "url": "http://backend.careit.tech",
             "description": "Generated server url"
         }
     ],
     "paths": {
-        "/api/v1/userProfile/{id}": {
-            "get": {
-                "tags": [
-                    "profile-controller"
-                ],
-                "summary": "Получить профиль клиента",
-                "description": "Возврашает профиль конкретного клиента по уникальному id",
-                "operationId": "getProfile",
-                "parameters": [
-                    {
-                        "name": "id",
-                        "in": "path",
-                        "required": true,
-                        "schema": {
-                            "type": "integer",
-                            "format": "int64"
-                        }
-                    }
-                ],
-                "responses": {
-                    "200": {
-                        "description": "OK",
-                        "content": {
-                            "*/*": {
-                                "schema": {
-                                    "$ref": "#/components/schemas/ApiResponseProfileDto"
-                                }
-                            }
-                        }
-                    }
-                }
-            },
-            "put": {
-                "tags": [
-                    "profile-controller"
-                ],
-                "summary": "Обновление профиля клиента",
-                "description": "Обновляет данные в БД по клиенту",
-                "operationId": "updateProfile",
-                "parameters": [
-                    {
-                        "name": "id",
-                        "in": "path",
-                        "required": true,
-                        "schema": {
-                            "type": "integer",
-                            "format": "int64"
-                        }
-                    }
-                ],
-                "requestBody": {
-                    "content": {
-                        "application/json": {
-                            "schema": {
-                                "$ref": "#/components/schemas/ProfileDto"
-                            }
-                        }
-                    },
-                    "required": true
-                },
-                "responses": {
-                    "200": {
-                        "description": "OK",
-                        "content": {
-                            "*/*": {
-                                "schema": {
-                                    "$ref": "#/components/schemas/ApiResponseProfileDto"
-                                }
-                            }
-                        }
-                    }
-                }
-            },
-            "delete": {
-                "tags": [
-                    "profile-controller"
-                ],
-                "summary": "Удаление профиля клиента",
-                "description": "Удалить профиль из БД по полученному id",
-                "operationId": "deleteProfile",
-                "parameters": [
-                    {
-                        "name": "id",
-                        "in": "path",
-                        "required": true,
-                        "schema": {
-                            "type": "integer",
-                            "format": "int64"
-                        }
-                    }
-                ],
-                "responses": {
-                    "200": {
-                        "description": "OK",
-                        "content": {
-                            "*/*": {
-                                "schema": {
-                                    "$ref": "#/components/schemas/ApiResponseVoid"
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        },
         "/api/v1/verify/validateOtp": {
             "post": {
                 "tags": [
@@ -199,60 +94,6 @@
                             "*/*": {
                                 "schema": {
                                     "$ref": "#/components/schemas/ApiResponseUserExistResponse"
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        },
-        "/api/v1/userProfile": {
-            "get": {
-                "tags": [
-                    "profile-controller"
-                ],
-                "summary": "Получить список профилей",
-                "description": "Возврашает список существующих профилей из БД",
-                "operationId": "getProfilesList",
-                "responses": {
-                    "200": {
-                        "description": "OK",
-                        "content": {
-                            "*/*": {
-                                "schema": {
-                                    "type": "array",
-                                    "items": {
-                                        "$ref": "#/components/schemas/ProfileDto"
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            },
-            "post": {
-                "tags": [
-                    "profile-controller"
-                ],
-                "summary": "Создать нового пользователя",
-                "operationId": "createProfile",
-                "requestBody": {
-                    "content": {
-                        "application/json": {
-                            "schema": {
-                                "$ref": "#/components/schemas/ProfileDto"
-                            }
-                        }
-                    },
-                    "required": true
-                },
-                "responses": {
-                    "200": {
-                        "description": "OK",
-                        "content": {
-                            "*/*": {
-                                "schema": {
-                                    "$ref": "#/components/schemas/ApiResponseProfileDto"
                                 }
                             }
                         }
@@ -410,13 +251,12 @@
                 }
             }
         },
-        "/api/v1/userProfile/loginZoneRest": {
+        "/api/v1/userProfile/me": {
             "get": {
                 "tags": [
                     "profile-controller"
                 ],
-                "summary": "Тестовый рест в зоне логина",
-                "operationId": "testRest",
+                "operationId": "getProfile",
                 "responses": {
                     "200": {
                         "description": "OK",
@@ -604,6 +444,26 @@
                 }
             }
         },
+        "/api/v1/catalog/countries/top": {
+            "get": {
+                "tags": [
+                    "top-country-controller"
+                ],
+                "operationId": "getTopCountries",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListTopCountryDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/api/v1/catalog/companies/top": {
             "get": {
                 "tags": [
@@ -647,98 +507,6 @@
     },
     "components": {
         "schemas": {
-            "ProfileDto": {
-                "required": [
-                    "email",
-                    "firstName",
-                    "lastName"
-                ],
-                "type": "object",
-                "properties": {
-                    "firstName": {
-                        "type": "string",
-                        "description": "Имя пользователя",
-                        "example": "Иван"
-                    },
-                    "lastName": {
-                        "type": "string",
-                        "description": "Фамилия пользователя",
-                        "example": "Иванов"
-                    },
-                    "email": {
-                        "type": "string",
-                        "description": "Почта пользователя",
-                        "example": "ИванИванов@mail.ru"
-                    },
-                    "position": {
-                        "type": "string",
-                        "description": "Должность пользователя",
-                        "example": "Разработчик"
-                    },
-                    "country": {
-                        "type": "string",
-                        "description": "Страна пользователя",
-                        "example": "Россия"
-                    },
-                    "currentJob": {
-                        "type": "string",
-                        "description": "Место работы пользователя",
-                        "example": "ПАО Сбербанк"
-                    },
-                    "education": {
-                        "type": "string",
-                        "description": "Образование пользователя",
-                        "example": "СПбГЭТУ ЛЭТИ"
-                    },
-                    "generalInfo": {
-                        "type": "string",
-                        "description": "Основная информация о пользователе",
-                        "example": "Привет! Я Иван из России. Люблю писать код"
-                    }
-                },
-                "description": "DTO для профиля пользователя"
-            },
-            "ApiError": {
-                "type": "object",
-                "properties": {
-                    "field": {
-                        "type": "string"
-                    },
-                    "error": {
-                        "type": "string"
-                    }
-                },
-                "description": "Статус код ошибки"
-            },
-            "ApiResponseProfileDto": {
-                "type": "object",
-                "properties": {
-                    "success": {
-                        "type": "boolean",
-                        "description": "Успешность операции"
-                    },
-                    "message": {
-                        "type": "string",
-                        "description": "Сообщение с инофрмацией о результате операции"
-                    },
-                    "data": {
-                        "$ref": "#/components/schemas/ProfileDto"
-                    },
-                    "timestamp": {
-                        "type": "string",
-                        "description": "Время запроса",
-                        "format": "date-time"
-                    },
-                    "errors": {
-                        "type": "array",
-                        "description": "Статус код ошибки",
-                        "items": {
-                            "$ref": "#/components/schemas/ApiError"
-                        }
-                    }
-                },
-                "description": "Ответы для операций с профилем пользователя"
-            },
             "ValidateOtpDto": {
                 "required": [
                     "email",
@@ -756,6 +524,18 @@
                     }
                 },
                 "description": "Dto для проверки OTP"
+            },
+            "ApiError": {
+                "type": "object",
+                "properties": {
+                    "field": {
+                        "type": "string"
+                    },
+                    "error": {
+                        "type": "string"
+                    }
+                },
+                "description": "Статус код ошибки"
             },
             "ApiResponseVerificationToken": {
                 "type": "object",
@@ -901,7 +681,6 @@
             },
             "OnboardingDto": {
                 "required": [
-                    "skillIds",
                     "companyId",
                     "countryId",
                     "currency",
@@ -909,6 +688,7 @@
                     "professionId",
                     "salary",
                     "seniorityLevel",
+                    "skillIds",
                     "workExperienceYears",
                     "workFormat"
                 ],
@@ -958,10 +738,10 @@
                         ]
                     },
                     "companyGrade": {
-                        "maximum": 100,
-                        "minimum": 1,
-                        "type": "integer",
-                        "format": "int32"
+                        "maxLength": 10,
+                        "minLength": 1,
+                        "pattern": "^[a-zA-Z0-9]+(?:[ ._-][a-zA-Z0-9]+)*$",
+                        "type": "string"
                     },
                     "workExperienceYears": {
                         "maximum": 50.0,
@@ -1090,6 +870,163 @@
                     }
                 },
                 "description": "Dto для авторизации"
+            },
+            "ApiResponseProfileDto": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean",
+                        "description": "Успешность операции"
+                    },
+                    "message": {
+                        "type": "string",
+                        "description": "Сообщение с инофрмацией о результате операции"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/ProfileDto"
+                    },
+                    "timestamp": {
+                        "type": "string",
+                        "description": "Время запроса",
+                        "format": "date-time"
+                    },
+                    "errors": {
+                        "type": "array",
+                        "description": "Статус код ошибки",
+                        "items": {
+                            "$ref": "#/components/schemas/ApiError"
+                        }
+                    }
+                },
+                "description": "Ответы для операций с профилем пользователя"
+            },
+            "CatalogOptionDto": {
+                "type": "object",
+                "properties": {
+                    "code": {
+                        "type": "string"
+                    },
+                    "label": {
+                        "type": "string"
+                    }
+                }
+            },
+            "CityDto": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "name": {
+                        "type": "string"
+                    }
+                }
+            },
+            "CompanyDto": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "area": {
+                        "type": "string"
+                    }
+                }
+            },
+            "CountryDto": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ProfessionDto": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "category": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ProfileDto": {
+                "type": "object",
+                "properties": {
+                    "nickname": {
+                        "type": "string"
+                    },
+                    "company": {
+                        "$ref": "#/components/schemas/CompanyDto"
+                    },
+                    "country": {
+                        "$ref": "#/components/schemas/CountryDto"
+                    },
+                    "city": {
+                        "$ref": "#/components/schemas/CityDto"
+                    },
+                    "profession": {
+                        "$ref": "#/components/schemas/ProfessionDto"
+                    },
+                    "workFormat": {
+                        "$ref": "#/components/schemas/CatalogOptionDto"
+                    },
+                    "seniorityLevel": {
+                        "$ref": "#/components/schemas/CatalogOptionDto"
+                    },
+                    "companyGrade": {
+                        "type": "string"
+                    },
+                    "workExperienceYears": {
+                        "type": "number"
+                    },
+                    "salary": {
+                        "type": "number"
+                    },
+                    "bonus": {
+                        "type": "number"
+                    },
+                    "currency": {
+                        "$ref": "#/components/schemas/CatalogOptionDto"
+                    },
+                    "skills": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/SkillDto"
+                        }
+                    }
+                },
+                "description": "DTO для профиля пользователя"
+            },
+            "SkillDto": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "name": {
+                        "type": "string"
+                    }
+                }
             },
             "SearchRequest": {
                 "required": [
@@ -1426,13 +1363,50 @@
                 },
                 "description": "Ответы для операций с профилем пользователя"
             },
-            "CatalogOptionDto": {
+            "ApiResponseListTopCountryDto": {
                 "type": "object",
                 "properties": {
-                    "code": {
+                    "success": {
+                        "type": "boolean",
+                        "description": "Успешность операции"
+                    },
+                    "message": {
+                        "type": "string",
+                        "description": "Сообщение с инофрмацией о результате операции"
+                    },
+                    "data": {
+                        "type": "array",
+                        "description": "Блок с DTO",
+                        "items": {
+                            "$ref": "#/components/schemas/TopCountryDto"
+                        }
+                    },
+                    "timestamp": {
+                        "type": "string",
+                        "description": "Время запроса",
+                        "format": "date-time"
+                    },
+                    "errors": {
+                        "type": "array",
+                        "description": "Статус код ошибки",
+                        "items": {
+                            "$ref": "#/components/schemas/ApiError"
+                        }
+                    }
+                },
+                "description": "Ответы для операций с профилем пользователя"
+            },
+            "TopCountryDto": {
+                "type": "object",
+                "properties": {
+                    "countryId": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "name": {
                         "type": "string"
                     },
-                    "label": {
+                    "backgroundColor": {
                         "type": "string"
                     }
                 },

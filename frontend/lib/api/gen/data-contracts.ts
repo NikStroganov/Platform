@@ -10,73 +10,6 @@
  * ---------------------------------------------------------------
  */
 
-/** DTO для профиля пользователя */
-export interface ProfileDto {
-  /**
-   * Имя пользователя
-   * @example "Иван"
-   */
-  firstName: string;
-  /**
-   * Фамилия пользователя
-   * @example "Иванов"
-   */
-  lastName: string;
-  /**
-   * Почта пользователя
-   * @example "ИванИванов@mail.ru"
-   */
-  email: string;
-  /**
-   * Должность пользователя
-   * @example "Разработчик"
-   */
-  position?: string;
-  /**
-   * Страна пользователя
-   * @example "Россия"
-   */
-  country?: string;
-  /**
-   * Место работы пользователя
-   * @example "ПАО Сбербанк"
-   */
-  currentJob?: string;
-  /**
-   * Образование пользователя
-   * @example "СПбГЭТУ ЛЭТИ"
-   */
-  education?: string;
-  /**
-   * Основная информация о пользователе
-   * @example "Привет! Я Иван из России. Люблю писать код"
-   */
-  generalInfo?: string;
-}
-
-/** Статус код ошибки */
-export interface ApiError {
-  field?: string;
-  error?: string;
-}
-
-/** Ответы для операций с профилем пользователя */
-export interface ApiResponseProfileDto {
-  /** Успешность операции */
-  success?: boolean;
-  /** Сообщение с инофрмацией о результате операции */
-  message?: string;
-  /** DTO для профиля пользователя */
-  data?: ProfileDto;
-  /**
-   * Время запроса
-   * @format date-time
-   */
-  timestamp?: string;
-  /** Статус код ошибки */
-  errors?: ApiError[];
-}
-
 /** Dto для проверки OTP */
 export interface ValidateOtpDto {
   email: string;
@@ -85,6 +18,12 @@ export interface ValidateOtpDto {
    * @maxLength 6
    */
   otp: string;
+}
+
+/** Статус код ошибки */
+export interface ApiError {
+  field?: string;
+  error?: string;
 }
 
 /** Ответы для операций с профилем пользователя */
@@ -186,11 +125,11 @@ export interface OnboardingDto {
     | "LEAD"
     | "DIRECTOR";
   /**
-   * @format int32
-   * @min 1
-   * @max 100
+   * @minLength 1
+   * @maxLength 10
+   * @pattern ^[a-zA-Z0-9]+(?:[ ._-][a-zA-Z0-9]+)*$
    */
-  companyGrade?: number;
+  companyGrade?: string;
   /**
    * @min 0
    * @exclusiveMin false
@@ -257,6 +196,78 @@ export interface RefreshTokenDto {
 export interface UserDto {
   email: string;
   password: string;
+}
+
+/** Ответы для операций с профилем пользователя */
+export interface ApiResponseProfileDto {
+  /** Успешность операции */
+  success?: boolean;
+  /** Сообщение с инофрмацией о результате операции */
+  message?: string;
+  /** DTO для профиля пользователя */
+  data?: ProfileDto;
+  /**
+   * Время запроса
+   * @format date-time
+   */
+  timestamp?: string;
+  /** Статус код ошибки */
+  errors?: ApiError[];
+}
+
+export interface CatalogOptionDto {
+  code?: string;
+  label?: string;
+}
+
+export interface CityDto {
+  /** @format uuid */
+  id?: string;
+  name?: string;
+}
+
+export interface CompanyDto {
+  /** @format uuid */
+  id?: string;
+  name?: string;
+  area?: string;
+}
+
+export interface CountryDto {
+  /** @format uuid */
+  id?: string;
+  name?: string;
+  code?: string;
+}
+
+export interface ProfessionDto {
+  /** @format uuid */
+  id?: string;
+  name?: string;
+  category?: string;
+}
+
+/** DTO для профиля пользователя */
+export interface ProfileDto {
+  nickname?: string;
+  company?: CompanyDto;
+  country?: CountryDto;
+  city?: CityDto;
+  profession?: ProfessionDto;
+  workFormat?: CatalogOptionDto;
+  seniorityLevel?: CatalogOptionDto;
+  companyGrade?: string;
+  workExperienceYears?: number;
+  salary?: number;
+  bonus?: number;
+  currency?: CatalogOptionDto;
+  skills?: SkillDto[];
+}
+
+export interface SkillDto {
+  /** @format uuid */
+  id?: string;
+  name?: string;
 }
 
 export interface SearchRequest {
@@ -432,10 +443,29 @@ export interface ApiResponseListCatalogOptionDto {
   errors?: ApiError[];
 }
 
+/** Ответы для операций с профилем пользователя */
+export interface ApiResponseListTopCountryDto {
+  /** Успешность операции */
+  success?: boolean;
+  /** Сообщение с инофрмацией о результате операции */
+  message?: string;
+  /** Блок с DTO */
+  data?: TopCountryDto[];
+  /**
+   * Время запроса
+   * @format date-time
+   */
+  timestamp?: string;
+  /** Статус код ошибки */
+  errors?: ApiError[];
+}
+
 /** Блок с DTO */
-export interface CatalogOptionDto {
-  code?: string;
-  label?: string;
+export interface TopCountryDto {
+  /** @format uuid */
+  countryId?: string;
+  name?: string;
+  backgroundColor?: string;
 }
 
 /** Ответы для операций с профилем пользователя */
