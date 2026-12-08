@@ -51,7 +51,6 @@ export function useAuthFlow() {
 
   const changeEmail = useCallback(() => {
     setView("email");
-    setEmail("");
     setVerificationToken(null);
     setState(initialState());
   }, []);

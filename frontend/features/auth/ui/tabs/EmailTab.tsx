@@ -9,6 +9,7 @@ import { AppTextField } from "@/components/ui/app-text-field";
 import { FlowError } from "./FlowError";
 
 type EmailTabProps = {
+  initialEmail: string;
   emailError?: string;
   errorMessage: string | null;
   isSubmitting: boolean;
@@ -18,12 +19,13 @@ type EmailTabProps = {
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export function EmailTab({
+  initialEmail,
   emailError,
   errorMessage,
   isSubmitting,
   onSubmit,
 }: EmailTabProps) {
-  const [emailInput, setEmailInput] = useState("");
+  const [emailInput, setEmailInput] = useState(initialEmail);
   const [hasTriedSubmit, setHasTriedSubmit] = useState(false);
   const normalizedEmail = emailInput.trim();
   const isInvalidEmail =

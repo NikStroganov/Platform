@@ -13,6 +13,7 @@ export function AuthTabs() {
   if (view === "email") {
     return (
       <EmailTab
+        initialEmail={email}
         emailError={state.fieldErrors.email}
         errorMessage={state.errorMessage}
         isSubmitting={state.isSubmitting}
