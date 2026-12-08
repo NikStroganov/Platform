@@ -91,6 +91,10 @@ jobs:
     name: Deploy staging
     runs-on: ubuntu-latest
     needs: [backend-build, frontend-build, storybook-build]
+    concurrency:
+      group: staging-deploy
+      cancel-in-progress: false
+      queue: max
     steps:
       - name: Check Out Repo
         uses: actions/checkout@v3
@@ -129,3 +133,4 @@ jobs:
             if [ "${COMPOSE_PROFILES:-}" = pgadmin ]; then
               docker exec nginx-proxy nginx -s reload
             fi
+            docker system prune -af
