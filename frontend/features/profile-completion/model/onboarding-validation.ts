@@ -1,11 +1,12 @@
 import type { ProfileCompletionState } from "./profile-completion-types";
 
 export const maxSkills = 20;
+export const minNicknameLength = 2;
 
 export function nicknameError(value: string): string {
   const length = value.trim().length;
   if (!length) return "";
-  if (length < 2) return "Минимум 2 символа";
+  if (length < minNicknameLength) return "Минимум 2 символа";
   if (length > 20) return "Максимум 20 символов";
   return "";
 }

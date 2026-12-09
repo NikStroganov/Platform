@@ -44,8 +44,30 @@ try {
   const next = page.getByRole("button", { name: "Далее", exact: true });
   const countryCalls = () => fixture.calls.filter(call => call.path.endsWith("search_result") && call.query.type === "COUNTRY");
   assert.equal(countryCalls().length, 0, "Countries are not requested on onboarding entry");
-  await nickname.fill("Skannek");
   const nicknameCalls = () => fixture.calls.filter(call => call.path.endsWith("nickname/availability"));
+  const minimumLengthError = page.getByText("Минимум 2 символа", { exact: true });
+  const nicknameHint = page.getByText(/Мы используем именно/);
+  for (const viewport of [{ width: 1440, height: 1000 }, { width: 320, height: 700 }]) {
+    await page.setViewportSize(viewport);
+    await nickname.fill(" A ");
+    assert.equal(await minimumLengthError.count(), 0, "Minimum length error stays hidden during typing");
+    assert.equal(await nickname.getAttribute("aria-invalid"), "false");
+    assert(await next.isDisabled(), "A short nickname blocks the next step before blur");
+
+    const formBounds = () => Promise.all([nickname.boundingBox(), nicknameHint.boundingBox(), next.boundingBox()]);
+    const beforeBlur = await formBounds();
+    await nickname.blur();
+    await minimumLengthError.waitFor();
+    assert.equal(await nickname.getAttribute("aria-invalid"), "true");
+    assert.deepEqual(await formBounds(), beforeBlur, "Showing a nickname error keeps the form in place");
+    assert.equal(nicknameCalls().length, 0, "A short nickname is not checked for availability");
+
+    await nickname.fill("B");
+    await minimumLengthError.waitFor({ state: "hidden" });
+    assert.deepEqual(await formBounds(), beforeBlur, "Editing a short nickname keeps the form in place");
+  }
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await nickname.fill("Skannek");
   assert.equal(nicknameCalls().length, 0, "Typing does not check nickname availability");
   await nickname.blur();
   await page.getByText("Никнейм уже занят", { exact: true }).waitFor();

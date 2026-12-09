@@ -53,6 +53,7 @@ export async function mockOnboardingApi(page) {
         state.completed = true;
         return reply(null);
       case "/api/v1/userProfile/loginZoneRest":
+      case "/api/v1/userProfile/me":
         return reply({});
       default: throw new Error(`Unexpected API request: ${request.method()} ${url}`);
     }

@@ -22,7 +22,7 @@ import {
   searchCatalog,
 } from "../api/profile-completion-api";
 import { buildOnboardingDto } from "../model/build-onboarding-dto";
-import { onboardingFieldErrors } from "../model/onboarding-validation";
+import { minNicknameLength, onboardingFieldErrors } from "../model/onboarding-validation";
 import {
   initialProfileCompletionState,
   profileCompletionSteps,
@@ -110,6 +110,7 @@ export function ProfileCompletionFlow() {
   const [maxStep, setMaxStep] = React.useState(0);
   const [loading, setLoading] = React.useState(false);
   const [actionError, setError] = React.useState("");
+  const [nicknameBlurred, setNicknameBlurred] = React.useState(false);
   const nicknameCheck = React.useRef<{ nickname: string; promise: Promise<boolean> } | null>(null);
   const [professionItems, setProfessionItems] = React.useState<SpecialityButtonItem[]>([]);
   const [companyItems, setCompanyItems] = React.useState<CompanyButtonItem[]>([]);
@@ -363,16 +364,24 @@ export function ProfileCompletionFlow() {
   }
 
   if (step.id === "nickname") {
+    const showNicknameLengthError = nicknameBlurred || state.nickname.trim().length >= minNicknameLength;
+
     return (
       <NicknameStep
         value={state.nickname}
         canContinue={canContinue}
         loading={loading}
-        error={fieldErrors.nickname || error}
+        error={(showNicknameLengthError ? fieldErrors.nickname : "") || error}
         currentStep={Math.max(visibleStepIndex, 0)}
         stepCount={visibleSteps.length}
-        onChange={(nickname) => updateState({ nickname })}
-        onBlur={() => { void validateNickname(); }}
+        onChange={(nickname) => {
+          setNicknameBlurred(false);
+          updateState({ nickname });
+        }}
+        onBlur={() => {
+          setNicknameBlurred(true);
+          void validateNickname();
+        }}
         onNext={handleNext}
         onStepSelect={handleVisibleStepSelect}
       />
